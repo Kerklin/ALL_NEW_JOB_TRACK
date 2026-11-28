@@ -4,7 +4,7 @@
 
 > ⚠️ **Your MASTER_CV is 13260 characters – only the first 7,000 are used. Shorten older roles**
 
-**104 open jobs** (🟢 45 · 🟡 46 · ⚪ 13) · AI today: 8 of 130 requests (max 16/hour) · 0 packs · 98 waiting · updated 2026-11-28 · sources working today: 7 of 15 · 🌐 **[Open the web page](https://kerklin.github.io/ALL_NEW_JOB_TRACK/)**
+**105 open jobs** (🟢 45 · 🟡 47 · ⚪ 13) · AI today: 8 of 130 requests (max 16/hour) · 0 packs · 99 waiting · updated 2026-11-28 · sources working today: 11 of 15 · 🌐 **[Open the web page](https://kerklin.github.io/ALL_NEW_JOB_TRACK/)**
 
 Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting  
 **Pack for any job:** Actions → Job search → Run workflow → paste the job's own link. **Login-only job pages:** Add file → Create new file → `inbox/any-name.txt` → paste the link and the full job text → Commit.
@@ -72,6 +72,7 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Project Manager - Ukraine](https://reliefweb.int/job/4240143/project-manager-ukraine) 🆕 | via ReliefWeb · infrastructure | 2026-12-16 | 18 days | 🟡 Medium | ⏳ queued | Found automatically (9 points) |
 | [Irrigation And Rural Infrastructure Engineer](https://unvacancies.org/jobs/irrigation-and-rural-infrastructure-engineer--2602357) | via unvacancies · engineering | 2026-12-17 | 19 days | 🟡 Medium | ⏳ queued | Found automatically (6 points) |
 | [Market Infrastructure Specialist in the Project Management Office for the digital euro, Frankfurt am Main, Germany](https://unjobs.org/vacancies/1794459646064) | via UNjobs · infrastructure projects | 2028-03-31 | 489 days | 🟡 Medium | ⏳ queued | Found automatically (8 points) |
+| [Digital Infrastructure Engineer - AI Infrastructure and Strategic Technologies - based in Luxembourg](https://unjobs.org/vacancies/1795890131421) 🆕 | via UNjobs · infrastructure projects | – | check | 🟡 Medium | ⏳ queued | Found automatically (6 points) |
 | [E T Consultant – Infrastructure Investment, Kyiv](https://unjobs.org/vacancies/1795755690002) 🆕 | via UNjobs · infrastructure projects | – | check | 🟡 Medium | ⏳ queued | Found automatically (6 points) |
 | [WASH ADVISOR, ADEN, Yemen](https://unjobs.org/vacancies/1795669329813) 🆕 | via UNjobs · construction | – | check | 🟡 Medium | ⏳ queued | Found automatically (9 points) |
 | [Water Infrastructure Specialist, Nairobi](https://unjobs.org/vacancies/1795582892400) | via UNjobs · infrastructure projects | – | check | 🟡 Medium | ⏳ queued | Found automatically (9 points) |
@@ -382,19 +383,19 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 
 | Source | Last worked |
 |---|---|
-| ReliefWeb · construction | 2026-11-27 |
+| ReliefWeb · construction | 2026-11-28 |
 | ReliefWeb · infrastructure | 2026-11-28 |
 | ReliefWeb · shelter | 2026-11-27 |
 | ReliefWeb · architect | 2026-11-28 |
-| ReliefWeb · housing | 2026-11-27 |
+| ReliefWeb · housing | 2026-11-28 |
 | ReliefWeb · engineer | 2026-11-28 |
 | ReliefWeb · Bosnia and Herzegovina | 2026-11-27 |
 | unvacancies · engineering | 2026-11-28 |
-| unvacancies · UNOPS | 2026-11-27 |
+| unvacancies · UNOPS | 2026-11-28 |
 | unvacancies · UN-Habitat | 2026-11-28 |
 | UNjobs · Bosnia and Herzegovina | 2026-11-27 |
 | UNjobs · construction | 2026-11-28 |
-| UNjobs · infrastructure projects | 2026-11-27 |
+| UNjobs · infrastructure projects | 2026-11-28 |
 | UNOPS careers | 2026-11-28 |
 | UNICEF · construction | 2026-11-10 |
 

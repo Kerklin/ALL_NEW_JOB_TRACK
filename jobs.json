@@ -2,7 +2,7 @@
  "meta": {
   "sources": {
    "ReliefWeb · construction": {
-    "last_ok": "2026-11-27",
+    "last_ok": "2026-11-28",
     "muted": ""
    },
    "ReliefWeb · infrastructure": {
@@ -18,7 +18,7 @@
     "muted": "2026-11-28T3"
    },
    "ReliefWeb · housing": {
-    "last_ok": "2026-11-27",
+    "last_ok": "2026-11-28",
     "muted": ""
    },
    "ReliefWeb · engineer": {
@@ -34,7 +34,7 @@
     "muted": ""
    },
    "unvacancies · UNOPS": {
-    "last_ok": "2026-11-27",
+    "last_ok": "2026-11-28",
     "muted": ""
    },
    "unvacancies · UN-Habitat": {
@@ -50,7 +50,7 @@
     "muted": "2026-11-28T3"
    },
    "UNjobs · infrastructure projects": {
-    "last_ok": "2026-11-27",
+    "last_ok": "2026-11-28",
     "muted": ""
    },
    "UNOPS careers": {
@@ -77,15 +77,28 @@
     "low": 3
    },
    "packs": 0,
-   "hour": "2026-11-28T18",
-   "hour_used": 2,
+   "hour": "2026-11-28T23",
+   "hour_used": 0,
    "blocked": {},
    "holder": ""
   },
-  "site_hash": "9f1c7d12c197f63ca27a13ba1c21ff3b6b3612322213793c2d40a9ddb1fa766a",
-  "site_time": "2026-11-28T18:15:21.504523+00:00"
+  "site_hash": "15432e3d4aafa96defaad2fa7ce1d7f02efbffc536b73d08a95190adc19c0763",
+  "site_time": "2026-11-28T23:41:33.466330+00:00"
  },
  "jobs": [
+  {
+   "title": "Digital Infrastructure Engineer - AI Infrastructure and Strategic Technologies - based in Luxembourg",
+   "info": "via UNjobs · infrastructure projects",
+   "link": "https://unjobs.org/vacancies/1795890131421",
+   "deadline": "",
+   "fit": "Medium",
+   "note": "Found automatically (6 points)",
+   "found": "2026-11-28",
+   "status": "open",
+   "checked": "2026-11-28",
+   "pack": "",
+   "tries": 0
+  },
   {
    "title": "WatHab Energy Project Manager",
    "info": "via UNjobs · construction",
