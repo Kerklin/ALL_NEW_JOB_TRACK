@@ -4,7 +4,7 @@
 
 > ⚠️ **Your MASTER_CV is 13260 characters – only the first 7,000 are used. Shorten older roles**
 
-**104 open jobs** (🟢 45 · 🟡 46 · ⚪ 13) · AI today: 6 of 130 requests (max 16/hour) · 0 packs · 99 waiting · updated 2026-11-29 · sources working today: 7 of 15 · 🌐 **[Open the web page](https://kerklin.github.io/ALL_NEW_JOB_TRACK/)**
+**108 open jobs** (🟢 47 · 🟡 48 · ⚪ 13) · AI today: 10 of 130 requests (max 16/hour) · 0 packs · 103 waiting · updated 2026-11-29 · sources working today: 7 of 15 · 🌐 **[Open the web page](https://kerklin.github.io/ALL_NEW_JOB_TRACK/)**
 
 Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting  
 **Pack for any job:** Actions → Job search → Run workflow → paste the job's own link. **Login-only job pages:** Add file → Create new file → `inbox/any-name.txt` → paste the link and the full job text → Commit.
@@ -18,6 +18,7 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Civil Engineer](https://unjobs.org/vacancies/1794996082781) | via UNjobs · construction | 2026-12-02 | 🔴 3 days | 🟢 High | ⏳ queued | Found automatically (11 points) |
 | [WASH Program Manager- Re-advertised - Syria Aleppo & Idleb](https://reliefweb.int/job/4239012/wash-program-manager-re-advertised-syria-aleppo-idleb) | via ReliefWeb · shelter | 2026-12-03 | 🔴 4 days | 🟢 High | ⏳ queued | Found automatically (32 points) |
 | [Lead Civil Engineer](https://unjobs.org/vacancies/1795075281189) | via UNjobs · construction | 2026-12-03 | 🔴 4 days | 🟢 High | ⏳ queued | Found automatically (11 points) |
+| [Energy Engineer, Kiribati](https://unjobs.org/vacancies/1795850270451) 🆕 | via UNjobs · construction | 2026-12-04 | 🔴 5 days | 🟢 High | ⏳ queued | Found automatically (13 points) |
 | [Energy Engineer, Kiribati](https://unjobs.org/vacancies/1795743845574) 🆕 | via UNjobs · construction | 2026-12-04 | 🔴 5 days | 🟢 High | ⏳ queued | Found automatically (13 points) |
 | [Protection from Violence (PFV) Project Manager North-East Syria](https://reliefweb.int/job/4240125/protection-violence-pfv-project-manager-north-east-syria) 🆕 | via ReliefWeb · shelter | 2026-12-05 | 🔴 6 days | 🟢 High | ⏳ queued | Found automatically (11 points) |
 | [Protection from Violence (PFV) Project Manager North-West Syria](https://reliefweb.int/job/4240124/protection-violence-pfv-project-manager-north-west-syria) 🆕 | via ReliefWeb · shelter | 2026-12-05 | 🔴 6 days | 🟢 High | ⏳ queued | Found automatically (11 points) |
@@ -38,6 +39,7 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Program Manager - International Hire](https://reliefweb.int/job/4239325/program-manager-international-hire) | via ReliefWeb · infrastructure | 2026-12-31 | 32 days | 🟢 High | ⏳ queued | Found automatically (15 points) |
 | [Field Monitoring Engineer](https://reliefweb.int/job/4219684/field-monitoring-engineer) | via ReliefWeb · engineer | 2026-12-31 | 32 days | 🟢 High | ⏳ queued | Found automatically (19 points) |
 | [Project Manager](https://reliefweb.int/job/4240232/project-manager) 🆕 | via ReliefWeb · housing | 2027-01-10 | 42 days | 🟢 High | ⏳ queued | Found automatically (17 points) |
+| [Individual Consultants for the development of the WASH Emergency Response Roster for deployment to various locations in Mozambique (Open to Mozambican nationals only)](https://unjobs.org/vacancies/1795971642416) 🆕 | via UNjobs · construction | – | check | 🟢 High | ⏳ queued | Found automatically (10 points) |
 | [WaSH Field Officer (Infrastructure background), Tyre, Lebanon](https://unjobs.org/vacancies/1795755649728) 🆕 | via UNjobs · infrastructure projects | – | check | 🟢 High | ⏳ queued | Found automatically (13 points) |
 | [WaSH Field Officer (Infrastructure background) - Tyre (Re-advertised), Tyre, Lebanon](https://unjobs.org/vacancies/1795730546809) 🆕 | via UNjobs · construction | – | check | 🟢 High | ⏳ queued | Found automatically (10 points) |
 | [Water & Shelter, Infrastructure (WASI) Officer (Engineer), West Area office (Herat Province ), Afghanistan](https://unjobs.org/vacancies/1795410065168) | via UNjobs · infrastructure projects | – | check | 🟢 High | ⏳ queued | Found automatically (13 points) |
@@ -72,6 +74,8 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Project Manager - Ukraine](https://reliefweb.int/job/4240143/project-manager-ukraine) | via ReliefWeb · infrastructure | 2026-12-16 | 17 days | 🟡 Medium | ⏳ queued | Found automatically (9 points) |
 | [Irrigation And Rural Infrastructure Engineer](https://unvacancies.org/jobs/irrigation-and-rural-infrastructure-engineer--2602357) | via unvacancies · engineering | 2026-12-17 | 18 days | 🟡 Medium | ⏳ queued | Found automatically (6 points) |
 | [Market Infrastructure Specialist in the Project Management Office for the digital euro, Frankfurt am Main, Germany](https://unjobs.org/vacancies/1794459646064) | via UNjobs · infrastructure projects | 2028-03-31 | 488 days | 🟡 Medium | ⏳ queued | Found automatically (8 points) |
+| [Senior Renewable Energy Engineer, Amman](https://unjobs.org/vacancies/1795953642710) 🆕 | via UNjobs · construction | – | check | 🟡 Medium | ⏳ queued | Found automatically (6 points) |
+| [WASH ADVISOR, ADEN, YEMEN](https://unjobs.org/vacancies/1795928512176) 🆕 | via UNjobs · construction | – | check | 🟡 Medium | ⏳ queued | Found automatically (9 points) |
 | [Digital Infrastructure Engineer - AI Infrastructure and Strategic Technologies - based in Luxembourg](https://unjobs.org/vacancies/1795890131421) 🆕 | via UNjobs · infrastructure projects | – | check | 🟡 Medium | ⏳ queued | Found automatically (6 points) |
 | [E T Consultant – Infrastructure Investment, Kyiv](https://unjobs.org/vacancies/1795755690002) 🆕 | via UNjobs · infrastructure projects | – | check | 🟡 Medium | ⏳ queued | Found automatically (6 points) |
 | [WASH ADVISOR, ADEN, Yemen](https://unjobs.org/vacancies/1795669329813) | via UNjobs · construction | – | check | 🟡 Medium | ⏳ queued | Found automatically (9 points) |

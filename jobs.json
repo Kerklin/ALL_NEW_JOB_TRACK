@@ -70,22 +70,74 @@
    "actions/checkout@v6 → @v7"
   ],
   "ai": {
-   "rev": 582,
+   "rev": 586,
    "day": "2026-11-29",
    "used": {
-    "high": 5,
-    "low": 1
+    "high": 8,
+    "low": 2
    },
    "packs": 0,
-   "hour": "2026-11-29T12",
-   "hour_used": 0,
+   "hour": "2026-11-29T20",
+   "hour_used": 2,
    "blocked": {},
    "holder": ""
   },
-  "site_hash": "6abe591e06c7bccedf8e0f7059903269c3c0806d73fd6216a27bd5d3441bc8e5",
-  "site_time": "2026-11-29T12:48:01.656241+00:00"
+  "site_hash": "e3a058259218b070719c873f67f6cc4f22b4b6d13b007e25fe034c6deac19965",
+  "site_time": "2026-11-29T20:57:54.981846+00:00"
  },
  "jobs": [
+  {
+   "title": "Individual Consultants for the development of the WASH Emergency Response Roster for deployment to various locations in Mozambique (Open to Mozambican nationals only)",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1795971642416",
+   "deadline": "",
+   "fit": "High",
+   "note": "Found automatically (10 points)",
+   "found": "2026-11-29",
+   "status": "open",
+   "checked": "2026-11-29",
+   "pack": "",
+   "tries": 0
+  },
+  {
+   "title": "Energy Engineer, Kiribati",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1795850270451",
+   "deadline": "2026-12-04",
+   "fit": "High",
+   "note": "Found automatically (13 points)",
+   "found": "2026-11-29",
+   "status": "open",
+   "checked": "2026-11-29",
+   "pack": "",
+   "tries": 0
+  },
+  {
+   "title": "Senior Renewable Energy Engineer, Amman",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1795953642710",
+   "deadline": "",
+   "fit": "Medium",
+   "note": "Found automatically (6 points)",
+   "found": "2026-11-29",
+   "status": "open",
+   "checked": "2026-11-29",
+   "pack": "",
+   "tries": 0
+  },
+  {
+   "title": "WASH ADVISOR, ADEN, YEMEN",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1795928512176",
+   "deadline": "",
+   "fit": "Medium",
+   "note": "Found automatically (9 points)",
+   "found": "2026-11-29",
+   "status": "open",
+   "checked": "2026-11-29",
+   "pack": "",
+   "tries": 0
+  },
   {
    "title": "Digital Infrastructure Engineer - AI Infrastructure and Strategic Technologies - based in Luxembourg",
    "info": "via UNjobs · infrastructure projects",
