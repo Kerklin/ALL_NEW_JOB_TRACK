@@ -6,7 +6,7 @@
     "muted": ""
    },
    "ReliefWeb · infrastructure": {
-    "last_ok": "2026-11-30",
+    "last_ok": "2026-12-01",
     "muted": ""
    },
    "ReliefWeb · shelter": {
@@ -22,7 +22,7 @@
     "muted": ""
    },
    "ReliefWeb · engineer": {
-    "last_ok": "2026-11-30",
+    "last_ok": "2026-12-01",
     "muted": ""
    },
    "ReliefWeb · Bosnia and Herzegovina": {
@@ -38,7 +38,7 @@
     "muted": ""
    },
    "unvacancies · UN-Habitat": {
-    "last_ok": "2026-11-30",
+    "last_ok": "2026-12-01",
     "muted": ""
    },
    "UNjobs · Bosnia and Herzegovina": {
@@ -54,7 +54,7 @@
     "muted": ""
    },
    "UNOPS careers": {
-    "last_ok": "2026-11-30",
+    "last_ok": "2026-12-01",
     "muted": ""
    },
    "UNICEF · construction": {
@@ -64,28 +64,54 @@
   },
   "since": "2026-10-06",
   "outbox_tries": {},
-  "maint": "2026-11-30",
-  "vcheck": "2026-11-24",
+  "maint": "2026-12-01",
+  "vcheck": "2026-12-01",
   "outdated": [
    "actions/checkout@v6 → @v7"
   ],
   "ai": {
-   "rev": 592,
-   "day": "2026-11-30",
+   "rev": 594,
+   "day": "2026-12-01",
    "used": {
-    "high": 5,
-    "low": 1
+    "high": 0,
+    "low": 0
    },
    "packs": 0,
-   "hour": "2026-11-30T11",
-   "hour_used": 2,
+   "hour": "2026-12-01T00",
+   "hour_used": 0,
    "blocked": {},
    "holder": ""
   },
-  "site_hash": "d1cb4b89d25e08fd91265e850d97b5ec0deb55943ec4d142260732c607e04aec",
-  "site_time": "2026-11-30T11:57:03.257656+00:00"
+  "site_hash": "61e84b80017f44fb6023e3278ad4637e09c97a6507656c5cbf2b322686752634",
+  "site_time": "2026-12-01T00:49:26.575165+00:00"
  },
  "jobs": [
+  {
+   "title": "Mechanical Site Engineer (Rehabilitation of Wastewater Pump Stations, Networks and Stormwater Basins)",
+   "info": "via ReliefWeb · infrastructure",
+   "link": "https://reliefweb.int/job/4240424/mechanical-site-engineer-rehabilitation-wastewater-pump-stations-networks-and-stormwater-basins",
+   "deadline": "2026-12-08",
+   "fit": "High",
+   "note": "Found automatically (22 points)",
+   "found": "2026-12-01",
+   "status": "open",
+   "checked": "2026-12-01",
+   "pack": "",
+   "tries": 0
+  },
+  {
+   "title": "Civil Site Engineer (Rehabilitation of Wastewater Pump Stations, Networks and Stormwater Basins)",
+   "info": "via ReliefWeb · infrastructure",
+   "link": "https://reliefweb.int/job/4240423/civil-site-engineer-rehabilitation-wastewater-pump-stations-networks-and-stormwater-basins",
+   "deadline": "2026-12-08",
+   "fit": "High",
+   "note": "Found automatically (26 points)",
+   "found": "2026-12-01",
+   "status": "open",
+   "checked": "2026-12-01",
+   "pack": "",
+   "tries": 0
+  },
   {
    "title": "Site Engineer- Limited Duration Contract (LDC)- Area Office Jerusalem- For Internal & External Candidates- Project Funded",
    "info": "via unvacancies · engineering",
@@ -785,7 +811,7 @@
    "note": "Found automatically (6 points)",
    "found": "2026-11-21",
    "status": "open",
-   "checked": "2026-11-21",
+   "checked": "2026-12-01",
    "pack": "",
    "tries": 0
   },
@@ -798,7 +824,7 @@
    "note": "Found automatically (6 points)",
    "found": "2026-11-21",
    "status": "open",
-   "checked": "2026-11-21",
+   "checked": "2026-12-01",
    "pack": "",
    "tries": 0
   },
@@ -811,7 +837,7 @@
    "note": "Found automatically (15 points)",
    "found": "2026-11-21",
    "status": "open",
-   "checked": "2026-11-21",
+   "checked": "2026-12-01",
    "pack": "",
    "tries": 0
   },
@@ -824,7 +850,7 @@
    "note": "Found automatically (9 points)",
    "found": "2026-11-21",
    "status": "open",
-   "checked": "2026-11-21",
+   "checked": "2026-12-01",
    "pack": "",
    "tries": 0
   },
@@ -834,10 +860,10 @@
    "link": "https://reliefweb.int/job/4239145/erl-project-manager-deir-ez-zor",
    "deadline": "2026-11-27",
    "fit": "High",
-   "note": "Found automatically (20 points)",
+   "note": "Posting removed (checked 2026-12-01)",
    "found": "2026-11-21",
-   "status": "open",
-   "checked": "2026-11-21",
+   "status": "removed",
+   "checked": "2026-12-01",
    "pack": "",
    "tries": 0
   },
@@ -1993,10 +2019,10 @@
    "link": "https://unjobs.org/vacancies/1793854878525",
    "deadline": "",
    "fit": "High",
-   "note": "Found automatically (10 points)",
+   "note": "Posting removed (checked 2026-12-01)",
    "found": "2026-11-05",
-   "status": "open",
-   "checked": "2026-11-20",
+   "status": "removed",
+   "checked": "2026-12-01",
    "pack": "",
    "tries": 0
   },
@@ -2572,7 +2598,7 @@
    "note": "Found automatically (5 points)",
    "found": "2026-10-28",
    "status": "open",
-   "checked": "2026-11-20",
+   "checked": "2026-12-01",
    "pack": "",
    "tries": 0
   },
@@ -2910,7 +2936,7 @@
    "note": "Found automatically (6 points)",
    "found": "2026-10-23",
    "status": "open",
-   "checked": "2026-11-20",
+   "checked": "2026-12-01",
    "pack": "",
    "tries": 0
   },
@@ -2962,7 +2988,7 @@
    "note": "Found automatically (6 points)",
    "found": "2026-10-22",
    "status": "open",
-   "checked": "2026-11-20",
+   "checked": "2026-12-01",
    "pack": "",
    "tries": 0
   },
@@ -3747,19 +3773,6 @@
    "tries": 0
   },
   {
-   "title": "Sanitation Engineer (Drainage Project)",
-   "info": "via unvacancies · engineering",
-   "link": "https://unvacancies.org/jobs/sanitation-engineer-drainage-project-t-286289",
-   "deadline": "2026-10-16",
-   "fit": "Low",
-   "note": "Found automatically (5 points)",
-   "found": "2026-10-13",
-   "status": "open",
-   "checked": "2026-11-21",
-   "pack": "",
-   "tries": 0
-  },
-  {
    "title": "Technical support for WASH in Schools and Systems Strengthening, Madhesh Province (National, Office based with travel), 6 months, Janakpur, Nepal",
    "info": "via UNjobs · construction",
    "link": "https://unjobs.org/vacancies/1791824450489",
@@ -4073,19 +4086,6 @@
    "tries": 0
   },
   {
-   "title": "Shelter and Settlement Team Leader, Cox's Bazar, Bangladesh",
-   "info": "via UNjobs · infrastructure projects",
-   "link": "https://unjobs.org/vacancies/1791394751777",
-   "deadline": "",
-   "fit": "High",
-   "note": "Posting removed (checked 2026-10-16)",
-   "found": "2026-10-07",
-   "status": "removed",
-   "checked": "2026-10-16",
-   "pack": "",
-   "tries": 0
-  },
-  {
    "title": "Site Engineer- Limited Duration Contract (LDC)- Area Office Nablus- For Internal & External Candidates-Grade, E",
    "info": "via UNjobs · infrastructure projects",
    "link": "https://unjobs.org/vacancies/1791352893661",
@@ -4307,19 +4307,6 @@
    "tries": 0
   },
   {
-   "title": "Construction Project Manager – 12-month fixed term",
-   "info": "Lidl Ireland · Dublin",
-   "link": "https://jobs.lidl.ie/jobs/construction-project-manager-12-month-fixed-term-dublin-24-755402",
-   "deadline": "2026-10-16",
-   "fit": "Medium",
-   "note": "EU work permit needed",
-   "found": "2026-10-05",
-   "status": "removed",
-   "checked": "2026-10-20",
-   "pack": "",
-   "tries": 0
-  },
-  {
    "title": "Consultant – Field Engineer (STRONG)",
    "info": "IOM · Banjul, The Gambia",
    "link": "https://unjobs.org/skills/infrastructure-projects",
@@ -4460,136 +4447,6 @@
    "status": "open",
    "checked": "2026-11-22",
    "pack": "needs-link",
-   "tries": 0
-  },
-  {
-   "title": "Contract Management Specialist",
-   "info": "UNOPS · Home-based",
-   "link": "https://careers.unops.org/",
-   "deadline": "2026-10-14",
-   "fit": "Medium",
-   "note": "Check it isn't local-hire only",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": "",
-   "pack": "",
-   "tries": 0
-  },
-  {
-   "title": "ETC Construction Coordinator (5 positions)",
-   "info": "CTG · DR Congo",
-   "link": "https://app.tayohr.io/jobs/detail/vac-74481-etc-construction-coordinator-73167",
-   "deadline": "2026-10-10",
-   "fit": "High",
-   "note": "Check French + nationality rules",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": "",
-   "pack": "",
-   "tries": 0
-  },
-  {
-   "title": "International Urban Design Lead Expert",
-   "info": "UN-Habitat · Remote / Baku · consultancy",
-   "link": "https://unvacancies.org/jobs/organization/un-habitat",
-   "deadline": "2026-10-14",
-   "fit": "Medium",
-   "note": "Deadline from listing – confirm",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": "",
-   "pack": "",
-   "tries": 0
-  },
-  {
-   "title": "Junior Housing and Urban Development Analyst",
-   "info": "UN-Habitat · Montreal · IICA-1",
-   "link": "https://unhabitat.org/join-us",
-   "deadline": "2026-10-15",
-   "fit": "Low",
-   "note": "Junior – you're overqualified",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": "",
-   "pack": "",
-   "tries": 0
-  },
-  {
-   "title": "Construction Engineer – UNICEF Côte d'Ivoire (UN Volunteer)",
-   "info": "UNV · Korhogo",
-   "link": "https://www.impactpool.org/jobs/1239099",
-   "deadline": "2026-10-13",
-   "fit": "Low",
-   "note": "Junior UNV, French. Listings disagree on national vs international",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": "",
-   "pack": "",
-   "tries": 0
-  },
-  {
-   "title": "Project Officer (Displacement Management)",
-   "info": "IOM · Antananarivo · P",
-   "link": "https://www.iom.int/Zc8",
-   "deadline": "2026-10-08",
-   "fit": "Low",
-   "note": "Displacement/CCCM focus. French likely",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": "",
-   "pack": "",
-   "tries": 0
-  },
-  {
-   "title": "National Lead Consultant – Field Implementation, Coordination and QA, EU4People Social Protection",
-   "info": "UNICEF · BiH, remote with travel",
-   "link": "https://unjobs.org/duty_stations/bosnia-and-herzegovina",
-   "deadline": "2026-10-14",
-   "fit": "Medium",
-   "note": "National consultancy in BiH – eligible. Links to your CSW work",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": "",
-   "pack": "",
-   "tries": 0
-  },
-  {
-   "title": "National Consultants for Field Implementation, EU4People Social Protection",
-   "info": "UNICEF · Sarajevo",
-   "link": "https://unjobs.org/duty_stations/bosnia-and-herzegovina",
-   "deadline": "2026-10-14",
-   "fit": "Low",
-   "note": "Social protection, not construction",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": "",
-   "pack": "",
-   "tries": 0
-  },
-  {
-   "title": "Technical Supervisor (Engineering/Architecture)",
-   "info": "UN-Habitat · Niterói, Brazil",
-   "link": "https://unvacancies.org/jobs/function/engineering",
-   "deadline": "2026-10-08",
-   "fit": "Low",
-   "note": "Portuguese likely required",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": "",
-   "pack": "",
-   "tries": 0
-  },
-  {
-   "title": "Procurement Advisor",
-   "info": "UN-Habitat · Rio de Janeiro",
-   "link": "https://unvacancies.org/jobs/organization/un-habitat",
-   "deadline": "2026-10-10",
-   "fit": "Low",
-   "note": "Portuguese likely required",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": "",
-   "pack": "",
    "tries": 0
   }
  ]
