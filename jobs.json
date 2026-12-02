@@ -6,7 +6,7 @@
     "muted": ""
    },
    "ReliefWeb · infrastructure": {
-    "last_ok": "2026-12-01",
+    "last_ok": "2026-12-02",
     "muted": ""
    },
    "ReliefWeb · shelter": {
@@ -22,7 +22,7 @@
     "muted": ""
    },
    "ReliefWeb · engineer": {
-    "last_ok": "2026-12-01",
+    "last_ok": "2026-12-02",
     "muted": ""
    },
    "ReliefWeb · Bosnia and Herzegovina": {
@@ -38,7 +38,7 @@
     "muted": ""
    },
    "unvacancies · UN-Habitat": {
-    "last_ok": "2026-12-01",
+    "last_ok": "2026-12-02",
     "muted": ""
    },
    "UNjobs · Bosnia and Herzegovina": {
@@ -54,7 +54,7 @@
     "muted": ""
    },
    "UNOPS careers": {
-    "last_ok": "2026-12-01",
+    "last_ok": "2026-12-02",
     "muted": ""
    },
    "UNICEF · construction": {
@@ -64,28 +64,54 @@
   },
   "since": "2026-10-06",
   "outbox_tries": {},
-  "maint": "2026-12-01",
+  "maint": "2026-12-02",
   "vcheck": "2026-12-01",
   "outdated": [
    "actions/checkout@v6 → @v7"
   ],
   "ai": {
-   "rev": 598,
-   "day": "2026-12-01",
+   "rev": 600,
+   "day": "2026-12-02",
    "used": {
-    "high": 3,
-    "low": 1
+    "high": 2,
+    "low": 0
    },
    "packs": 0,
-   "hour": "2026-12-01T16",
-   "hour_used": 2,
+   "hour": "2026-12-02T14",
+   "hour_used": 0,
    "blocked": {},
    "holder": ""
   },
-  "site_hash": "8248cb20fa89491dd17338fbb98b9351f9375510144349e150b25d8753fda235",
-  "site_time": "2026-12-01T16:42:28.317771+00:00"
+  "site_hash": "d21be2d8f6b233b14c4b4d63197121f1748cd18c1a328829ea97114e01af5f55",
+  "site_time": "2026-12-02T14:08:04.499949+00:00"
  },
  "jobs": [
+  {
+   "title": "WASH Officer",
+   "info": "via ReliefWeb · infrastructure",
+   "link": "https://reliefweb.int/job/4240931/wash-officer",
+   "deadline": "2026-12-07",
+   "fit": "High",
+   "note": "Found automatically (19 points)",
+   "found": "2026-12-02",
+   "status": "open",
+   "checked": "2026-12-02",
+   "pack": "",
+   "tries": 0
+  },
+  {
+   "title": "WASH and Shelter Programme Development Manager Nigeria Maiduguri",
+   "info": "via ReliefWeb · infrastructure",
+   "link": "https://reliefweb.int/job/4240924/wash-and-shelter-programme-development-manager-nigeria-maiduguri",
+   "deadline": "2027-05-31",
+   "fit": "High",
+   "note": "Found automatically (22 points)",
+   "found": "2026-12-02",
+   "status": "open",
+   "checked": "2026-12-02",
+   "pack": "",
+   "tries": 0
+  },
   {
    "title": "Civil/Structural Engineer",
    "info": "via UNjobs · infrastructure projects",
@@ -928,7 +954,7 @@
    "note": "Found automatically (12 points)",
    "found": "2026-11-21",
    "status": "open",
-   "checked": "2026-11-21",
+   "checked": "2026-12-02",
    "pack": "",
    "tries": 0
   },
@@ -938,10 +964,10 @@
    "link": "https://unjobs.org/vacancies/1795264050944",
    "deadline": "",
    "fit": "Medium",
-   "note": "Found automatically (8 points)",
+   "note": "Posting removed (checked 2026-12-02)",
    "found": "2026-11-21",
-   "status": "open",
-   "checked": "2026-11-21",
+   "status": "removed",
+   "checked": "2026-12-02",
    "pack": "",
    "tries": 0
   },
@@ -1654,10 +1680,10 @@
    "link": "https://unjobs.org/vacancies/1794736838489",
    "deadline": "",
    "fit": "Medium",
-   "note": "Found automatically (9 points)",
+   "note": "Posting removed (checked 2026-12-02)",
    "found": "2026-11-15",
-   "status": "open",
-   "checked": "2026-11-21",
+   "status": "removed",
+   "checked": "2026-12-02",
    "pack": "",
    "tries": 0
   },
@@ -1667,10 +1693,10 @@
    "link": "https://unjobs.org/vacancies/1794718910686",
    "deadline": "",
    "fit": "Medium",
-   "note": "Found automatically (6 points)",
+   "note": "Posting removed (checked 2026-12-02)",
    "found": "2026-11-15",
-   "status": "open",
-   "checked": "2026-11-21",
+   "status": "removed",
+   "checked": "2026-12-02",
    "pack": "",
    "tries": 0
   },
@@ -1680,10 +1706,10 @@
    "link": "https://unjobs.org/vacancies/1794718889633",
    "deadline": "",
    "fit": "High",
-   "note": "Found automatically (14 points)",
+   "note": "Posting removed (checked 2026-12-02)",
    "found": "2026-11-15",
-   "status": "open",
-   "checked": "2026-11-21",
+   "status": "removed",
+   "checked": "2026-12-02",
    "pack": "",
    "tries": 0
   },
@@ -1772,10 +1798,10 @@
    "link": "https://unjobs.org/vacancies/1794427295862",
    "deadline": "2026-11-18",
    "fit": "High",
-   "note": "Found automatically (11 points)",
+   "note": "Posting removed (checked 2026-12-02)",
    "found": "2026-11-14",
-   "status": "open",
-   "checked": "2026-11-21",
+   "status": "removed",
+   "checked": "2026-12-02",
    "pack": "",
    "tries": 0
   },
@@ -1944,7 +1970,7 @@
    "note": "Found automatically (6 points)",
    "found": "2026-11-06",
    "status": "open",
-   "checked": "2026-11-21",
+   "checked": "2026-12-02",
    "pack": "",
    "tries": 0
   },
@@ -2455,7 +2481,7 @@
    "note": "Found automatically (6 points)",
    "found": "2026-10-30",
    "status": "open",
-   "checked": "2026-11-21",
+   "checked": "2026-12-02",
    "pack": "",
    "tries": 0
   },
@@ -3955,19 +3981,6 @@
    "tries": 0
   },
   {
-   "title": "Technical Supervisor (Engineering/Architecture) – Housing Improvements",
-   "info": "via UNjobs · construction",
-   "link": "https://unjobs.org/vacancies/1791633706500",
-   "deadline": "",
-   "fit": "High",
-   "note": "Posting removed (checked 2026-10-17)",
-   "found": "2026-10-10",
-   "status": "removed",
-   "checked": "2026-10-17",
-   "pack": "",
-   "tries": 0
-  },
-  {
    "title": "Batch recruitment of 2 position: Construction Officer, Kharkiv, Odesa, Ukraine",
    "info": "via UNjobs · construction",
    "link": "https://unjobs.org/vacancies/1791608868643",
@@ -4020,19 +4033,6 @@
    "tries": 0
   },
   {
-   "title": "Wash & Shelter Officer, Bouar, Central African Republic",
-   "info": "via UNjobs · construction",
-   "link": "https://unjobs.org/vacancies/1791565245476",
-   "deadline": "",
-   "fit": "Medium",
-   "note": "Posting removed (checked 2026-10-17)",
-   "found": "2026-10-10",
-   "status": "removed",
-   "checked": "2026-10-17",
-   "pack": "",
-   "tries": 0
-  },
-  {
    "title": "Facility Engineer (Civil), Aden, Yemen",
    "info": "via UNjobs · infrastructure projects",
    "link": "https://unjobs.org/vacancies/1791522065800",
@@ -4042,58 +4042,6 @@
    "found": "2026-10-09",
    "status": "removed",
    "checked": "2026-10-27",
-   "pack": "",
-   "tries": 0
-  },
-  {
-   "title": "Technical Expert for District Heating (WASH), Kyiv",
-   "info": "via UNjobs · construction",
-   "link": "https://unjobs.org/vacancies/1791439395420",
-   "deadline": "",
-   "fit": "High",
-   "note": "Posting removed (checked 2026-10-17)",
-   "found": "2026-10-08",
-   "status": "removed",
-   "checked": "2026-10-17",
-   "pack": "",
-   "tries": 0
-  },
-  {
-   "title": "Construction Engineer",
-   "info": "via UNjobs · construction",
-   "link": "https://unjobs.org/vacancies/1791439393965",
-   "deadline": "",
-   "fit": "Medium",
-   "note": "Posting removed (checked 2026-10-17)",
-   "found": "2026-10-08",
-   "status": "removed",
-   "checked": "2026-10-17",
-   "pack": "",
-   "tries": 0
-  },
-  {
-   "title": "Emergency WASH Officer, Kyiv",
-   "info": "via UNjobs · construction",
-   "link": "https://unjobs.org/vacancies/1791439392752",
-   "deadline": "",
-   "fit": "Medium",
-   "note": "Posting removed (checked 2026-10-17)",
-   "found": "2026-10-08",
-   "status": "removed",
-   "checked": "2026-10-17",
-   "pack": "",
-   "tries": 0
-  },
-  {
-   "title": "Senior Expert for Water Utilities and District Heating (WASH), Kyiv",
-   "info": "via UNjobs · construction",
-   "link": "https://unjobs.org/vacancies/1791439391453",
-   "deadline": "",
-   "fit": "High",
-   "note": "Posting removed (checked 2026-10-17)",
-   "found": "2026-10-08",
-   "status": "removed",
-   "checked": "2026-10-17",
    "pack": "",
    "tries": 0
   },
@@ -4502,145 +4450,15 @@
    "tries": 0
   },
   {
-   "title": "Contract Management Specialist",
-   "info": "UNOPS · Home-based",
-   "link": "https://careers.unops.org/",
-   "deadline": "2026-10-14",
-   "fit": "Medium",
-   "note": "Check it isn't local-hire only",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": "",
-   "pack": "",
-   "tries": 0
-  },
-  {
-   "title": "ETC Construction Coordinator (5 positions)",
-   "info": "CTG · DR Congo",
-   "link": "https://app.tayohr.io/jobs/detail/vac-74481-etc-construction-coordinator-73167",
-   "deadline": "2026-10-10",
-   "fit": "High",
-   "note": "Check French + nationality rules",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": "",
-   "pack": "",
-   "tries": 0
-  },
-  {
-   "title": "International Urban Design Lead Expert",
-   "info": "UN-Habitat · Remote / Baku · consultancy",
-   "link": "https://unvacancies.org/jobs/organization/un-habitat",
-   "deadline": "2026-10-14",
-   "fit": "Medium",
-   "note": "Deadline from listing – confirm",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": "",
-   "pack": "",
-   "tries": 0
-  },
-  {
    "title": "Construction Project Manager – 12-month fixed term",
    "info": "Lidl Ireland · Dublin",
    "link": "https://jobs.lidl.ie/jobs/construction-project-manager-12-month-fixed-term-dublin-24-755402",
    "deadline": "",
    "fit": "Medium",
-   "note": "EU work permit needed",
+   "note": "Posting removed (checked 2026-12-02)",
    "found": "2026-10-05",
-   "status": "open",
-   "checked": "",
-   "pack": "",
-   "tries": 0
-  },
-  {
-   "title": "Junior Housing and Urban Development Analyst",
-   "info": "UN-Habitat · Montreal · IICA-1",
-   "link": "https://unhabitat.org/join-us",
-   "deadline": "2026-10-15",
-   "fit": "Low",
-   "note": "Junior – you're overqualified",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": "",
-   "pack": "",
-   "tries": 0
-  },
-  {
-   "title": "Construction Engineer – UNICEF Côte d'Ivoire (UN Volunteer)",
-   "info": "UNV · Korhogo",
-   "link": "https://www.impactpool.org/jobs/1239099",
-   "deadline": "2026-10-13",
-   "fit": "Low",
-   "note": "Junior UNV, French. Listings disagree on national vs international",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": "",
-   "pack": "",
-   "tries": 0
-  },
-  {
-   "title": "Project Officer (Displacement Management)",
-   "info": "IOM · Antananarivo · P",
-   "link": "https://www.iom.int/Zc8",
-   "deadline": "2026-10-08",
-   "fit": "Low",
-   "note": "Displacement/CCCM focus. French likely",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": "",
-   "pack": "",
-   "tries": 0
-  },
-  {
-   "title": "National Lead Consultant – Field Implementation, Coordination and QA, EU4People Social Protection",
-   "info": "UNICEF · BiH, remote with travel",
-   "link": "https://unjobs.org/duty_stations/bosnia-and-herzegovina",
-   "deadline": "2026-10-14",
-   "fit": "Medium",
-   "note": "National consultancy in BiH – eligible. Links to your CSW work",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": "",
-   "pack": "",
-   "tries": 0
-  },
-  {
-   "title": "National Consultants for Field Implementation, EU4People Social Protection",
-   "info": "UNICEF · Sarajevo",
-   "link": "https://unjobs.org/duty_stations/bosnia-and-herzegovina",
-   "deadline": "2026-10-14",
-   "fit": "Low",
-   "note": "Social protection, not construction",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": "",
-   "pack": "",
-   "tries": 0
-  },
-  {
-   "title": "Technical Supervisor (Engineering/Architecture)",
-   "info": "UN-Habitat · Niterói, Brazil",
-   "link": "https://unvacancies.org/jobs/function/engineering",
-   "deadline": "2026-10-08",
-   "fit": "Low",
-   "note": "Portuguese likely required",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": "",
-   "pack": "",
-   "tries": 0
-  },
-  {
-   "title": "Procurement Advisor",
-   "info": "UN-Habitat · Rio de Janeiro",
-   "link": "https://unvacancies.org/jobs/organization/un-habitat",
-   "deadline": "2026-10-10",
-   "fit": "Low",
-   "note": "Portuguese likely required",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": "",
+   "status": "removed",
+   "checked": "2026-12-02",
    "pack": "",
    "tries": 0
   }
