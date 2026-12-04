@@ -14,7 +14,7 @@
     "muted": ""
    },
    "ReliefWeb · architect": {
-    "last_ok": "2026-11-30",
+    "last_ok": "2026-12-04",
     "muted": ""
    },
    "ReliefWeb · housing": {
@@ -30,7 +30,7 @@
     "muted": ""
    },
    "unvacancies · engineering": {
-    "last_ok": "2026-11-30",
+    "last_ok": "2026-12-04",
     "muted": ""
    },
    "unvacancies · UNOPS": {
@@ -46,7 +46,7 @@
     "muted": ""
    },
    "UNjobs · construction": {
-    "last_ok": "2026-11-30",
+    "last_ok": "2026-12-04",
     "muted": ""
    },
    "UNjobs · infrastructure projects": {
@@ -64,28 +64,93 @@
   },
   "since": "2026-10-06",
   "outbox_tries": {},
-  "maint": "2026-12-03",
+  "maint": "2026-12-04",
   "vcheck": "2026-12-01",
   "outdated": [
    "actions/checkout@v6 → @v7"
   ],
   "ai": {
-   "rev": 604,
-   "day": "2026-12-03",
+   "rev": 607,
+   "day": "2026-12-04",
    "used": {
-    "high": 3,
+    "high": 1,
     "low": 1
    },
    "packs": 0,
-   "hour": "2026-12-03T16",
+   "hour": "2026-12-04T08",
    "hour_used": 2,
    "blocked": {},
    "holder": ""
   },
-  "site_hash": "a0c8a54858371c7e98bd15607176c25482b93929e7ca1ed0a73d8c38c82a8cba",
-  "site_time": "2026-12-03T16:29:30.282859+00:00"
+  "site_hash": "a7417ed2d8457065ddf47cfaf93e64b1a890ffa1c3807a7fd13a2e5138d3a8e2",
+  "site_time": "2026-12-04T08:58:40.537899+00:00"
  },
  "jobs": [
+  {
+   "title": "Civil Engineer",
+   "info": "via unvacancies · engineering",
+   "link": "https://unvacancies.org/jobs/civil-engineer-N-289629",
+   "deadline": "2026-12-09",
+   "fit": "Low",
+   "note": "Found automatically (5 points)",
+   "found": "2026-12-04",
+   "status": "open",
+   "checked": "2026-12-04",
+   "pack": "",
+   "tries": 0
+  },
+  {
+   "title": "COORDINATOR, PROGRAMME MANAGEMENT, P3",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1796320854195",
+   "deadline": "",
+   "fit": "Medium",
+   "note": "Found automatically (6 points)",
+   "found": "2026-12-04",
+   "status": "open",
+   "checked": "2026-12-04",
+   "pack": "",
+   "tries": 0
+  },
+  {
+   "title": "Civil Engineer",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1796320846658",
+   "deadline": "",
+   "fit": "Medium",
+   "note": "Found automatically (9 points)",
+   "found": "2026-12-04",
+   "status": "open",
+   "checked": "2026-12-04",
+   "pack": "",
+   "tries": 0
+  },
+  {
+   "title": "Shelter & WASH Technical Officer Ukraine Dnipro",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1796317236701",
+   "deadline": "",
+   "fit": "Medium",
+   "note": "Found automatically (9 points)",
+   "found": "2026-12-04",
+   "status": "open",
+   "checked": "2026-12-04",
+   "pack": "",
+   "tries": 0
+  },
+  {
+   "title": "Project Manager (Infrastructure), Luanda",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1796306470457",
+   "deadline": "2026-12-05",
+   "fit": "Medium",
+   "note": "Found automatically (7 points)",
+   "found": "2026-12-04",
+   "status": "open",
+   "checked": "2026-12-04",
+   "pack": "",
+   "tries": 0
+  },
   {
    "title": "WASH Officer",
    "info": "via ReliefWeb · infrastructure",
@@ -824,7 +889,7 @@
    "note": "Found automatically (5 points)",
    "found": "2026-11-22",
    "status": "open",
-   "checked": "2026-11-22",
+   "checked": "2026-12-04",
    "pack": "",
    "tries": 0
   },
@@ -834,10 +899,10 @@
    "link": "https://unjobs.org/vacancies/1795323684768",
    "deadline": "",
    "fit": "Medium",
-   "note": "Found automatically (6 points)",
+   "note": "Posting removed (checked 2026-12-04)",
    "found": "2026-11-22",
-   "status": "open",
-   "checked": "2026-11-22",
+   "status": "removed",
+   "checked": "2026-12-04",
    "pack": "",
    "tries": 0
   },
@@ -850,7 +915,7 @@
    "note": "Found automatically (7 points)",
    "found": "2026-11-22",
    "status": "open",
-   "checked": "2026-11-22",
+   "checked": "2026-12-04",
    "pack": "",
    "tries": 0
   },
@@ -860,10 +925,10 @@
    "link": "https://unjobs.org/vacancies/1795253577638",
    "deadline": "",
    "fit": "Medium",
-   "note": "Found automatically (6 points)",
+   "note": "Posting removed (checked 2026-12-04)",
    "found": "2026-11-22",
-   "status": "open",
-   "checked": "2026-11-22",
+   "status": "removed",
+   "checked": "2026-12-04",
    "pack": "",
    "tries": 0
   },
@@ -873,10 +938,10 @@
    "link": "https://unjobs.org/vacancies/1794459646064",
    "deadline": "2028-03-31",
    "fit": "Medium",
-   "note": "Found automatically (8 points)",
+   "note": "Posting removed (checked 2026-12-04)",
    "found": "2026-11-22",
-   "status": "open",
-   "checked": "2026-11-22",
+   "status": "removed",
+   "checked": "2026-12-04",
    "pack": "",
    "tries": 0
   },
@@ -1719,10 +1784,10 @@
    "link": "https://unjobs.org/vacancies/1794718864489",
    "deadline": "",
    "fit": "Medium",
-   "note": "Found automatically (6 points)",
+   "note": "Posting removed (checked 2026-12-04)",
    "found": "2026-11-15",
-   "status": "open",
-   "checked": "2026-11-22",
+   "status": "removed",
+   "checked": "2026-12-04",
    "pack": "",
    "tries": 0
   },
@@ -1732,10 +1797,10 @@
    "link": "https://unjobs.org/vacancies/1794528078953",
    "deadline": "2026-11-17",
    "fit": "High",
-   "note": "Found automatically (11 points)",
+   "note": "Posting removed (checked 2026-12-04)",
    "found": "2026-11-15",
-   "status": "open",
-   "checked": "2026-11-22",
+   "status": "removed",
+   "checked": "2026-12-04",
    "pack": "retry",
    "tries": 1,
    "next": "2026-11-18"
@@ -1746,10 +1811,10 @@
    "link": "https://unjobs.org/vacancies/1794542481261",
    "deadline": "2026-11-17",
    "fit": "Medium",
-   "note": "Found automatically (8 points)",
+   "note": "Posting removed (checked 2026-12-04)",
    "found": "2026-11-15",
-   "status": "open",
-   "checked": "2026-11-22",
+   "status": "removed",
+   "checked": "2026-12-04",
    "pack": "",
    "tries": 0
   },
@@ -2910,7 +2975,7 @@
    "note": "Found automatically (9 points)",
    "found": "2026-10-24",
    "status": "open",
-   "checked": "2026-11-22",
+   "checked": "2026-12-04",
    "pack": "",
    "tries": 0
   },
@@ -3682,19 +3747,6 @@
    "tries": 0
   },
   {
-   "title": "Technical Expert for District Heating (WASH), Kyiv",
-   "info": "via UNjobs · construction",
-   "link": "https://unjobs.org/vacancies/1792058510450",
-   "deadline": "",
-   "fit": "High",
-   "note": "Posting removed (checked 2026-10-19)",
-   "found": "2026-10-15",
-   "status": "removed",
-   "checked": "2026-10-19",
-   "pack": "",
-   "tries": 0
-  },
-  {
    "title": "Senior Safeguards Coordinator, Infrastructure",
    "info": "via UNjobs · construction",
    "link": "https://unjobs.org/vacancies/1792040462591",
@@ -3704,19 +3756,6 @@
    "found": "2026-10-15",
    "status": "open",
    "checked": "2026-11-25",
-   "pack": "",
-   "tries": 0
-  },
-  {
-   "title": "Emergency WASH Officer, Kyiv",
-   "info": "via UNjobs · construction",
-   "link": "https://unjobs.org/vacancies/1792058500199",
-   "deadline": "",
-   "fit": "Medium",
-   "note": "Posting removed (checked 2026-10-19)",
-   "found": "2026-10-15",
-   "status": "removed",
-   "checked": "2026-10-19",
    "pack": "",
    "tries": 0
   },
