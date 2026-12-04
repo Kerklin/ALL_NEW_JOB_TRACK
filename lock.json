@@ -1,14 +1,14 @@
 {
  "v": 1,
- "rev": 604,
- "day": "2026-12-03",
+ "rev": 605,
+ "day": "2026-12-04",
  "used": {
-  "high": 3,
-  "low": 1
+  "high": 0,
+  "low": 0
  },
  "packs": 0,
- "hour": "2026-12-03T16",
- "hour_used": 2,
+ "hour": "2026-12-04T08",
+ "hour_used": 0,
  "blocked": {},
  "last_call": 1796315400.4883542,
  "holder": "",
@@ -40,6 +40,10 @@
   "deep:unjobs.org/vacancies/1795521704891|civilengineeralepposyria": {
    "pack": "deep-skip",
    "day": "2026-11-28"
+  },
+  "deep:unjobs.org/vacancies/1795850270451|energyengineerkiribati": {
+   "pack": "deep-skip",
+   "day": "2026-12-04"
   }
  },
  "search_day": "2026-12-03",
