@@ -6,7 +6,7 @@
     "muted": ""
    },
    "ReliefWeb · infrastructure": {
-    "last_ok": "2026-12-03",
+    "last_ok": "2026-12-05",
     "muted": ""
    },
    "ReliefWeb · shelter": {
@@ -22,7 +22,7 @@
     "muted": ""
    },
    "ReliefWeb · engineer": {
-    "last_ok": "2026-12-03",
+    "last_ok": "2026-12-05",
     "muted": ""
    },
    "ReliefWeb · Bosnia and Herzegovina": {
@@ -38,7 +38,7 @@
     "muted": ""
    },
    "unvacancies · UN-Habitat": {
-    "last_ok": "2026-12-03",
+    "last_ok": "2026-12-05",
     "muted": ""
    },
    "UNjobs · Bosnia and Herzegovina": {
@@ -54,7 +54,7 @@
     "muted": ""
    },
    "UNOPS careers": {
-    "last_ok": "2026-12-03",
+    "last_ok": "2026-12-05",
     "muted": ""
    },
    "UNICEF · construction": {
@@ -70,22 +70,35 @@
    "actions/checkout@v6 → @v7"
   ],
   "ai": {
-   "rev": 620,
+   "rev": 622,
    "day": "2026-12-05",
    "used": {
-    "high": 7,
-    "low": 3
+    "high": 8,
+    "low": 4
    },
    "packs": 0,
-   "hour": "2026-12-05T16",
+   "hour": "2026-12-05T22",
    "hour_used": 2,
    "blocked": {},
    "holder": ""
   },
-  "site_hash": "72d1bb723d2cd236bbe38b79cabe560dd0343ae9f98dede7374f5ee9daef50f1",
-  "site_time": "2026-12-05T16:33:34.580238+00:00"
+  "site_hash": "9311f80ea79281b94b223bb9c0ebf5c3d389799e0a0a3a7358e3de0339abbabb",
+  "site_time": "2026-12-05T22:47:06.172594+00:00"
  },
  "jobs": [
+  {
+   "title": "Applied AI Engineer, Programs",
+   "info": "via ReliefWeb · infrastructure",
+   "link": "https://reliefweb.int/job/4241253/applied-ai-engineer-programs",
+   "deadline": "2027-02-28",
+   "fit": "High",
+   "note": "Found automatically (10 points)",
+   "found": "2026-12-05",
+   "status": "open",
+   "checked": "2026-12-05",
+   "pack": "",
+   "tries": 0
+  },
   {
    "title": "Director, Building Engineering",
    "info": "via UNjobs · construction",

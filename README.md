@@ -4,7 +4,7 @@
 
 > ⚠️ **Your MASTER_CV is 13260 characters – only the first 7,000 are used. Shorten older roles**
 
-**104 open jobs** (🟢 47 · 🟡 44 · ⚪ 13) · AI today: 10 of 130 requests (max 16/hour) · 0 packs · 99 waiting · updated 2026-12-05 · sources working today: 6 of 15 · 🌐 **[Open the web page](https://kerklin.github.io/ALL_NEW_JOB_TRACK/)**
+**105 open jobs** (🟢 48 · 🟡 44 · ⚪ 13) · AI today: 12 of 130 requests (max 16/hour) · 0 packs · 100 waiting · updated 2026-12-05 · sources working today: 10 of 15 · 🌐 **[Open the web page](https://kerklin.github.io/ALL_NEW_JOB_TRACK/)**
 
 Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting  
 **Pack for any job:** Actions → Job search → Run workflow → paste the job's own link. **Login-only job pages:** Add file → Create new file → `inbox/any-name.txt` → paste the link and the full job text → Commit.
@@ -38,6 +38,7 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Program Manager - International Hire](https://reliefweb.int/job/4239325/program-manager-international-hire) | via ReliefWeb · infrastructure | 2026-12-31 | 26 days | 🟢 High | ⏳ queued | Found automatically (15 points) |
 | [Field Monitoring Engineer](https://reliefweb.int/job/4219684/field-monitoring-engineer) | via ReliefWeb · engineer | 2026-12-31 | 26 days | 🟢 High | ⏳ queued | Found automatically (19 points) |
 | [Project Manager](https://reliefweb.int/job/4240232/project-manager) | via ReliefWeb · housing | 2027-01-10 | 36 days | 🟢 High | ⏳ queued | Found automatically (17 points) |
+| [Applied AI Engineer, Programs](https://reliefweb.int/job/4241253/applied-ai-engineer-programs) 🆕 | via ReliefWeb · infrastructure | 2027-02-28 | 85 days | 🟢 High | ⏳ queued | Found automatically (10 points) |
 | [WASH and Shelter Programme Development Manager Nigeria Maiduguri](https://reliefweb.int/job/4240924/wash-and-shelter-programme-development-manager-nigeria-maiduguri) | via ReliefWeb · infrastructure | 2027-05-31 | 177 days | 🟢 High | ⏳ queued | Found automatically (22 points) |
 | [VA26P202V01 Project Manager (IP3), Sarajevo, Bosnia and Herzegovina](https://unjobs.org/vacancies/1796081351342) 🆕 | via UNjobs · Bosnia and Herzegovina | – | check | 🟢 High | ⏳ queued | Found automatically (11 points) |
 | [Construction Engineer (NO-2), TA (7 months), #139597, Bujumbura, Burundi-ESAR (Open to Burundi Nationals Only)](https://unjobs.org/vacancies/1796403653387) 🆕 | via UNjobs · infrastructure projects | – | check | 🟢 High | ⏳ queued | Found automatically (10 points) |
@@ -390,19 +391,19 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | Source | Last worked |
 |---|---|
 | ReliefWeb · construction | 2026-12-04 |
-| ReliefWeb · infrastructure | 2026-12-03 |
+| ReliefWeb · infrastructure | 2026-12-05 |
 | ReliefWeb · shelter | 2026-12-05 |
 | ReliefWeb · architect | 2026-12-05 |
 | ReliefWeb · housing | 2026-12-04 |
-| ReliefWeb · engineer | 2026-12-03 |
+| ReliefWeb · engineer | 2026-12-05 |
 | ReliefWeb · Bosnia and Herzegovina | 2026-12-05 |
 | unvacancies · engineering | 2026-12-05 |
 | unvacancies · UNOPS | 2026-12-04 |
-| unvacancies · UN-Habitat | 2026-12-03 |
+| unvacancies · UN-Habitat | 2026-12-05 |
 | UNjobs · Bosnia and Herzegovina | 2026-12-05 |
 | UNjobs · construction | 2026-12-05 |
 | UNjobs · infrastructure projects | 2026-12-04 |
-| UNOPS careers | 2026-12-03 |
+| UNOPS careers | 2026-12-05 |
 | UNICEF · construction | 2026-11-10 |
 
 </details>
