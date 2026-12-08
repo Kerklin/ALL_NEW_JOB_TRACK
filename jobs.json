@@ -2,7 +2,7 @@
  "meta": {
   "sources": {
    "ReliefWeb · construction": {
-    "last_ok": "2026-12-07",
+    "last_ok": "2026-12-08",
     "muted": ""
    },
    "ReliefWeb · infrastructure": {
@@ -18,7 +18,7 @@
     "muted": ""
    },
    "ReliefWeb · housing": {
-    "last_ok": "2026-12-07",
+    "last_ok": "2026-12-08",
     "muted": ""
    },
    "ReliefWeb · engineer": {
@@ -34,7 +34,7 @@
     "muted": ""
    },
    "unvacancies · UNOPS": {
-    "last_ok": "2026-12-07",
+    "last_ok": "2026-12-08",
     "muted": ""
    },
    "unvacancies · UN-Habitat": {
@@ -50,7 +50,7 @@
     "muted": ""
    },
    "UNjobs · infrastructure projects": {
-    "last_ok": "2026-12-07",
+    "last_ok": "2026-12-08",
     "muted": ""
    },
    "UNOPS careers": {
@@ -70,22 +70,87 @@
    "actions/checkout@v6 → @v7"
   ],
   "ai": {
-   "rev": 644,
+   "rev": 647,
    "day": "2026-12-08",
    "used": {
-    "high": 4,
-    "low": 2
+    "high": 5,
+    "low": 3
    },
    "packs": 0,
-   "hour": "2026-12-08T11",
+   "hour": "2026-12-08T22",
    "hour_used": 2,
    "blocked": {},
    "holder": ""
   },
-  "site_hash": "c0b4dc2a636c11336699e24e1e6cdcf89635880f4be83431081ddde4ce7faa19",
-  "site_time": "2026-12-08T11:13:11.686380+00:00"
+  "site_hash": "8a8a3bb51c78a45812182223215fafe9acb8ff46a87c50d22e3e65549886dbd1",
+  "site_time": "2026-12-08T22:23:19.800985+00:00"
  },
  "jobs": [
+  {
+   "title": "WASH Technical Lead for Ukraine",
+   "info": "via ReliefWeb · housing",
+   "link": "https://reliefweb.int/job/4241749/wash-technical-lead-ukraine",
+   "deadline": "2026-12-31",
+   "fit": "High",
+   "note": "Found automatically (30 points)",
+   "found": "2026-12-08",
+   "status": "open",
+   "checked": "2026-12-08",
+   "pack": "",
+   "tries": 0
+  },
+  {
+   "title": "Project Manager Senegal",
+   "info": "via ReliefWeb · housing",
+   "link": "https://reliefweb.int/job/4241724/project-manager-senegal",
+   "deadline": "2026-12-24",
+   "fit": "High",
+   "note": "Found automatically (10 points)",
+   "found": "2026-12-08",
+   "status": "open",
+   "checked": "2026-12-08",
+   "pack": "",
+   "tries": 0
+  },
+  {
+   "title": "Digital Infrastructure Engineer - AI Infrastructure and Strategic Technologies - based in Luxembourg",
+   "info": "via UNjobs · infrastructure projects",
+   "link": "https://unjobs.org/vacancies/1796734651643",
+   "deadline": "",
+   "fit": "Medium",
+   "note": "Found automatically (6 points)",
+   "found": "2026-12-08",
+   "status": "open",
+   "checked": "2026-12-08",
+   "pack": "",
+   "tries": 0
+  },
+  {
+   "title": "Senior Shelter Assistant, Kharkiv, Ukraine",
+   "info": "via UNjobs · infrastructure projects",
+   "link": "https://unjobs.org/vacancies/1796706534439",
+   "deadline": "",
+   "fit": "High",
+   "note": "Found automatically (12 points)",
+   "found": "2026-12-08",
+   "status": "open",
+   "checked": "2026-12-08",
+   "pack": "",
+   "tries": 0
+  },
+  {
+   "title": "Site Engineer (Civil), Blantyre",
+   "info": "via UNjobs · infrastructure projects",
+   "link": "https://unjobs.org/vacancies/1796702459999",
+   "deadline": "2026-12-31",
+   "fit": "Medium",
+   "note": "Found automatically (7 points)",
+   "found": "2026-12-08",
+   "status": "open",
+   "checked": "2026-12-08",
+   "pack": "",
+   "tries": 0
+  },
   {
    "title": "WASH Sector Sub-National Co-Coordinator Syria Aleppo",
    "info": "via ReliefWeb · shelter",

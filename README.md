@@ -4,7 +4,7 @@
 
 > ⚠️ **Your MASTER_CV is 13260 characters – only the first 7,000 are used. Shorten older roles**
 
-**98 open jobs** (🟢 45 · 🟡 42 · ⚪ 11) · AI today: 6 of 130 requests (max 16/hour) · 0 packs · 93 waiting · updated 2026-12-08 · sources working today: 6 of 15 · 🌐 **[Open the web page](https://kerklin.github.io/ALL_NEW_JOB_TRACK/)**
+**103 open jobs** (🟢 48 · 🟡 44 · ⚪ 11) · AI today: 8 of 130 requests (max 16/hour) · 0 packs · 98 waiting · updated 2026-12-08 · sources working today: 10 of 15 · 🌐 **[Open the web page](https://kerklin.github.io/ALL_NEW_JOB_TRACK/)**
 
 Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting  
 **Pack for any job:** Actions → Job search → Run workflow → paste the job's own link. **Login-only job pages:** Add file → Create new file → `inbox/any-name.txt` → paste the link and the full job text → Commit.
@@ -30,12 +30,15 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Consultance – Gestionnaire Technique de Projets d’Abri – Shelter Research Unit (SRU) – Afrique de l’Est (AE)](https://reliefweb.int/job/4240135/consultance-gestionnaire-technique-de-projets-dabri-shelter-research-unit-sru-afrique-de-lest-ae) | via ReliefWeb · construction | 2026-12-15 | 🔴 7 days | 🟢 High | ⏳ queued | Found automatically (14 points) |
 | [Programme Manager Ukraine](https://reliefweb.int/job/4238714/programme-manager-ukraine) | via ReliefWeb · shelter | 2026-12-15 | 🔴 7 days | 🟢 High | ⏳ queued | Found automatically (14 points) |
 | [WATER AND SANITATION MANAGER - CONSTRUCTION (M/F/D)](https://reliefweb.int/job/4238906/water-and-sanitation-manager-construction-mfd) | via ReliefWeb · infrastructure | 2026-12-17 | 9 days | 🟢 High | ⏳ queued | Found automatically (12 points) |
+| [Project Manager Senegal](https://reliefweb.int/job/4241724/project-manager-senegal) 🆕 | via ReliefWeb · housing | 2026-12-24 | 16 days | 🟢 High | ⏳ queued | Found automatically (10 points) |
+| [WASH Technical Lead for Ukraine](https://reliefweb.int/job/4241749/wash-technical-lead-ukraine) 🆕 | via ReliefWeb · housing | 2026-12-31 | 23 days | 🟢 High | ⏳ queued | Found automatically (30 points) |
 | [Project Manager, Health Infrastructure (Surkhet, Nepal)](https://reliefweb.int/job/4237408/project-manager-health-infrastructure-surkhet-nepal) | via ReliefWeb · construction | 2026-12-31 | 23 days | 🟢 High | ⏳ queued | Found automatically (22 points) |
 | [Program Manager - International Hire](https://reliefweb.int/job/4239325/program-manager-international-hire) | via ReliefWeb · infrastructure | 2026-12-31 | 23 days | 🟢 High | ⏳ queued | Found automatically (15 points) |
 | [Field Monitoring Engineer](https://reliefweb.int/job/4219684/field-monitoring-engineer) | via ReliefWeb · engineer | 2026-12-31 | 23 days | 🟢 High | ⏳ queued | Found automatically (19 points) |
 | [Project Manager](https://reliefweb.int/job/4240232/project-manager) | via ReliefWeb · housing | 2027-01-10 | 33 days | 🟢 High | ⏳ queued | Found automatically (17 points) |
 | [Applied AI Engineer, Programs](https://reliefweb.int/job/4241253/applied-ai-engineer-programs) | via ReliefWeb · infrastructure | 2027-02-28 | 82 days | 🟢 High | ⏳ queued | Found automatically (10 points) |
 | [WASH and Shelter Programme Development Manager Nigeria Maiduguri](https://reliefweb.int/job/4240924/wash-and-shelter-programme-development-manager-nigeria-maiduguri) | via ReliefWeb · infrastructure | 2027-05-31 | 174 days | 🟢 High | ⏳ queued | Found automatically (22 points) |
+| [Senior Shelter Assistant, Kharkiv, Ukraine](https://unjobs.org/vacancies/1796706534439) 🆕 | via UNjobs · infrastructure projects | – | check | 🟢 High | ⏳ queued | Found automatically (12 points) |
 | [Infrastructure Field Engineer (Consultant), Mykolaiv, Ukraine](https://unjobs.org/vacancies/1796644839186) 🆕 | via UNjobs · construction | – | check | 🟢 High | ⏳ queued | Found automatically (15 points) |
 | [Civil Engineer Expert, Palangkaraya, Indonesia](https://unjobs.org/vacancies/1796468022874) 🆕 | via UNjobs · infrastructure projects | – | check | 🟢 High | ⏳ queued | Found automatically (11 points) |
 | [VA26P202V01 Project Manager (IP3), Sarajevo, Bosnia and Herzegovina](https://unjobs.org/vacancies/1796081351342) | via UNjobs · Bosnia and Herzegovina | – | check | 🟢 High | ⏳ queued | Found automatically (11 points) |
@@ -65,6 +68,8 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Project Manager - Ukraine](https://reliefweb.int/job/4240143/project-manager-ukraine) | via ReliefWeb · infrastructure | 2026-12-16 | 8 days | 🟡 Medium | ⏳ queued | Found automatically (9 points) |
 | [Irrigation And Rural Infrastructure Engineer](https://unvacancies.org/jobs/irrigation-and-rural-infrastructure-engineer--2602357) | via unvacancies · engineering | 2026-12-17 | 9 days | 🟡 Medium | ⏳ queued | Found automatically (6 points) |
 | [CON 2026 068 \| Shelter and Social Infrastructure Consultant (Field Engineering)](https://unvacancies.org/jobs/con-2026-068-shelter-and-social-infrastructure-consultant-field-engineering-OM-24438) 🆕 | via unvacancies · engineering | 2026-12-20 | 12 days | 🟡 Medium | ⏳ queued | Found automatically (9 points) |
+| [Site Engineer (Civil), Blantyre](https://unjobs.org/vacancies/1796702459999) 🆕 | via UNjobs · infrastructure projects | 2026-12-31 | 23 days | 🟡 Medium | ⏳ queued | Found automatically (7 points) |
+| [Digital Infrastructure Engineer - AI Infrastructure and Strategic Technologies - based in Luxembourg](https://unjobs.org/vacancies/1796734651643) 🆕 | via UNjobs · infrastructure projects | – | check | 🟡 Medium | ⏳ queued | Found automatically (6 points) |
 | [Building Maintenance Technician](https://unjobs.org/vacancies/1796685075315) 🆕 | via UNjobs · construction | – | check | 🟡 Medium | ⏳ queued | Found automatically (6 points) |
 | [CON 2026 068 \| Shelter and Social Infrastructure Consultant (Field Engineering), Manila](https://unjobs.org/vacancies/1796623239774) 🆕 | via UNjobs · construction | – | check | 🟡 Medium | ⏳ queued | Found automatically (9 points) |
 | [Infrastructure Project Manager](https://unjobs.org/vacancies/1796360486823) 🆕 | via UNjobs · infrastructure projects | – | check | 🟡 Medium | ⏳ queued | Found automatically (7 points) |
@@ -392,19 +397,19 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 
 | Source | Last worked |
 |---|---|
-| ReliefWeb · construction | 2026-12-07 |
+| ReliefWeb · construction | 2026-12-08 |
 | ReliefWeb · infrastructure | 2026-12-07 |
 | ReliefWeb · shelter | 2026-12-08 |
 | ReliefWeb · architect | 2026-12-08 |
-| ReliefWeb · housing | 2026-12-07 |
+| ReliefWeb · housing | 2026-12-08 |
 | ReliefWeb · engineer | 2026-12-07 |
 | ReliefWeb · Bosnia and Herzegovina | 2026-12-08 |
 | unvacancies · engineering | 2026-12-08 |
-| unvacancies · UNOPS | 2026-12-07 |
+| unvacancies · UNOPS | 2026-12-08 |
 | unvacancies · UN-Habitat | 2026-12-07 |
 | UNjobs · Bosnia and Herzegovina | 2026-12-08 |
 | UNjobs · construction | 2026-12-08 |
-| UNjobs · infrastructure projects | 2026-12-07 |
+| UNjobs · infrastructure projects | 2026-12-08 |
 | UNOPS careers | 2026-12-07 |
 | UNICEF · construction | 2026-11-10 |
 
