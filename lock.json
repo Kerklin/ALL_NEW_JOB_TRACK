@@ -1,14 +1,14 @@
 {
  "v": 1,
- "rev": 644,
+ "rev": 645,
  "day": "2026-12-08",
  "used": {
   "high": 4,
   "low": 2
  },
  "packs": 0,
- "hour": "2026-12-08T11",
- "hour_used": 2,
+ "hour": "2026-12-08T14",
+ "hour_used": 0,
  "blocked": {},
  "last_call": 1796728406.7988899,
  "holder": "",
@@ -48,6 +48,10 @@
   "deep:unjobs.org/vacancies/1795743845574|energyengineerkiribati": {
    "pack": "deep-skip",
    "day": "2026-12-04"
+  },
+  "deep:reliefweb.int/job/4240424/mechanical-site-engineer-rehabilitation-wastewater-pump-stations-networks-and-stormwater-basins|mechanicalsiteengineerrehabilitationofwastewaterpumpstationsnetworksandstormwaterbasins": {
+   "pack": "deep-skip",
+   "day": "2026-12-08"
   }
  },
  "search_day": "2026-12-08",
