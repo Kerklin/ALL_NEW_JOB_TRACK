@@ -1,14 +1,14 @@
 {
  "v": 1,
- "rev": 647,
- "day": "2026-12-08",
+ "rev": 648,
+ "day": "2026-12-09",
  "used": {
-  "high": 5,
-  "low": 3
+  "high": 0,
+  "low": 0
  },
  "packs": 0,
- "hour": "2026-12-08T22",
- "hour_used": 2,
+ "hour": "2026-12-09T00",
+ "hour_used": 0,
  "blocked": {},
  "last_call": 1796768616.1682599,
  "holder": "",
@@ -52,6 +52,10 @@
   "deep:reliefweb.int/job/4240424/mechanical-site-engineer-rehabilitation-wastewater-pump-stations-networks-and-stormwater-basins|mechanicalsiteengineerrehabilitationofwastewaterpumpstationsnetworksandstormwaterbasins": {
    "pack": "deep-skip",
    "day": "2026-12-08"
+  },
+  "deep:reliefweb.int/job/4240008/specialiste-wash-rca|specialistewashrca": {
+   "pack": "deep-skip",
+   "day": "2026-12-09"
   }
  },
  "search_day": "2026-12-08",
