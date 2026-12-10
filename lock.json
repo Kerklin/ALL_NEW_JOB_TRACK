@@ -1,14 +1,14 @@
 {
  "v": 1,
- "rev": 658,
+ "rev": 659,
  "day": "2026-12-10",
  "used": {
   "high": 3,
   "low": 1
  },
  "packs": 0,
- "hour": "2026-12-10T09",
- "hour_used": 2,
+ "hour": "2026-12-10T18",
+ "hour_used": 0,
  "blocked": {},
  "last_call": 1796896793.2768865,
  "holder": "",
@@ -56,6 +56,10 @@
   "deep:reliefweb.int/job/4240008/specialiste-wash-rca|specialistewashrca": {
    "pack": "deep-skip",
    "day": "2026-12-09"
+  },
+  "deep:unjobs.org/vacancies/1795842091663|wathabenergyprojectmanager": {
+   "pack": "deep-skip",
+   "day": "2026-12-10"
   }
  },
  "search_day": "2026-12-10",
