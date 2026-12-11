@@ -2,7 +2,7 @@
  "meta": {
   "sources": {
    "ReliefWeb · construction": {
-    "last_ok": "2026-12-08",
+    "last_ok": "2026-12-11",
     "muted": ""
    },
    "ReliefWeb · infrastructure": {
@@ -18,7 +18,7 @@
     "muted": ""
    },
    "ReliefWeb · housing": {
-    "last_ok": "2026-12-08",
+    "last_ok": "2026-12-11",
     "muted": ""
    },
    "ReliefWeb · engineer": {
@@ -34,7 +34,7 @@
     "muted": ""
    },
    "unvacancies · UNOPS": {
-    "last_ok": "2026-12-08",
+    "last_ok": "2026-12-11",
     "muted": ""
    },
    "unvacancies · UN-Habitat": {
@@ -50,7 +50,7 @@
     "muted": ""
    },
    "UNjobs · infrastructure projects": {
-    "last_ok": "2026-12-08",
+    "last_ok": "2026-12-11",
     "muted": ""
    },
    "UNOPS careers": {
@@ -64,28 +64,80 @@
   },
   "since": "2026-10-06",
   "outbox_tries": {},
-  "maint": "2026-12-10",
+  "maint": "2026-12-11",
   "vcheck": "2026-12-08",
   "outdated": [
    "actions/checkout@v6 → @v7"
   ],
   "ai": {
-   "rev": 658,
-   "day": "2026-12-10",
+   "rev": 661,
+   "day": "2026-12-11",
    "used": {
-    "high": 3,
+    "high": 1,
     "low": 1
    },
    "packs": 0,
-   "hour": "2026-12-10T09",
+   "hour": "2026-12-11T03",
    "hour_used": 2,
    "blocked": {},
    "holder": ""
   },
-  "site_hash": "4b7269c7eaf326ea32aaa970ca27cc4cd2c4c1fcd3a3e9045a0e9f6f0a707f75",
-  "site_time": "2026-12-10T09:59:26.296245+00:00"
+  "site_hash": "84b58f2c0629484a4c73cff8c9ec34498140690dd3dc76bd9a1da460658c16a1",
+  "site_time": "2026-12-11T03:04:13.251578+00:00"
  },
  "jobs": [
+  {
+   "title": "Shelter and Social Infrastructure Consultant (Field Engineering)",
+   "info": "via ReliefWeb · construction",
+   "link": "https://reliefweb.int/job/4242063/shelter-and-social-infrastructure-consultant-field-engineering",
+   "deadline": "2026-12-20",
+   "fit": "High",
+   "note": "Found automatically (21 points)",
+   "found": "2026-12-11",
+   "status": "open",
+   "checked": "2026-12-11",
+   "pack": "",
+   "tries": 0
+  },
+  {
+   "title": "Lead Architect",
+   "info": "via unvacancies · UNOPS",
+   "link": "https://unvacancies.org/jobs/lead-architect-OPS-5495",
+   "deadline": "2026-12-15",
+   "fit": "Low",
+   "note": "Found automatically (5 points)",
+   "found": "2026-12-11",
+   "status": "open",
+   "checked": "2026-12-11",
+   "pack": "",
+   "tries": 0
+  },
+  {
+   "title": "Infrastructure Project Manager",
+   "info": "via UNjobs · infrastructure projects",
+   "link": "https://unjobs.org/vacancies/1796878890548",
+   "deadline": "",
+   "fit": "Medium",
+   "note": "Found automatically (8 points)",
+   "found": "2026-12-11",
+   "status": "open",
+   "checked": "2026-12-11",
+   "pack": "",
+   "tries": 0
+  },
+  {
+   "title": "Lead Architect, Home Based",
+   "info": "via UNjobs · infrastructure projects",
+   "link": "https://unjobs.org/vacancies/1796896864166",
+   "deadline": "2026-12-15",
+   "fit": "High",
+   "note": "Found automatically (16 points)",
+   "found": "2026-12-11",
+   "status": "open",
+   "checked": "2026-12-11",
+   "pack": "",
+   "tries": 0
+  },
   {
    "title": "Chief of Section, Engineering, Naqoura, Lebanon",
    "info": "via UNjobs · construction",
@@ -1015,10 +1067,10 @@
    "link": "https://unjobs.org/vacancies/1795669329813",
    "deadline": "",
    "fit": "Medium",
-   "note": "Found automatically (9 points)",
+   "note": "Posting removed (checked 2026-12-11)",
    "found": "2026-11-26",
-   "status": "open",
-   "checked": "2026-11-26",
+   "status": "removed",
+   "checked": "2026-12-11",
    "pack": "",
    "tries": 0
   },
@@ -1028,10 +1080,10 @@
    "link": "https://unjobs.org/vacancies/1795651287318",
    "deadline": "2026-12-01",
    "fit": "Medium",
-   "note": "Found automatically (6 points)",
+   "note": "Posting removed (checked 2026-12-11)",
    "found": "2026-11-26",
-   "status": "open",
-   "checked": "2026-11-26",
+   "status": "removed",
+   "checked": "2026-12-11",
    "pack": "",
    "tries": 0
   },
@@ -1044,7 +1096,7 @@
    "note": "Found automatically (5 points)",
    "found": "2026-11-26",
    "status": "open",
-   "checked": "2026-11-26",
+   "checked": "2026-12-11",
    "pack": "",
    "tries": 0
   },
@@ -1981,7 +2033,7 @@
    "note": "Found automatically (19 points)",
    "found": "2026-11-18",
    "status": "open",
-   "checked": "2026-11-26",
+   "checked": "2026-12-11",
    "pack": "",
    "tries": 0
   },
@@ -1991,10 +2043,10 @@
    "link": "https://reliefweb.int/job/4237881/wash-engineer-mindanao-filipino-nationals-only",
    "deadline": "2026-12-10",
    "fit": "High",
-   "note": "Found automatically (30 points)",
+   "note": "Posting removed (checked 2026-12-11)",
    "found": "2026-11-18",
-   "status": "open",
-   "checked": "2026-11-26",
+   "status": "removed",
+   "checked": "2026-12-11",
    "pack": "",
    "tries": 0
   },
@@ -2004,10 +2056,10 @@
    "link": "https://unjobs.org/vacancies/1794974487378",
    "deadline": "2026-11-23",
    "fit": "High",
-   "note": "Found automatically (15 points)",
+   "note": "Posting removed (checked 2026-12-11)",
    "found": "2026-11-18",
-   "status": "open",
-   "checked": "2026-11-26",
+   "status": "removed",
+   "checked": "2026-12-11",
    "pack": "retry",
    "tries": 1,
    "next": "2026-11-23"
@@ -2383,10 +2435,10 @@
    "link": "https://unjobs.org/vacancies/1794283274464",
    "deadline": "2026-11-24",
    "fit": "Medium",
-   "note": "Found automatically (8 points)",
+   "note": "Posting removed (checked 2026-12-11)",
    "found": "2026-11-11",
-   "status": "open",
-   "checked": "2026-11-26",
+   "status": "removed",
+   "checked": "2026-12-11",
    "pack": "",
    "tries": 0
   },
@@ -2396,10 +2448,10 @@
    "link": "https://unjobs.org/vacancies/1794232891034",
    "deadline": "2026-11-16",
    "fit": "Medium",
-   "note": "Found automatically (8 points)",
+   "note": "Posting removed (checked 2026-12-11)",
    "found": "2026-11-11",
-   "status": "open",
-   "checked": "2026-11-26",
+   "status": "removed",
+   "checked": "2026-12-11",
    "pack": "",
    "tries": 0
   },
@@ -2747,10 +2799,10 @@
    "link": "https://unjobs.org/vacancies/1793714480909",
    "deadline": "2026-11-25",
    "fit": "Medium",
-   "note": "Found automatically (9 points)",
+   "note": "Posting removed (checked 2026-12-11)",
    "found": "2026-11-03",
-   "status": "open",
-   "checked": "2026-11-26",
+   "status": "removed",
+   "checked": "2026-12-11",
    "pack": "",
    "tries": 0
   },
@@ -4237,19 +4289,6 @@
    "found": "2026-10-13",
    "status": "removed",
    "checked": "2026-10-28",
-   "pack": "",
-   "tries": 0
-  },
-  {
-   "title": "Environmental Engineering Specialist (Hazardous Waste Management), Dushanbe, Tajikistan",
-   "info": "via UNjobs · construction",
-   "link": "https://unjobs.org/vacancies/1791805833982",
-   "deadline": "2026-10-26",
-   "fit": "Medium",
-   "note": "Posting removed (checked 2026-11-01)",
-   "found": "2026-10-12",
-   "status": "removed",
-   "checked": "2026-11-01",
    "pack": "",
    "tries": 0
   },
