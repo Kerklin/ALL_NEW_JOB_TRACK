@@ -14,7 +14,7 @@
     "muted": ""
    },
    "ReliefWeb · architect": {
-    "last_ok": "2026-12-11",
+    "last_ok": "2026-12-13",
     "muted": ""
    },
    "ReliefWeb · housing": {
@@ -30,7 +30,7 @@
     "muted": ""
    },
    "unvacancies · engineering": {
-    "last_ok": "2026-12-11",
+    "last_ok": "2026-12-13",
     "muted": ""
    },
    "unvacancies · UNOPS": {
@@ -46,7 +46,7 @@
     "muted": ""
    },
    "UNjobs · construction": {
-    "last_ok": "2026-12-11",
+    "last_ok": "2026-12-13",
     "muted": ""
    },
    "UNjobs · infrastructure projects": {
@@ -64,28 +64,41 @@
   },
   "since": "2026-10-06",
   "outbox_tries": {},
-  "maint": "2026-12-12",
+  "maint": "2026-12-13",
   "vcheck": "2026-12-08",
   "outdated": [
    "actions/checkout@v6 → @v7"
   ],
   "ai": {
-   "rev": 669,
-   "day": "2026-12-12",
+   "rev": 673,
+   "day": "2026-12-13",
    "used": {
-    "high": 3,
+    "high": 1,
     "low": 1
    },
    "packs": 0,
-   "hour": "2026-12-12T10",
+   "hour": "2026-12-13T01",
    "hour_used": 2,
    "blocked": {},
    "holder": ""
   },
-  "site_hash": "250fb55b5e6f270cb9cd169f292190e13d2a655b27fc2dce85839dd7942eb8b8",
-  "site_time": "2026-12-12T10:10:12.228701+00:00"
+  "site_hash": "0f663538536395970875b83a21fcd7c90067809b5c29f5c5be819528a662d7a3",
+  "site_time": "2026-12-13T01:58:20.924802+00:00"
  },
  "jobs": [
+  {
+   "title": "Construction Management Associate Engineer, Zanzibar, Tanzania",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1797019267979",
+   "deadline": "2026-12-16",
+   "fit": "Medium",
+   "note": "Found automatically (8 points)",
+   "found": "2026-12-13",
+   "status": "open",
+   "checked": "2026-12-13",
+   "pack": "",
+   "tries": 0
+  },
   {
    "title": "Civil Engineer - Earthquake / Seismic Engineering and Infrastructure",
    "info": "via ReliefWeb · shelter",
@@ -1161,7 +1174,7 @@
    "note": "Found automatically (8 points)",
    "found": "2026-11-27",
    "status": "open",
-   "checked": "2026-11-27",
+   "checked": "2026-12-13",
    "pack": "",
    "tries": 0
   },
@@ -1171,10 +1184,10 @@
    "link": "https://unjobs.org/vacancies/1795755690002",
    "deadline": "",
    "fit": "Medium",
-   "note": "Found automatically (6 points)",
+   "note": "Posting removed (checked 2026-12-13)",
    "found": "2026-11-27",
-   "status": "open",
-   "checked": "2026-11-27",
+   "status": "removed",
+   "checked": "2026-12-13",
    "pack": "",
    "tries": 0
   },
@@ -1187,7 +1200,7 @@
    "note": "Found automatically (13 points)",
    "found": "2026-11-27",
    "status": "open",
-   "checked": "2026-11-27",
+   "checked": "2026-12-13",
    "pack": "",
    "tries": 0
   },
@@ -1197,10 +1210,10 @@
    "link": "https://unjobs.org/vacancies/1795743845574",
    "deadline": "2026-12-04",
    "fit": "High",
-   "note": "Found automatically (13 points)",
+   "note": "Posting removed (checked 2026-12-13)",
    "found": "2026-11-27",
-   "status": "open",
-   "checked": "2026-11-27",
+   "status": "removed",
+   "checked": "2026-12-13",
    "pack": "",
    "tries": 0
   },
@@ -1213,7 +1226,7 @@
    "note": "Found automatically (10 points)",
    "found": "2026-11-27",
    "status": "open",
-   "checked": "2026-11-27",
+   "checked": "2026-12-13",
    "pack": "",
    "tries": 0
   },
@@ -1994,7 +2007,7 @@
    "note": "Found automatically (6 points)",
    "found": "2026-11-19",
    "status": "open",
-   "checked": "2026-11-27",
+   "checked": "2026-12-13",
    "pack": "",
    "tries": 0
   },
@@ -2017,10 +2030,10 @@
    "link": "https://unjobs.org/vacancies/1795082503084",
    "deadline": "",
    "fit": "High",
-   "note": "Found automatically (11 points)",
+   "note": "Posting removed (checked 2026-12-13)",
    "found": "2026-11-19",
-   "status": "open",
-   "checked": "2026-11-27",
+   "status": "removed",
+   "checked": "2026-12-13",
    "pack": "",
    "tries": 0
   },
@@ -2030,10 +2043,10 @@
    "link": "https://unjobs.org/vacancies/1794996082781",
    "deadline": "2026-12-02",
    "fit": "High",
-   "note": "Found automatically (11 points)",
+   "note": "Posting removed (checked 2026-12-13)",
    "found": "2026-11-19",
-   "status": "open",
-   "checked": "2026-11-27",
+   "status": "removed",
+   "checked": "2026-12-13",
    "pack": "",
    "tries": 0
   },
@@ -2043,10 +2056,10 @@
    "link": "https://unjobs.org/vacancies/1795075281189",
    "deadline": "2026-12-03",
    "fit": "High",
-   "note": "Found automatically (11 points)",
+   "note": "Posting removed (checked 2026-12-13)",
    "found": "2026-11-19",
-   "status": "open",
-   "checked": "2026-11-27",
+   "status": "removed",
+   "checked": "2026-12-13",
    "pack": "",
    "tries": 0
   },
@@ -3539,19 +3552,6 @@
    "tries": 0
   },
   {
-   "title": "Resident Engineer (1 position), Somalia",
-   "info": "via UNjobs · construction",
-   "link": "https://unjobs.org/vacancies/1793049721853",
-   "deadline": "2026-10-28",
-   "fit": "High",
-   "note": "Posting removed (checked 2026-11-04)",
-   "found": "2026-10-27",
-   "status": "removed",
-   "checked": "2026-11-04",
-   "pack": "",
-   "tries": 0
-  },
-  {
    "title": "CfA 23-10/26 Field Engineer, Solidarity Fund, Sarajevo",
    "info": "via UNjobs · infrastructure projects",
    "link": "https://unjobs.org/vacancies/1793030445542",
@@ -3639,19 +3639,6 @@
    "found": "2026-10-24",
    "status": "removed",
    "checked": "2026-10-30",
-   "pack": "",
-   "tries": 0
-  },
-  {
-   "title": "Senior Infrastructure Specialist, Manila, Philippines",
-   "info": "via UNjobs · infrastructure projects",
-   "link": "https://unjobs.org/vacancies/1792816249783",
-   "deadline": "2026-10-28",
-   "fit": "Medium",
-   "note": "Posting removed (checked 2026-11-07)",
-   "found": "2026-10-24",
-   "status": "removed",
-   "checked": "2026-11-07",
    "pack": "",
    "tries": 0
   },
@@ -3890,32 +3877,6 @@
    "tries": 0
   },
   {
-   "title": "Project Manager - Infrastructure (Integrated Solid Waste Management), Colombo",
-   "info": "via UNjobs · construction",
-   "link": "https://unjobs.org/vacancies/1792620224351",
-   "deadline": "",
-   "fit": "High",
-   "note": "Posting removed (checked 2026-10-28)",
-   "found": "2026-10-22",
-   "status": "removed",
-   "checked": "2026-10-28",
-   "pack": "",
-   "tries": 0
-  },
-  {
-   "title": "WASH Specialist",
-   "info": "via UNjobs · construction",
-   "link": "https://unjobs.org/vacancies/1792620248427",
-   "deadline": "",
-   "fit": "Medium",
-   "note": "Posting removed (checked 2026-10-28)",
-   "found": "2026-10-22",
-   "status": "removed",
-   "checked": "2026-10-28",
-   "pack": "",
-   "tries": 0
-  },
-  {
    "title": "WASH & Rehabilitation Officer (Roster), Aleppo, Syria",
    "info": "via UNjobs · infrastructure projects",
    "link": "https://unjobs.org/vacancies/1789738262027",
@@ -4150,19 +4111,6 @@
    "tries": 0
   },
   {
-   "title": "Technical Engineer Consultant",
-   "info": "via unvacancies · engineering",
-   "link": "https://unvacancies.org/jobs/technical-engineer-consultant-chisinau-moldova-8-months-remote-F-596343",
-   "deadline": "2026-10-28",
-   "fit": "Low",
-   "note": "Found automatically (5 points)",
-   "found": "2026-10-16",
-   "status": "open",
-   "checked": "2026-12-09",
-   "pack": "",
-   "tries": 0
-  },
-  {
    "title": "Technical Engineer Consultant, Chisinau, Moldova, 8 months (Remote)",
    "info": "via UNjobs · construction",
    "link": "https://unjobs.org/vacancies/1792083758670",
@@ -4384,19 +4332,6 @@
    "tries": 0
   },
   {
-   "title": "Technical support for WASH in Schools and Systems Strengthening, Madhesh Province (National, Office based with travel), 6 months, Janakpur, Nepal",
-   "info": "via UNjobs · construction",
-   "link": "https://unjobs.org/vacancies/1791824450489",
-   "deadline": "",
-   "fit": "High",
-   "note": "Posting removed (checked 2026-10-28)",
-   "found": "2026-10-13",
-   "status": "removed",
-   "checked": "2026-10-28",
-   "pack": "",
-   "tries": 0
-  },
-  {
    "title": "National Building Code Adviser - STA",
    "info": "via UNjobs · construction",
    "link": "https://unjobs.org/vacancies/1791781328274",
@@ -4497,19 +4432,6 @@
    "found": "2026-10-06",
    "status": "removed",
    "checked": "2026-11-13",
-   "pack": "",
-   "tries": 0
-  },
-  {
-   "title": "Skills Adviser Building, Construction & Workforce Development",
-   "info": "via UNjobs · construction",
-   "link": "https://unjobs.org/vacancies/1791176514795",
-   "deadline": "",
-   "fit": "Medium",
-   "note": "Posting removed (checked 2026-10-28)",
-   "found": "2026-10-06",
-   "status": "removed",
-   "checked": "2026-10-28",
    "pack": "",
    "tries": 0
   },
