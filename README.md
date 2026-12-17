@@ -4,7 +4,7 @@
 
 > ⚠️ **Your MASTER_CV is 13260 characters – only the first 7,000 are used. Shorten older roles**
 
-**107 open jobs** (🟢 45 · 🟡 53 · ⚪ 9) · AI today: 6 of 130 requests (max 16/hour) · 0 packs · 102 waiting · updated 2026-12-17 · sources working today: 7 of 15 · 🌐 **[Open the web page](https://kerklin.github.io/ALL_NEW_JOB_TRACK/)**
+**110 open jobs** (🟢 46 · 🟡 55 · ⚪ 9) · AI today: 6 of 130 requests (max 16/hour) · 0 packs · 105 waiting · updated 2026-12-17 · sources working today: 10 of 15 · 🌐 **[Open the web page](https://kerklin.github.io/ALL_NEW_JOB_TRACK/)**
 
 Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting  
 **Pack for any job:** Actions → Job search → Run workflow → paste the job's own link. **Login-only job pages:** Add file → Create new file → `inbox/any-name.txt` → paste the link and the full job text → Commit.
@@ -19,6 +19,7 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Wash Engineer - (1) Ar-Raqqa, (2) Aldana, (2) Damascus](https://reliefweb.int/job/4243205/wash-engineer-1-ar-raqqa-2-aldana-2-damascus) 🆕 | via ReliefWeb · infrastructure | 2026-12-27 | 10 days | 🟢 High | ⏳ queued | Found automatically (30 points) |
 | [Lead Civil Engineer, Nuku'Alofa](https://unjobs.org/vacancies/1797328869064) 🆕 | via UNjobs · construction | 2026-12-28 | 11 days | 🟢 High | ⏳ queued | Found automatically (12 points) |
 | [Consultancy services for Assessment of Psychosocial Support Pathways during and after Rehabilitation for Survivors of EO and EWIPA and Their Families](https://reliefweb.int/job/4242381/consultancy-services-assessment-psychosocial-support-pathways-during-and-after-rehabilitation-survivors-eo-and-ewipa-and-their-families) | via ReliefWeb · shelter | 2026-12-28 | 11 days | 🟢 High | ⏳ queued | Found automatically (21 points) |
+| [Program Manager – Lebanon](https://reliefweb.int/job/4243011/program-manager-lebanon) 🆕 | via ReliefWeb · shelter | 2026-12-31 | 14 days | 🟢 High | ⏳ queued | Found automatically (23 points) |
 | [Civil Engineer - Earthquake / Seismic Engineering and Infrastructure](https://reliefweb.int/job/4242404/civil-engineer-earthquake-seismic-engineering-and-infrastructure) | via ReliefWeb · shelter | 2026-12-31 | 14 days | 🟢 High | ⏳ queued | Found automatically (34 points) |
 | [Facilities Management Assistant](https://reliefweb.int/job/4242403/facilities-management-assistant) | via ReliefWeb · shelter | 2026-12-31 | 14 days | 🟢 High | ⏳ queued | Found automatically (24 points) |
 | [Civil / Construction Management Engineer](https://reliefweb.int/job/4242396/civil-construction-management-engineer) | via ReliefWeb · shelter | 2026-12-31 | 14 days | 🟢 High | ⏳ queued | Found automatically (29 points) |
@@ -65,6 +66,8 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Project Manager – AICED](https://reliefweb.int/job/4241955/project-manager-aiced) | via ReliefWeb · shelter | 2026-12-23 | 🔴 6 days | 🟡 Medium | ⏳ queued | Found automatically (8 points) |
 | [Programme Support Officer – Urban Economic Opportunities](https://reliefweb.int/job/4242389/programme-support-officer-urban-economic-opportunities) | via ReliefWeb · shelter | 2026-12-26 | 9 days | 🟡 Medium | ⏳ queued | Found automatically (8 points) |
 | [Site Engineer (Civil), Blantyre](https://unjobs.org/vacancies/1796702459999) | via UNjobs · infrastructure projects | 2026-12-31 | 14 days | 🟡 Medium | ⏳ queued | Found automatically (7 points) |
+| [National and International Call for Tender – Supply of WASH Water Supply Equipment and Materials (8 Lots) – N'Djamena, Chad – Ref. SI/SUD/SHF4172/NICT](https://reliefweb.int/job/4243238/national-and-international-call-tender-supply-wash-water-supply-equipment-and-materials-8-lots-ndjamena-chad-ref-sisudshf4172nict) 🆕 | via ReliefWeb · shelter | 2027-01-08 | 22 days | 🟡 Medium | ⏳ queued | Found automatically (6 points) |
+| [Demand planning and Stock Management Program Manager](https://reliefweb.int/job/4243184/demand-planning-and-stock-management-program-manager) 🆕 | via ReliefWeb · shelter | 2027-01-10 | 24 days | 🟡 Medium | ⏳ queued | Found automatically (6 points) |
 | [Casework Program Manager](https://reliefweb.int/job/4242367/casework-program-manager) | via ReliefWeb · shelter | 2027-01-11 | 25 days | 🟡 Medium | ⏳ queued | Found automatically (9 points) |
 | [Microsoft 365 Information Architect – SharePoint & Content Governance](https://reliefweb.int/job/4242707/microsoft-365-information-architect-sharepoint-content-governance) 🆕 | via ReliefWeb · architect | 2027-02-28 | 73 days | 🟡 Medium | ⏳ queued | Found automatically (7 points) |
 | [RF Infrastructure Specialist (French speaker), Barcelona, Spain](https://unjobs.org/vacancies/1797448286638) 🆕 | via UNjobs · construction | – | check | 🟡 Medium | ⏳ queued | Found automatically (8 points) |
@@ -409,15 +412,15 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 |---|---|
 | ReliefWeb · construction | 2026-12-11 |
 | ReliefWeb · infrastructure | 2026-12-17 |
-| ReliefWeb · shelter | 2026-12-16 |
+| ReliefWeb · shelter | 2026-12-17 |
 | ReliefWeb · architect | 2026-12-17 |
 | ReliefWeb · housing | 2026-12-11 |
 | ReliefWeb · engineer | 2026-12-17 |
-| ReliefWeb · Bosnia and Herzegovina | 2026-12-16 |
+| ReliefWeb · Bosnia and Herzegovina | 2026-12-17 |
 | unvacancies · engineering | 2026-12-17 |
 | unvacancies · UNOPS | 2026-12-11 |
 | unvacancies · UN-Habitat | 2026-12-17 |
-| UNjobs · Bosnia and Herzegovina | 2026-12-16 |
+| UNjobs · Bosnia and Herzegovina | 2026-12-17 |
 | UNjobs · construction | 2026-12-17 |
 | UNjobs · infrastructure projects | 2026-12-11 |
 | UNOPS careers | 2026-12-17 |
