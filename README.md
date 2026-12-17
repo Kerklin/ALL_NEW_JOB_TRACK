@@ -4,7 +4,7 @@
 
 > ⚠️ **Your MASTER_CV is 13260 characters – only the first 7,000 are used. Shorten older roles**
 
-**106 open jobs** (🟢 44 · 🟡 53 · ⚪ 9) · AI today: 2 of 130 requests (max 16/hour) · 0 packs · 101 waiting · updated 2026-12-17 · sources working today: 7 of 15 · 🌐 **[Open the web page](https://kerklin.github.io/ALL_NEW_JOB_TRACK/)**
+**107 open jobs** (🟢 45 · 🟡 53 · ⚪ 9) · AI today: 6 of 130 requests (max 16/hour) · 0 packs · 102 waiting · updated 2026-12-17 · sources working today: 7 of 15 · 🌐 **[Open the web page](https://kerklin.github.io/ALL_NEW_JOB_TRACK/)**
 
 Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting  
 **Pack for any job:** Actions → Job search → Run workflow → paste the job's own link. **Login-only job pages:** Add file → Create new file → `inbox/any-name.txt` → paste the link and the full job text → Commit.
@@ -16,6 +16,7 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Shelter and Social Infrastructure Consultant (Field Engineering)](https://reliefweb.int/job/4242063/shelter-and-social-infrastructure-consultant-field-engineering) | via ReliefWeb · construction | 2026-12-20 | 🔴 3 days | 🟢 High | ⏳ queued | Found automatically (21 points) |
 | [FSL Technical Assistant (Infrastructure Rehabilitation)](https://reliefweb.int/job/4242916/fsl-technical-assistant-infrastructure-rehabilitation) 🆕 | via ReliefWeb · infrastructure | 2026-12-22 | 🔴 5 days | 🟢 High | ⏳ queued | Found automatically (15 points) |
 | [Project Manager Senegal](https://reliefweb.int/job/4241724/project-manager-senegal) | via ReliefWeb · housing | 2026-12-24 | 🔴 7 days | 🟢 High | ⏳ queued | Found automatically (10 points) |
+| [Wash Engineer - (1) Ar-Raqqa, (2) Aldana, (2) Damascus](https://reliefweb.int/job/4243205/wash-engineer-1-ar-raqqa-2-aldana-2-damascus) 🆕 | via ReliefWeb · infrastructure | 2026-12-27 | 10 days | 🟢 High | ⏳ queued | Found automatically (30 points) |
 | [Lead Civil Engineer, Nuku'Alofa](https://unjobs.org/vacancies/1797328869064) 🆕 | via UNjobs · construction | 2026-12-28 | 11 days | 🟢 High | ⏳ queued | Found automatically (12 points) |
 | [Consultancy services for Assessment of Psychosocial Support Pathways during and after Rehabilitation for Survivors of EO and EWIPA and Their Families](https://reliefweb.int/job/4242381/consultancy-services-assessment-psychosocial-support-pathways-during-and-after-rehabilitation-survivors-eo-and-ewipa-and-their-families) | via ReliefWeb · shelter | 2026-12-28 | 11 days | 🟢 High | ⏳ queued | Found automatically (21 points) |
 | [Civil Engineer - Earthquake / Seismic Engineering and Infrastructure](https://reliefweb.int/job/4242404/civil-engineer-earthquake-seismic-engineering-and-infrastructure) | via ReliefWeb · shelter | 2026-12-31 | 14 days | 🟢 High | ⏳ queued | Found automatically (34 points) |

@@ -70,22 +70,35 @@
    "actions/checkout@v6 → @v7"
   ],
   "ai": {
-   "rev": 698,
+   "rev": 702,
    "day": "2026-12-17",
    "used": {
-    "high": 1,
-    "low": 1
+    "high": 4,
+    "low": 2
    },
    "packs": 0,
-   "hour": "2026-12-17T06",
+   "hour": "2026-12-17T13",
    "hour_used": 2,
    "blocked": {},
    "holder": ""
   },
-  "site_hash": "d2a82ad5e72da5aa79fac69aab36cf87bfb17b9e7ea57ea2e0cb6c824dee08ab",
-  "site_time": "2026-12-17T06:19:26.079982+00:00"
+  "site_hash": "21ac9d1469443c63f19b49a0550e51bc7055d7d0194419a3d04144e4b8e57ae5",
+  "site_time": "2026-12-17T13:26:31.308505+00:00"
  },
  "jobs": [
+  {
+   "title": "Wash Engineer - (1) Ar-Raqqa, (2) Aldana, (2) Damascus",
+   "info": "via ReliefWeb · infrastructure",
+   "link": "https://reliefweb.int/job/4243205/wash-engineer-1-ar-raqqa-2-aldana-2-damascus",
+   "deadline": "2026-12-27",
+   "fit": "High",
+   "note": "Found automatically (30 points)",
+   "found": "2026-12-17",
+   "status": "open",
+   "checked": "2026-12-17",
+   "pack": "",
+   "tries": 0
+  },
   {
    "title": "Project Engineer, Paris",
    "info": "via UNjobs · construction",
