@@ -2,7 +2,7 @@
  "meta": {
   "sources": {
    "ReliefWeb · construction": {
-    "last_ok": "2026-12-11",
+    "last_ok": "2026-12-17",
     "muted": ""
    },
    "ReliefWeb · infrastructure": {
@@ -18,7 +18,7 @@
     "muted": ""
    },
    "ReliefWeb · housing": {
-    "last_ok": "2026-12-11",
+    "last_ok": "2026-12-17",
     "muted": ""
    },
    "ReliefWeb · engineer": {
@@ -34,7 +34,7 @@
     "muted": ""
    },
    "unvacancies · UNOPS": {
-    "last_ok": "2026-12-11",
+    "last_ok": "2026-12-17",
     "muted": ""
    },
    "unvacancies · UN-Habitat": {
@@ -50,7 +50,7 @@
     "muted": ""
    },
    "UNjobs · infrastructure projects": {
-    "last_ok": "2026-12-11",
+    "last_ok": "2026-12-17",
     "muted": ""
    },
    "UNOPS careers": {
@@ -70,22 +70,87 @@
    "actions/checkout@v6 → @v7"
   ],
   "ai": {
-   "rev": 702,
+   "rev": 706,
    "day": "2026-12-17",
    "used": {
-    "high": 4,
-    "low": 2
+    "high": 7,
+    "low": 3
    },
    "packs": 0,
-   "hour": "2026-12-17T18",
-   "hour_used": 0,
+   "hour": "2026-12-17T22",
+   "hour_used": 2,
    "blocked": {},
    "holder": ""
   },
-  "site_hash": "93b8b2fe9cc56ea33cfc8b60a893859c3e6572b98bc96d8e9e972a52dabd8597",
-  "site_time": "2026-12-17T18:32:17.867799+00:00"
+  "site_hash": "ca2297b218fecf96c4715d9444e2c3097cfd1784cb7d255784146a594aeabe8f",
+  "site_time": "2026-12-17T22:24:33.131314+00:00"
  },
  "jobs": [
+  {
+   "title": "Senior Project Manager (Infrastructure), N'Djamena",
+   "info": "via UNjobs · infrastructure projects",
+   "link": "https://unjobs.org/vacancies/1797501679549",
+   "deadline": "2026-12-21",
+   "fit": "Medium",
+   "note": "Found automatically (7 points)",
+   "found": "2026-12-17",
+   "status": "open",
+   "checked": "2026-12-17",
+   "pack": "",
+   "tries": 0
+  },
+  {
+   "title": "Civil Engineer - Earthquake / Seismic Engineering and Infrastructure, Port Au Prince, Haiti",
+   "info": "via UNjobs · infrastructure projects",
+   "link": "https://unjobs.org/vacancies/1797496711408",
+   "deadline": "",
+   "fit": "High",
+   "note": "Found automatically (16 points)",
+   "found": "2026-12-17",
+   "status": "open",
+   "checked": "2026-12-17",
+   "pack": "",
+   "tries": 0
+  },
+  {
+   "title": "Project Manager and/or Project Engineer for Power Transmission/Distribution Projects (French), Bad Homburg vor der Höhe, Germany",
+   "info": "via UNjobs · infrastructure projects",
+   "link": "https://unjobs.org/vacancies/1797095232394",
+   "deadline": "",
+   "fit": "High",
+   "note": "Found automatically (11 points)",
+   "found": "2026-12-17",
+   "status": "open",
+   "checked": "2026-12-17",
+   "pack": "",
+   "tries": 0
+  },
+  {
+   "title": "Project Manager and/or Project Engineer for Power Transmission/Distribution Projects, Bad Homburg vor der Höhe, Germany",
+   "info": "via UNjobs · infrastructure projects",
+   "link": "https://unjobs.org/vacancies/1797095231288",
+   "deadline": "",
+   "fit": "High",
+   "note": "Found automatically (11 points)",
+   "found": "2026-12-17",
+   "status": "open",
+   "checked": "2026-12-17",
+   "pack": "",
+   "tries": 0
+  },
+  {
+   "title": "Consultant/Project Manager (m/f/d) with specialisation in water & sanitation sector, Bad Homburg vor der Höhe, Germany",
+   "info": "via UNjobs · infrastructure projects",
+   "link": "https://unjobs.org/vacancies/1797095229793",
+   "deadline": "",
+   "fit": "Medium",
+   "note": "Found automatically (9 points)",
+   "found": "2026-12-17",
+   "status": "open",
+   "checked": "2026-12-17",
+   "pack": "",
+   "tries": 0
+  },
   {
    "title": "National and International Call for Tender – Supply of WASH Water Supply Equipment and Materials (8 Lots) – N'Djamena, Chad – Ref. SI/SUD/SHF4172/NICT",
    "info": "via ReliefWeb · shelter",
