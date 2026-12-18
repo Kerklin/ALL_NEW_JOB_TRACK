@@ -2,7 +2,7 @@
  "meta": {
   "sources": {
    "ReliefWeb · construction": {
-    "last_ok": "2026-12-17",
+    "last_ok": "2026-12-18",
     "muted": ""
    },
    "ReliefWeb · infrastructure": {
@@ -18,7 +18,7 @@
     "muted": ""
    },
    "ReliefWeb · housing": {
-    "last_ok": "2026-12-17",
+    "last_ok": "2026-12-18",
     "muted": ""
    },
    "ReliefWeb · engineer": {
@@ -34,7 +34,7 @@
     "muted": ""
    },
    "unvacancies · UNOPS": {
-    "last_ok": "2026-12-17",
+    "last_ok": "2026-12-18",
     "muted": ""
    },
    "unvacancies · UN-Habitat": {
@@ -50,7 +50,7 @@
     "muted": ""
    },
    "UNjobs · infrastructure projects": {
-    "last_ok": "2026-12-17",
+    "last_ok": "2026-12-18",
     "muted": ""
    },
    "UNOPS careers": {
@@ -77,15 +77,93 @@
     "low": 2
    },
    "packs": 0,
-   "hour": "2026-12-18T13",
-   "hour_used": 2,
+   "hour": "2026-12-18T18",
+   "hour_used": 0,
    "blocked": {},
    "holder": ""
   },
-  "site_hash": "71fa35ac7ae766bfd2e076b74ec2836313571c2c6bd75ecc6d16c6ec26d06bb3",
-  "site_time": "2026-12-18T13:45:57.079852+00:00"
+  "site_hash": "989c5ec7e444e5d4dd518da5babe37254bbe62f585d1a71d5db1199a51edbcea",
+  "site_time": "2026-12-18T18:24:54.905025+00:00"
  },
  "jobs": [
+  {
+   "title": "Shelter & Settlements and Infrastructure Advisor",
+   "info": "via ReliefWeb · construction",
+   "link": "https://reliefweb.int/job/4243543/shelter-settlements-and-infrastructure-advisor",
+   "deadline": "2027-01-01",
+   "fit": "High",
+   "note": "Found automatically (26 points)",
+   "found": "2026-12-18",
+   "status": "open",
+   "checked": "2026-12-18",
+   "pack": "",
+   "tries": 0
+  },
+  {
+   "title": "Rehabilitation Specialist - Ukraine",
+   "info": "via ReliefWeb · housing",
+   "link": "https://reliefweb.int/job/4243473/rehabilitation-specialist-ukraine",
+   "deadline": "2027-01-17",
+   "fit": "Medium",
+   "note": "Found automatically (7 points)",
+   "found": "2026-12-18",
+   "status": "open",
+   "checked": "2026-12-18",
+   "pack": "",
+   "tries": 0
+  },
+  {
+   "title": "ICT Specialist – Systems Architect",
+   "info": "via unvacancies · UNOPS",
+   "link": "https://unvacancies.org/jobs/ict-specialist-systems-architect-OPS-5316",
+   "deadline": "2027-01-07",
+   "fit": "Low",
+   "note": "Found automatically (5 points)",
+   "found": "2026-12-18",
+   "status": "open",
+   "checked": "2026-12-18",
+   "pack": "",
+   "tries": 0
+  },
+  {
+   "title": "Shelter Associate, Aleppo, Syria",
+   "info": "via UNjobs · infrastructure projects",
+   "link": "https://unjobs.org/vacancies/1797570720157",
+   "deadline": "",
+   "fit": "Medium",
+   "note": "Found automatically (7 points)",
+   "found": "2026-12-18",
+   "status": "open",
+   "checked": "2026-12-18",
+   "pack": "",
+   "tries": 0
+  },
+  {
+   "title": "Associate Shelter Cluster Coordinator, Mogadishu",
+   "info": "via UNjobs · infrastructure projects",
+   "link": "https://unjobs.org/vacancies/1797570718721",
+   "deadline": "",
+   "fit": "Medium",
+   "note": "Found automatically (7 points)",
+   "found": "2026-12-18",
+   "status": "open",
+   "checked": "2026-12-18",
+   "pack": "",
+   "tries": 0
+  },
+  {
+   "title": "Project Engineer, Paris",
+   "info": "via UNjobs · infrastructure projects",
+   "link": "https://unjobs.org/vacancies/1797570116053",
+   "deadline": "",
+   "fit": "Medium",
+   "note": "Found automatically (8 points)",
+   "found": "2026-12-18",
+   "status": "open",
+   "checked": "2026-12-18",
+   "pack": "",
+   "tries": 0
+  },
   {
    "title": "Conservation Law Enforcement Advisor",
    "info": "via ReliefWeb · infrastructure",
