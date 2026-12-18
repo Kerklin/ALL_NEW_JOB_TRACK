@@ -4,7 +4,7 @@
 
 > ⚠️ **Your MASTER_CV is 13260 characters – only the first 7,000 are used. Shorten older roles**
 
-**118 open jobs** (🟢 46 · 🟡 62 · ⚪ 10) · AI today: 6 of 130 requests (max 16/hour) · 0 packs · 113 waiting · updated 2026-12-18 · sources working today: 11 of 15 · 🌐 **[Open the web page](https://kerklin.github.io/ALL_NEW_JOB_TRACK/)**
+**118 open jobs** (🟢 46 · 🟡 62 · ⚪ 10) · AI today: 10 of 130 requests (max 16/hour) · 0 packs · 113 waiting · updated 2026-12-18 · sources working today: 14 of 15 · 🌐 **[Open the web page](https://kerklin.github.io/ALL_NEW_JOB_TRACK/)**
 
 Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting  
 **Pack for any job:** Actions → Job search → Run workflow → paste the job's own link. **Login-only job pages:** Add file → Create new file → `inbox/any-name.txt` → paste the link and the full job text → Commit.
@@ -424,15 +424,15 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 |---|---|
 | ReliefWeb · construction | 2026-12-18 |
 | ReliefWeb · infrastructure | 2026-12-18 |
-| ReliefWeb · shelter | 2026-12-17 |
+| ReliefWeb · shelter | 2026-12-18 |
 | ReliefWeb · architect | 2026-12-18 |
 | ReliefWeb · housing | 2026-12-18 |
 | ReliefWeb · engineer | 2026-12-18 |
-| ReliefWeb · Bosnia and Herzegovina | 2026-12-17 |
+| ReliefWeb · Bosnia and Herzegovina | 2026-12-18 |
 | unvacancies · engineering | 2026-12-18 |
 | unvacancies · UNOPS | 2026-12-18 |
 | unvacancies · UN-Habitat | 2026-12-18 |
-| UNjobs · Bosnia and Herzegovina | 2026-12-17 |
+| UNjobs · Bosnia and Herzegovina | 2026-12-18 |
 | UNjobs · construction | 2026-12-18 |
 | UNjobs · infrastructure projects | 2026-12-18 |
 | UNOPS careers | 2026-12-18 |
