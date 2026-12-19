@@ -11,7 +11,7 @@
    },
    "ReliefWeb · shelter": {
     "last_ok": "2026-12-18",
-    "muted": ""
+    "muted": "2026-12-19T2"
    },
    "ReliefWeb · architect": {
     "last_ok": "2026-12-18",
@@ -27,7 +27,7 @@
    },
    "ReliefWeb · Bosnia and Herzegovina": {
     "last_ok": "2026-12-18",
-    "muted": ""
+    "muted": "2026-12-19T2"
    },
    "unvacancies · engineering": {
     "last_ok": "2026-12-19",
@@ -42,7 +42,7 @@
     "muted": ""
    },
    "UNjobs · Bosnia and Herzegovina": {
-    "last_ok": "2026-12-18",
+    "last_ok": "2026-12-19",
     "muted": ""
    },
    "UNjobs · construction": {
@@ -59,7 +59,7 @@
    },
    "UNICEF · construction": {
     "last_ok": "2026-11-10",
-    "muted": "2026-12-18T3"
+    "muted": "2026-12-19T2"
    }
   },
   "since": "2026-10-06",
@@ -70,22 +70,35 @@
    "actions/checkout@v6 → @v7"
   ],
   "ai": {
-   "rev": 720,
+   "rev": 723,
    "day": "2026-12-19",
    "used": {
-    "high": 2,
-    "low": 0
+    "high": 3,
+    "low": 1
    },
    "packs": 0,
-   "hour": "2026-12-19T06",
-   "hour_used": 0,
+   "hour": "2026-12-19T12",
+   "hour_used": 2,
    "blocked": {},
    "holder": ""
   },
-  "site_hash": "b1184cbf8206b7e394befa35dc9152f7be8596461f64e7308359476755aabc86",
-  "site_time": "2026-12-19T06:21:43.123353+00:00"
+  "site_hash": "7f8ac0ffb8f330452e75ac71009776918c44edfcaa8dadfd2e05ecc26e433f02",
+  "site_time": "2026-12-19T12:32:57.490619+00:00"
  },
  "jobs": [
+  {
+   "title": "National Project Coordinator, Sarajevo",
+   "info": "via UNjobs · Bosnia and Herzegovina",
+   "link": "https://unjobs.org/vacancies/1797656527470",
+   "deadline": "",
+   "fit": "Medium",
+   "note": "Found automatically (6 points)",
+   "found": "2026-12-19",
+   "status": "open",
+   "checked": "2026-12-19",
+   "pack": "",
+   "tries": 0
+  },
   {
    "title": "Shelter & Settlements and Infrastructure Advisor",
    "info": "via ReliefWeb · construction",
@@ -408,7 +421,7 @@
    "found": "2026-12-16",
    "status": "open",
    "checked": "2026-12-16",
-   "pack": "",
+   "pack": "needs-link",
    "tries": 0
   },
   {
@@ -824,7 +837,7 @@
    "found": "2026-12-11",
    "status": "open",
    "checked": "2026-12-11",
-   "pack": "",
+   "pack": "needs-link",
    "tries": 0
   },
   {
@@ -993,7 +1006,7 @@
    "found": "2026-12-08",
    "status": "open",
    "checked": "2026-12-08",
-   "pack": "",
+   "pack": "needs-link",
    "tries": 0
   },
   {
