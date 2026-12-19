@@ -1,14 +1,14 @@
 {
  "v": 1,
- "rev": 720,
+ "rev": 721,
  "day": "2026-12-19",
  "used": {
   "high": 2,
   "low": 0
  },
  "packs": 0,
- "hour": "2026-12-19T00",
- "hour_used": 2,
+ "hour": "2026-12-19T11",
+ "hour_used": 0,
  "blocked": {},
  "last_call": 1797640038.9774554,
  "holder": "",
@@ -64,6 +64,10 @@
   "deep:reliefweb.int/job/4241559/wash-sector-sub-national-co-coordinator-syria-aleppo|washsectorsubnationalcocoordinatorsyriaaleppo": {
    "pack": "deep-skip",
    "day": "2026-12-13"
+  },
+  "deep:reliefweb.int/job/4242063/shelter-and-social-infrastructure-consultant-field-engineering|shelterandsocialinfrastructureconsultantfieldengineering": {
+   "pack": "deep-skip",
+   "day": "2026-12-19"
   }
  },
  "search_day": "2026-12-19",
