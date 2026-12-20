@@ -77,13 +77,13 @@
     "low": 4
    },
    "packs": 0,
-   "hour": "2026-12-20T17",
-   "hour_used": 2,
+   "hour": "2026-12-20T20",
+   "hour_used": 0,
    "blocked": {},
    "holder": ""
   },
   "site_hash": "6fa7154399fca08d9d6f6603866116af2295b6fa94d9de2f97a9bad1da948ad3",
-  "site_time": "2026-12-20T17:43:48.549122+00:00"
+  "site_time": "2026-12-20T20:44:52.274340+00:00"
  },
  "jobs": [
   {
