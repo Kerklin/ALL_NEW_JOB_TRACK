@@ -4,7 +4,7 @@
 
 > ⚠️ **Your MASTER_CV is 13260 characters – only the first 7,000 are used. Shorten older roles**
 
-**119 open jobs** (🟢 45 · 🟡 64 · ⚪ 10) · AI today: 8 of 130 requests (max 16/hour) · 0 packs · 111 waiting · updated 2026-12-20 · sources working today: 7 of 15 · 🌐 **[Open the web page](https://kerklin.github.io/ALL_NEW_JOB_TRACK/)**
+**120 open jobs** (🟢 45 · 🟡 65 · ⚪ 10) · AI today: 12 of 130 requests (max 16/hour) · 0 packs · 112 waiting · updated 2026-12-20 · sources working today: 11 of 15 · 🌐 **[Open the web page](https://kerklin.github.io/ALL_NEW_JOB_TRACK/)**
 
 Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting  
 **Pack for any job:** Actions → Job search → Run workflow → paste the job's own link. **Login-only job pages:** Add file → Create new file → `inbox/any-name.txt` → paste the link and the full job text → Commit.
@@ -71,6 +71,7 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Casework Program Manager](https://reliefweb.int/job/4242367/casework-program-manager) | via ReliefWeb · shelter | 2027-01-11 | 22 days | 🟡 Medium | ⏳ queued | Found automatically (9 points) |
 | [Rehabilitation Specialist - Ukraine](https://reliefweb.int/job/4243473/rehabilitation-specialist-ukraine) 🆕 | via ReliefWeb · housing | 2027-01-17 | 28 days | 🟡 Medium | ⏳ queued | Found automatically (7 points) |
 | [Microsoft 365 Information Architect – SharePoint & Content Governance](https://reliefweb.int/job/4242707/microsoft-365-information-architect-sharepoint-content-governance) | via ReliefWeb · architect | 2027-02-28 | 70 days | 🟡 Medium | ⏳ queued | Found automatically (7 points) |
+| [Senior Engineering Project Officer-SMART, Amman](https://unjobs.org/vacancies/1797768042272) 🆕 | via UNjobs · infrastructure projects | – | check | 🟡 Medium | ⏳ queued | Found automatically (6 points) |
 | [Senior Process Engineer, San Jose, California, United States](https://unjobs.org/vacancies/1797704370141) 🆕 | via UNjobs · construction | – | check | 🟡 Medium | ⏳ queued | Found automatically (6 points) |
 | [National Project Coordinator, Sarajevo](https://unjobs.org/vacancies/1797656527470) 🆕 | via UNjobs · Bosnia and Herzegovina | – | check | 🟡 Medium | ⏳ queued | Found automatically (6 points) |
 | [Shelter Associate, Aleppo, Syria](https://unjobs.org/vacancies/1797570720157) 🆕 | via UNjobs · infrastructure projects | – | check | 🟡 Medium | ⏳ queued | Found automatically (7 points) |
@@ -419,19 +420,19 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 
 | Source | Last worked |
 |---|---|
-| ReliefWeb · construction | 2026-12-19 |
+| ReliefWeb · construction | 2026-12-20 |
 | ReliefWeb · infrastructure | 2026-12-20 |
 | ReliefWeb · shelter | 2026-12-20 |
 | ReliefWeb · architect | 2026-12-19 |
-| ReliefWeb · housing | 2026-12-19 |
+| ReliefWeb · housing | 2026-12-20 |
 | ReliefWeb · engineer | 2026-12-20 |
 | ReliefWeb · Bosnia and Herzegovina | 2026-12-20 |
 | unvacancies · engineering | 2026-12-19 |
-| unvacancies · UNOPS | 2026-12-19 |
+| unvacancies · UNOPS | 2026-12-20 |
 | unvacancies · UN-Habitat | 2026-12-20 |
 | UNjobs · Bosnia and Herzegovina | 2026-12-20 |
 | UNjobs · construction | 2026-12-19 |
-| UNjobs · infrastructure projects | 2026-12-19 |
+| UNjobs · infrastructure projects | 2026-12-20 |
 | UNOPS careers | 2026-12-20 |
 | UNICEF · construction | 2026-11-10 |
 

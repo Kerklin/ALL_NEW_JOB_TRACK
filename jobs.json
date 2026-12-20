@@ -2,7 +2,7 @@
  "meta": {
   "sources": {
    "ReliefWeb · construction": {
-    "last_ok": "2026-12-19",
+    "last_ok": "2026-12-20",
     "muted": ""
    },
    "ReliefWeb · infrastructure": {
@@ -18,7 +18,7 @@
     "muted": ""
    },
    "ReliefWeb · housing": {
-    "last_ok": "2026-12-19",
+    "last_ok": "2026-12-20",
     "muted": ""
    },
    "ReliefWeb · engineer": {
@@ -34,7 +34,7 @@
     "muted": ""
    },
    "unvacancies · UNOPS": {
-    "last_ok": "2026-12-19",
+    "last_ok": "2026-12-20",
     "muted": ""
    },
    "unvacancies · UN-Habitat": {
@@ -50,7 +50,7 @@
     "muted": ""
    },
    "UNjobs · infrastructure projects": {
-    "last_ok": "2026-12-19",
+    "last_ok": "2026-12-20",
     "muted": ""
    },
    "UNOPS careers": {
@@ -70,22 +70,35 @@
    "actions/checkout@v6 → @v7"
   ],
   "ai": {
-   "rev": 735,
+   "rev": 739,
    "day": "2026-12-20",
    "used": {
-    "high": 5,
-    "low": 3
+    "high": 8,
+    "low": 4
    },
    "packs": 0,
-   "hour": "2026-12-20T13",
+   "hour": "2026-12-20T17",
    "hour_used": 2,
    "blocked": {},
    "holder": ""
   },
-  "site_hash": "36079acac679a4117d356b232bc103aaf8f8ae40739a3ddca632995ab0858737",
-  "site_time": "2026-12-20T13:12:38.232091+00:00"
+  "site_hash": "6fa7154399fca08d9d6f6603866116af2295b6fa94d9de2f97a9bad1da948ad3",
+  "site_time": "2026-12-20T17:43:48.549122+00:00"
  },
  "jobs": [
+  {
+   "title": "Senior Engineering Project Officer-SMART, Amman",
+   "info": "via UNjobs · infrastructure projects",
+   "link": "https://unjobs.org/vacancies/1797768042272",
+   "deadline": "",
+   "fit": "Medium",
+   "note": "Found automatically (6 points)",
+   "found": "2026-12-20",
+   "status": "open",
+   "checked": "2026-12-20",
+   "pack": "",
+   "tries": 0
+  },
   {
    "title": "Senior Process Engineer, San Jose, California, United States",
    "info": "via UNjobs · construction",
