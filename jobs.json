@@ -59,7 +59,7 @@
    },
    "UNICEF · construction": {
     "last_ok": "2026-11-10",
-    "muted": "2026-12-20T2"
+    "muted": "2026-12-20T3"
    }
   },
   "since": "2026-10-06",
@@ -70,20 +70,20 @@
    "actions/checkout@v6 → @v7"
   ],
   "ai": {
-   "rev": 739,
+   "rev": 741,
    "day": "2026-12-20",
    "used": {
-    "high": 8,
-    "low": 4
+    "high": 9,
+    "low": 5
    },
    "packs": 0,
-   "hour": "2026-12-20T20",
-   "hour_used": 0,
+   "hour": "2026-12-20T23",
+   "hour_used": 2,
    "blocked": {},
    "holder": ""
   },
-  "site_hash": "6fa7154399fca08d9d6f6603866116af2295b6fa94d9de2f97a9bad1da948ad3",
-  "site_time": "2026-12-20T20:44:52.274340+00:00"
+  "site_hash": "e2ad4f45e4320a28a8c7442a922fc6b3c2d63728558bd08168f53318fe65e92e",
+  "site_time": "2026-12-20T23:52:10.282921+00:00"
  },
  "jobs": [
   {
