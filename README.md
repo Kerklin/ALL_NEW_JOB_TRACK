@@ -4,7 +4,7 @@
 
 > ⚠️ **Your MASTER_CV is 13260 characters – only the first 7,000 are used. Shorten older roles**
 
-**116 open jobs** (🟢 45 · 🟡 61 · ⚪ 10) · AI today: 6 of 130 requests (max 16/hour) · 0 packs · 109 waiting · updated 2026-12-21 · sources working today: 4 of 15 · 🌐 **[Open the web page](https://kerklin.github.io/ALL_NEW_JOB_TRACK/)**
+**117 open jobs** (🟢 46 · 🟡 61 · ⚪ 10) · AI today: 10 of 130 requests (max 16/hour) · 0 packs · 110 waiting · updated 2026-12-21 · sources working today: 8 of 15 · 🌐 **[Open the web page](https://kerklin.github.io/ALL_NEW_JOB_TRACK/)**
 
 Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting  
 **Pack for any job:** Actions → Job search → Run workflow → paste the job's own link. **Login-only job pages:** Add file → Create new file → `inbox/any-name.txt` → paste the link and the full job text → Commit.
@@ -38,6 +38,7 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [WASH Coordinator (Nationals Only)](https://reliefweb.int/job/4243062/wash-coordinator-nationals-only) | via ReliefWeb · infrastructure | 2027-01-16 | 26 days | 🟢 High | ⏳ queued | Found automatically (29 points) |
 | [Applied AI Engineer, Programs](https://reliefweb.int/job/4241253/applied-ai-engineer-programs) | via ReliefWeb · infrastructure | 2027-02-28 | 69 days | 🟢 High | ⏳ queued | Found automatically (10 points) |
 | [WASH and Shelter Programme Development Manager Nigeria Maiduguri](https://reliefweb.int/job/4240924/wash-and-shelter-programme-development-manager-nigeria-maiduguri) | via ReliefWeb · infrastructure | 2027-05-31 | 161 days | 🟢 High | ⏳ queued | Found automatically (22 points) |
+| [Water Sanitation and Hygiene (WASH) Technical Support Consultant](https://reliefweb.int/job/4243794/water-sanitation-and-hygiene-wash-technical-support-consultant) 🆕 | via ReliefWeb · infrastructure | 2027-12-03 | 347 days | 🟢 High | ⏳ queued | Found automatically (28 points) |
 | [Civil Engineer - Earthquake / Seismic Engineering and Infrastructure, Port Au Prince, Haiti](https://unjobs.org/vacancies/1797496711408) | via UNjobs · infrastructure projects | – | check | 🟢 High | ⏳ queued | Found automatically (16 points) |
 | [Project Manager and/or Project Engineer for Power Transmission/Distribution Projects (French), Bad Homburg vor der Höhe, Germany](https://unjobs.org/vacancies/1797095232394) | via UNjobs · infrastructure projects | – | check | 🟢 High | ⏳ queued | Found automatically (11 points) |
 | [Project Manager and/or Project Engineer for Power Transmission/Distribution Projects, Bad Homburg vor der Höhe, Germany](https://unjobs.org/vacancies/1797095231288) | via UNjobs · infrastructure projects | – | check | 🟢 High | ⏳ queued | Found automatically (11 points) |
@@ -414,19 +415,19 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | Source | Last worked |
 |---|---|
 | ReliefWeb · construction | 2026-12-21 |
-| ReliefWeb · infrastructure | 2026-12-20 |
+| ReliefWeb · infrastructure | 2026-12-21 |
 | ReliefWeb · shelter | 2026-12-20 |
 | ReliefWeb · architect | 2026-12-19 |
 | ReliefWeb · housing | 2026-12-21 |
-| ReliefWeb · engineer | 2026-12-20 |
+| ReliefWeb · engineer | 2026-12-21 |
 | ReliefWeb · Bosnia and Herzegovina | 2026-12-20 |
 | unvacancies · engineering | 2026-12-19 |
 | unvacancies · UNOPS | 2026-12-21 |
-| unvacancies · UN-Habitat | 2026-12-20 |
+| unvacancies · UN-Habitat | 2026-12-21 |
 | UNjobs · Bosnia and Herzegovina | 2026-12-20 |
 | UNjobs · construction | 2026-12-19 |
 | UNjobs · infrastructure projects | 2026-12-21 |
-| UNOPS careers | 2026-12-20 |
+| UNOPS careers | 2026-12-21 |
 | UNICEF · construction | 2026-11-10 |
 
 </details>

@@ -6,7 +6,7 @@
     "muted": ""
    },
    "ReliefWeb · infrastructure": {
-    "last_ok": "2026-12-20",
+    "last_ok": "2026-12-21",
     "muted": ""
    },
    "ReliefWeb · shelter": {
@@ -22,7 +22,7 @@
     "muted": ""
    },
    "ReliefWeb · engineer": {
-    "last_ok": "2026-12-20",
+    "last_ok": "2026-12-21",
     "muted": ""
    },
    "ReliefWeb · Bosnia and Herzegovina": {
@@ -38,7 +38,7 @@
     "muted": ""
    },
    "unvacancies · UN-Habitat": {
-    "last_ok": "2026-12-20",
+    "last_ok": "2026-12-21",
     "muted": ""
    },
    "UNjobs · Bosnia and Herzegovina": {
@@ -54,7 +54,7 @@
     "muted": ""
    },
    "UNOPS careers": {
-    "last_ok": "2026-12-20",
+    "last_ok": "2026-12-21",
     "muted": ""
    },
    "UNICEF · construction": {
@@ -70,22 +70,35 @@
    "actions/checkout@v6 → @v7"
   ],
   "ai": {
-   "rev": 747,
+   "rev": 751,
    "day": "2026-12-21",
    "used": {
-    "high": 4,
-    "low": 2
+    "high": 7,
+    "low": 3
    },
    "packs": 0,
-   "hour": "2026-12-21T09",
+   "hour": "2026-12-21T19",
    "hour_used": 2,
    "blocked": {},
    "holder": ""
   },
-  "site_hash": "401f2569083499aafac4f41c843bb6a524f7ed21f1d3110539fd4f83eb2d2542",
-  "site_time": "2026-12-21T09:42:15.576525+00:00"
+  "site_hash": "84cff6e6cdbb20104ad741a6650abe5f6bc4a371f2ed7b279c9d39162c018522",
+  "site_time": "2026-12-21T19:26:58.379174+00:00"
  },
  "jobs": [
+  {
+   "title": "Water Sanitation and Hygiene (WASH) Technical Support Consultant",
+   "info": "via ReliefWeb · infrastructure",
+   "link": "https://reliefweb.int/job/4243794/water-sanitation-and-hygiene-wash-technical-support-consultant",
+   "deadline": "2027-12-03",
+   "fit": "High",
+   "note": "Found automatically (28 points)",
+   "found": "2026-12-21",
+   "status": "open",
+   "checked": "2026-12-21",
+   "pack": "",
+   "tries": 0
+  },
   {
    "title": "UNHCR Child Protection Project Manager (Cairo)",
    "info": "via ReliefWeb · housing",
