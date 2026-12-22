@@ -6,7 +6,7 @@
     "muted": ""
    },
    "ReliefWeb · infrastructure": {
-    "last_ok": "2026-12-21",
+    "last_ok": "2026-12-22",
     "muted": ""
    },
    "ReliefWeb · shelter": {
@@ -22,7 +22,7 @@
     "muted": ""
    },
    "ReliefWeb · engineer": {
-    "last_ok": "2026-12-21",
+    "last_ok": "2026-12-22",
     "muted": ""
    },
    "ReliefWeb · Bosnia and Herzegovina": {
@@ -38,7 +38,7 @@
     "muted": ""
    },
    "unvacancies · UN-Habitat": {
-    "last_ok": "2026-12-21",
+    "last_ok": "2026-12-22",
     "muted": ""
    },
    "UNjobs · Bosnia and Herzegovina": {
@@ -54,7 +54,7 @@
     "muted": ""
    },
    "UNOPS careers": {
-    "last_ok": "2026-12-21",
+    "last_ok": "2026-12-22",
     "muted": ""
    },
    "UNICEF · construction": {
@@ -70,22 +70,48 @@
    "actions/checkout@v6 → @v7"
   ],
   "ai": {
-   "rev": 757,
+   "rev": 761,
    "day": "2026-12-22",
    "used": {
-    "high": 4,
-    "low": 2
+    "high": 7,
+    "low": 3
    },
    "packs": 0,
-   "hour": "2026-12-22T07",
-   "hour_used": 4,
+   "hour": "2026-12-22T15",
+   "hour_used": 2,
    "blocked": {},
    "holder": ""
   },
-  "site_hash": "5eca19be39f093dfe991208e3db9e00ce661d98e3f71f0c7fafabdbdda86bdc8",
-  "site_time": "2026-12-22T07:57:10.286901+00:00"
+  "site_hash": "ecd558d2b00c95f6a80f1f5b64d8a49c85ad0f58ad3b9b8acc44c0da097dea6a",
+  "site_time": "2026-12-22T15:29:08.835594+00:00"
  },
  "jobs": [
+  {
+   "title": "Civil Engineer QA / QC / OSH Compliance Officer",
+   "info": "via ReliefWeb · infrastructure",
+   "link": "https://reliefweb.int/job/4244022/civil-engineer-qa-qc-osh-compliance-officer",
+   "deadline": "2026-12-31",
+   "fit": "High",
+   "note": "Found automatically (26 points)",
+   "found": "2026-12-22",
+   "status": "open",
+   "checked": "2026-12-22",
+   "pack": "",
+   "tries": 0
+  },
+  {
+   "title": "Senior IT Security Engineer (Cloud & Infrastructure)",
+   "info": "via ReliefWeb · infrastructure",
+   "link": "https://reliefweb.int/job/4243798/senior-it-security-engineer-cloud-infrastructure",
+   "deadline": "2027-01-10",
+   "fit": "High",
+   "note": "Found automatically (11 points)",
+   "found": "2026-12-22",
+   "status": "open",
+   "checked": "2026-12-22",
+   "pack": "",
+   "tries": 0
+  },
   {
    "title": "Senior Programme Assistant Engineer (Shelter and Infrastructure)",
    "info": "via unvacancies · engineering",

@@ -4,7 +4,7 @@
 
 > ⚠️ **Your MASTER_CV is 13260 characters – only the first 7,000 are used. Shorten older roles**
 
-**121 open jobs** (🟢 48 · 🟡 63 · ⚪ 10) · AI today: 6 of 130 requests (max 16/hour) · 0 packs · 114 waiting · updated 2026-12-22 · sources working today: 7 of 15 · 🌐 **[Open the web page](https://kerklin.github.io/ALL_NEW_JOB_TRACK/)**
+**123 open jobs** (🟢 50 · 🟡 63 · ⚪ 10) · AI today: 10 of 130 requests (max 16/hour) · 0 packs · 116 waiting · updated 2026-12-22 · sources working today: 11 of 15 · 🌐 **[Open the web page](https://kerklin.github.io/ALL_NEW_JOB_TRACK/)**
 
 Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting  
 **Pack for any job:** Actions → Job search → Run workflow → paste the job's own link. **Login-only job pages:** Add file → Create new file → `inbox/any-name.txt` → paste the link and the full job text → Commit.
@@ -17,6 +17,7 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Wash Engineer - (1) Ar-Raqqa, (2) Aldana, (2) Damascus](https://reliefweb.int/job/4243205/wash-engineer-1-ar-raqqa-2-aldana-2-damascus) | via ReliefWeb · infrastructure | 2026-12-27 | 🔴 5 days | 🟢 High | ⏳ queued | Found automatically (30 points) |
 | [Lead Civil Engineer, Nuku'Alofa](https://unjobs.org/vacancies/1797328869064) | via UNjobs · construction | 2026-12-28 | 🔴 6 days | 🟢 High | ⏳ queued | Found automatically (12 points) |
 | [Consultancy services for Assessment of Psychosocial Support Pathways during and after Rehabilitation for Survivors of EO and EWIPA and Their Families](https://reliefweb.int/job/4242381/consultancy-services-assessment-psychosocial-support-pathways-during-and-after-rehabilitation-survivors-eo-and-ewipa-and-their-families) | via ReliefWeb · shelter | 2026-12-28 | 🔴 6 days | 🟢 High | ⏳ queued | Found automatically (21 points) |
+| [Civil Engineer QA / QC / OSH Compliance Officer](https://reliefweb.int/job/4244022/civil-engineer-qa-qc-osh-compliance-officer) 🆕 | via ReliefWeb · infrastructure | 2026-12-31 | 9 days | 🟢 High | ⏳ queued | Found automatically (26 points) |
 | [Program Manager – Lebanon](https://reliefweb.int/job/4243011/program-manager-lebanon) | via ReliefWeb · shelter | 2026-12-31 | 9 days | 🟢 High | ⏳ queued | Found automatically (23 points) |
 | [Civil Engineer - Earthquake / Seismic Engineering and Infrastructure](https://reliefweb.int/job/4242404/civil-engineer-earthquake-seismic-engineering-and-infrastructure) | via ReliefWeb · shelter | 2026-12-31 | 9 days | 🟢 High | ⏳ queued | Found automatically (34 points) |
 | [Facilities Management Assistant](https://reliefweb.int/job/4242403/facilities-management-assistant) | via ReliefWeb · shelter | 2026-12-31 | 9 days | 🟢 High | ⏳ queued | Found automatically (24 points) |
@@ -30,6 +31,7 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [UNHCR Child Protection Project Manager (Cairo)](https://reliefweb.int/job/4243740/unhcr-child-protection-project-manager-cairo) 🆕 | via ReliefWeb · housing | 2027-01-04 | 13 days | 🟢 High | ⏳ queued | Found automatically (12 points) |
 | [Housing, Land and Property Technical Working Group Coordinator Syria Damascus](https://reliefweb.int/job/4242763/housing-land-and-property-technical-working-group-coordinator-syria-damascus) | via ReliefWeb · shelter | 2027-01-05 | 14 days | 🟢 High | ⏳ queued | Found automatically (13 points) |
 | [ICLA Project Manager North West Syria](https://reliefweb.int/job/4242829/icla-project-manager-north-west-syria) | via ReliefWeb · shelter | 2027-01-06 | 15 days | 🟢 High | ⏳ queued | Found automatically (16 points) |
+| [Senior IT Security Engineer (Cloud & Infrastructure)](https://reliefweb.int/job/4243798/senior-it-security-engineer-cloud-infrastructure) 🆕 | via ReliefWeb · infrastructure | 2027-01-10 | 19 days | 🟢 High | ⏳ queued | Found automatically (11 points) |
 | [Site Engineer Assistant](https://reliefweb.int/job/4242468/site-engineer-assistant) | via ReliefWeb · shelter | 2027-01-10 | 19 days | 🟢 High | ⏳ queued | Found automatically (23 points) |
 | [Project Manager](https://reliefweb.int/job/4240232/project-manager) | via ReliefWeb · housing | 2027-01-10 | 19 days | 🟢 High | ⏳ queued | Found automatically (17 points) |
 | [Project Manager Syria](https://reliefweb.int/job/4242776/project-manager-syria) | via ReliefWeb · infrastructure | 2027-01-13 | 22 days | 🟢 High | ⏳ queued | Found automatically (19 points) |
@@ -417,19 +419,19 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | Source | Last worked |
 |---|---|
 | ReliefWeb · construction | 2026-12-22 |
-| ReliefWeb · infrastructure | 2026-12-21 |
+| ReliefWeb · infrastructure | 2026-12-22 |
 | ReliefWeb · shelter | 2026-12-20 |
 | ReliefWeb · architect | 2026-12-22 |
 | ReliefWeb · housing | 2026-12-22 |
-| ReliefWeb · engineer | 2026-12-21 |
+| ReliefWeb · engineer | 2026-12-22 |
 | ReliefWeb · Bosnia and Herzegovina | 2026-12-20 |
 | unvacancies · engineering | 2026-12-22 |
 | unvacancies · UNOPS | 2026-12-22 |
-| unvacancies · UN-Habitat | 2026-12-21 |
+| unvacancies · UN-Habitat | 2026-12-22 |
 | UNjobs · Bosnia and Herzegovina | 2026-12-20 |
 | UNjobs · construction | 2026-12-22 |
 | UNjobs · infrastructure projects | 2026-12-22 |
-| UNOPS careers | 2026-12-21 |
+| UNOPS careers | 2026-12-22 |
 | UNICEF · construction | 2026-11-10 |
 
 </details>
