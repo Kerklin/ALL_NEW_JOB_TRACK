@@ -70,22 +70,74 @@
    "actions/checkout@v6 → @v7"
   ],
   "ai": {
-   "rev": 761,
+   "rev": 763,
    "day": "2026-12-22",
    "used": {
-    "high": 7,
+    "high": 9,
     "low": 3
    },
    "packs": 0,
-   "hour": "2026-12-22T15",
+   "hour": "2026-12-22T20",
    "hour_used": 2,
    "blocked": {},
    "holder": ""
   },
-  "site_hash": "ecd558d2b00c95f6a80f1f5b64d8a49c85ad0f58ad3b9b8acc44c0da097dea6a",
-  "site_time": "2026-12-22T15:29:08.835594+00:00"
+  "site_hash": "5875a382cbb969bcb1eac8a957b9bb919fbf4934c23745b7f161a51d8408121b",
+  "site_time": "2026-12-22T20:57:56.662922+00:00"
  },
  "jobs": [
+  {
+   "title": "Project Manager (Infrastructure)",
+   "info": "via unvacancies · engineering",
+   "link": "https://unvacancies.org/jobs/project-manager-infrastructure-OPS-5609",
+   "deadline": "2027-01-10",
+   "fit": "Medium",
+   "note": "Found automatically (7 points)",
+   "found": "2026-12-22",
+   "status": "open",
+   "checked": "2026-12-22",
+   "pack": "",
+   "tries": 0
+  },
+  {
+   "title": "Construction Engineer (NO-2), TA (364 days), #00139638, Cox's Bazaar - Bangladesh, APR",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1797958857064",
+   "deadline": "",
+   "fit": "Medium",
+   "note": "Found automatically (6 points)",
+   "found": "2026-12-22",
+   "status": "open",
+   "checked": "2026-12-22",
+   "pack": "",
+   "tries": 0
+  },
+  {
+   "title": "Project Manager (Infrastructure), Mogadishu",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1797948071880",
+   "deadline": "2027-01-10",
+   "fit": "Medium",
+   "note": "Found automatically (7 points)",
+   "found": "2026-12-22",
+   "status": "open",
+   "checked": "2026-12-22",
+   "pack": "",
+   "tries": 0
+  },
+  {
+   "title": "Site Engineering Associate, Cox's Bazar",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1797940845418",
+   "deadline": "",
+   "fit": "Medium",
+   "note": "Found automatically (6 points)",
+   "found": "2026-12-22",
+   "status": "open",
+   "checked": "2026-12-22",
+   "pack": "",
+   "tries": 0
+  },
   {
    "title": "Civil Engineer QA / QC / OSH Compliance Officer",
    "info": "via ReliefWeb · infrastructure",

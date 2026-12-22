@@ -4,7 +4,7 @@
 
 > ⚠️ **Your MASTER_CV is 13260 characters – only the first 7,000 are used. Shorten older roles**
 
-**123 open jobs** (🟢 50 · 🟡 63 · ⚪ 10) · AI today: 10 of 130 requests (max 16/hour) · 0 packs · 116 waiting · updated 2026-12-22 · sources working today: 11 of 15 · 🌐 **[Open the web page](https://kerklin.github.io/ALL_NEW_JOB_TRACK/)**
+**127 open jobs** (🟢 50 · 🟡 67 · ⚪ 10) · AI today: 12 of 130 requests (max 16/hour) · 0 packs · 120 waiting · updated 2026-12-22 · sources working today: 11 of 15 · 🌐 **[Open the web page](https://kerklin.github.io/ALL_NEW_JOB_TRACK/)**
 
 Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting  
 **Pack for any job:** Actions → Job search → Run workflow → paste the job's own link. **Login-only job pages:** Add file → Create new file → `inbox/any-name.txt` → paste the link and the full job text → Commit.
@@ -68,10 +68,14 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Conservation Law Enforcement Advisor](https://reliefweb.int/job/4243269/conservation-law-enforcement-advisor) | via ReliefWeb · infrastructure | 2027-01-05 | 14 days | 🟡 Medium | ⏳ queued | Found automatically (9 points) |
 | [Project Manager (Implementation), Mitrovica, Kosovo](https://unjobs.org/vacancies/1797847265238) 🆕 | via UNjobs · infrastructure projects | 2027-01-07 | 16 days | 🟡 Medium | ⏳ queued | Found automatically (7 points) |
 | [National and International Call for Tender – Supply of WASH Water Supply Equipment and Materials (8 Lots) – N'Djamena, Chad – Ref. SI/SUD/SHF4172/NICT](https://reliefweb.int/job/4243238/national-and-international-call-tender-supply-wash-water-supply-equipment-and-materials-8-lots-ndjamena-chad-ref-sisudshf4172nict) | via ReliefWeb · shelter | 2027-01-08 | 17 days | 🟡 Medium | ⏳ queued | Found automatically (6 points) |
+| [Project Manager (Infrastructure)](https://unvacancies.org/jobs/project-manager-infrastructure-OPS-5609) 🆕 | via unvacancies · engineering | 2027-01-10 | 19 days | 🟡 Medium | ⏳ queued | Found automatically (7 points) |
+| [Project Manager (Infrastructure), Mogadishu](https://unjobs.org/vacancies/1797948071880) 🆕 | via UNjobs · construction | 2027-01-10 | 19 days | 🟡 Medium | ⏳ queued | Found automatically (7 points) |
 | [Demand planning and Stock Management Program Manager](https://reliefweb.int/job/4243184/demand-planning-and-stock-management-program-manager) | via ReliefWeb · shelter | 2027-01-10 | 19 days | 🟡 Medium | ⏳ queued | Found automatically (6 points) |
 | [Casework Program Manager](https://reliefweb.int/job/4242367/casework-program-manager) | via ReliefWeb · shelter | 2027-01-11 | 20 days | 🟡 Medium | ⏳ queued | Found automatically (9 points) |
 | [Rehabilitation Specialist - Ukraine](https://reliefweb.int/job/4243473/rehabilitation-specialist-ukraine) | via ReliefWeb · housing | 2027-01-17 | 26 days | 🟡 Medium | ⏳ queued | Found automatically (7 points) |
 | [Microsoft 365 Information Architect – SharePoint & Content Governance](https://reliefweb.int/job/4242707/microsoft-365-information-architect-sharepoint-content-governance) | via ReliefWeb · architect | 2027-02-28 | 68 days | 🟡 Medium | ⏳ queued | Found automatically (7 points) |
+| [Construction Engineer (NO-2), TA (364 days), #00139638, Cox's Bazaar - Bangladesh, APR](https://unjobs.org/vacancies/1797958857064) 🆕 | via UNjobs · construction | – | check | 🟡 Medium | ⏳ queued | Found automatically (6 points) |
+| [Site Engineering Associate, Cox's Bazar](https://unjobs.org/vacancies/1797940845418) 🆕 | via UNjobs · construction | – | check | 🟡 Medium | ⏳ queued | Found automatically (6 points) |
 | [Individual Consultant: Water Supply Engineering Consultant (Climate & Disaster Resilient Recovery), 3 months, Kathmandu, Nepal (Only for Nepalese Nationals)](https://unjobs.org/vacancies/1797915728291) 🆕 | via UNjobs · construction | – | check | 🟡 Medium | ⏳ queued | Found automatically (6 points) |
 | [Senior Programme Assistant Engineer ( Shelter and Infrastructure), Nairobi](https://unjobs.org/vacancies/1797847240561) 🆕 | via UNjobs · construction | – | check | 🟡 Medium | ⏳ queued | Found automatically (9 points) |
 | [Digital Infrastructure Engineer - AI Infrastructure and Strategic Technologies, Luxembourg](https://unjobs.org/vacancies/1797846314379) 🆕 | via UNjobs · infrastructure projects | – | check | 🟡 Medium | ⏳ queued | Found automatically (6 points) |
