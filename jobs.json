@@ -6,7 +6,7 @@
     "muted": ""
    },
    "ReliefWeb · infrastructure": {
-    "last_ok": "2026-12-22",
+    "last_ok": "2026-12-23",
     "muted": ""
    },
    "ReliefWeb · shelter": {
@@ -22,7 +22,7 @@
     "muted": ""
    },
    "ReliefWeb · engineer": {
-    "last_ok": "2026-12-22",
+    "last_ok": "2026-12-23",
     "muted": ""
    },
    "ReliefWeb · Bosnia and Herzegovina": {
@@ -38,7 +38,7 @@
     "muted": ""
    },
    "unvacancies · UN-Habitat": {
-    "last_ok": "2026-12-22",
+    "last_ok": "2026-12-23",
     "muted": ""
    },
    "UNjobs · Bosnia and Herzegovina": {
@@ -54,7 +54,7 @@
     "muted": ""
    },
    "UNOPS careers": {
-    "last_ok": "2026-12-22",
+    "last_ok": "2026-12-23",
     "muted": ""
    },
    "UNICEF · construction": {
@@ -70,20 +70,20 @@
    "actions/checkout@v6 → @v7"
   ],
   "ai": {
-   "rev": 765,
+   "rev": 769,
    "day": "2026-12-23",
    "used": {
-    "high": 1,
-    "low": 1
+    "high": 4,
+    "low": 2
    },
    "packs": 0,
-   "hour": "2026-12-23T06",
+   "hour": "2026-12-23T14",
    "hour_used": 2,
    "blocked": {},
    "holder": ""
   },
-  "site_hash": "211da4d496e737f098464fcf90d8f83208f4973405bc75791f4f30c54cb72b53",
-  "site_time": "2026-12-23T06:53:58.654376+00:00"
+  "site_hash": "052d983cde6c2cc8211599521083071e76ddc2b54fe914c2cbc1bc4389df310a",
+  "site_time": "2026-12-23T14:27:04.539562+00:00"
  },
  "jobs": [
   {
