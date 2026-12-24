@@ -70,22 +70,35 @@
    "actions/checkout@v6 → @v7"
   ],
   "ai": {
-   "rev": 775,
+   "rev": 779,
    "day": "2026-12-24",
    "used": {
-    "high": 3,
-    "low": 1
+    "high": 6,
+    "low": 2
    },
    "packs": 0,
-   "hour": "2026-12-24T05",
-   "hour_used": 0,
+   "hour": "2026-12-24T12",
+   "hour_used": 2,
    "blocked": {},
    "holder": ""
   },
-  "site_hash": "0f40d4e5fa4a8e399ac6c08318e0613a66f335f985c9e33d8a010468b3464297",
-  "site_time": "2026-12-24T05:56:11.438474+00:00"
+  "site_hash": "96b4782ba6efb9322b039451e4b49288c80e158075c2c964fed400402b16feaf",
+  "site_time": "2026-12-24T12:58:53.894155+00:00"
  },
  "jobs": [
+  {
+   "title": "Shelter & Settlements and Infrastructure Advisor",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1798111600419",
+   "deadline": "",
+   "fit": "High",
+   "note": "Found automatically (18 points)",
+   "found": "2026-12-24",
+   "status": "open",
+   "checked": "2026-12-24",
+   "pack": "",
+   "tries": 0
+  },
   {
    "title": "Management Services Associate (Engineering), Nairobi",
    "info": "via UNjobs · construction",
