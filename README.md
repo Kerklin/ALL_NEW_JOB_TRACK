@@ -4,7 +4,7 @@
 
 > ⚠️ **Your MASTER_CV is 13260 characters – only the first 7,000 are used. Shorten older roles**
 
-**133 open jobs** (🟢 51 · 🟡 72 · ⚪ 10) · AI today: 10 of 130 requests (max 16/hour) · 0 packs · 126 waiting · updated 2026-12-24 · sources working today: 9 of 15 · 🌐 **[Open the web page](https://kerklin.github.io/ALL_NEW_JOB_TRACK/)**
+**135 open jobs** (🟢 52 · 🟡 72 · ⚪ 11) · AI today: 12 of 130 requests (max 16/hour) · 0 packs · 128 waiting · updated 2026-12-24 · sources working today: 9 of 15 · 🌐 **[Open the web page](https://kerklin.github.io/ALL_NEW_JOB_TRACK/)**
 
 Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting  
 **Pack for any job:** Actions → Job search → Run workflow → paste the job's own link. **Login-only job pages:** Add file → Create new file → `inbox/any-name.txt` → paste the link and the full job text → Commit.
@@ -43,6 +43,7 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Applied AI Engineer, Programs](https://reliefweb.int/job/4241253/applied-ai-engineer-programs) | via ReliefWeb · infrastructure | 2027-02-28 | 66 days | 🟢 High | ⏳ queued | Found automatically (10 points) |
 | [WASH and Shelter Programme Development Manager Nigeria Maiduguri](https://reliefweb.int/job/4240924/wash-and-shelter-programme-development-manager-nigeria-maiduguri) | via ReliefWeb · infrastructure | 2027-05-31 | 158 days | 🟢 High | ⏳ queued | Found automatically (22 points) |
 | [Water Sanitation and Hygiene (WASH) Technical Support Consultant](https://reliefweb.int/job/4243794/water-sanitation-and-hygiene-wash-technical-support-consultant) | via ReliefWeb · infrastructure | 2027-12-03 | 344 days | 🟢 High | ⏳ queued | Found automatically (28 points) |
+| [Water Engineering Design and Contract Management Specialist](https://unjobs.org/vacancies/1798135243406) 🆕 | via UNjobs · construction | – | check | 🟢 High | ⏳ queued | Found automatically (11 points) |
 | [Shelter & Settlements and Infrastructure Advisor](https://unjobs.org/vacancies/1798111600419) 🆕 | via UNjobs · construction | – | check | 🟢 High | ⏳ queued | Found automatically (18 points) |
 | [Snr Manager, Construction, Engineering & Technical Delivery, Africa - (2 Yr FTC), Addis Ababa](https://unjobs.org/vacancies/1798088547078) 🆕 | via UNjobs · construction | – | check | 🟢 High | ⏳ queued | Found automatically (10 points) |
 | [National Project Engineer, Damascus](https://unjobs.org/vacancies/1797861643420) 🆕 | via UNjobs · infrastructure projects | – | check | 🟢 High | ⏳ queued | Found automatically (17 points) |
@@ -135,6 +136,7 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Consultant – Field Engineer (STRONG)](https://unjobs.org/skills/infrastructure-projects) | IOM · Banjul, The Gambia | – | check | 🟡 Medium | 🔗 needs the job's own link | Check deadline |
 | [WASH & Shelter Coordinator](https://unjobs.org/skills/construction) | Save the Children · Field | – | check | 🟡 Medium | 🔗 needs the job's own link | Verify it's still open |
 | [ICT Specialist – Systems Architect](https://unvacancies.org/jobs/ict-specialist-systems-architect-OPS-5316) | via unvacancies · UNOPS | 2027-01-07 | 14 days | ⚪ Low | ⏳ queued | Found automatically (5 points) |
+| [Water Engineering Design and Contract Management Specialist](https://unvacancies.org/jobs/water-engineering-design-and-contract-management-specialist-t-291031) 🆕 | via unvacancies · engineering | 2027-01-09 | 16 days | ⚪ Low | ⏳ queued | Found automatically (5 points) |
 | [Manager Infrastructure Procurement and Logistics Delivery, Port Moresby](https://unjobs.org/vacancies/1797483680447) | via UNjobs · construction | – | check | ⚪ Low | ⏳ queued | Found automatically (5 points) |
 | [Civil Engineer Technical Assistant](https://unjobs.org/vacancies/1797311136247) | via UNjobs · construction | – | check | ⚪ Low | ⏳ queued | Found automatically (5 points) |
 | [Shelter and WASH Officer, Dadaab, Kenya](https://unjobs.org/vacancies/1796144442704) | via UNjobs · infrastructure projects | – | check | ⚪ Low | ⏳ queued | Found automatically (5 points) |

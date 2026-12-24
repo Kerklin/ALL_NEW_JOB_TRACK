@@ -70,22 +70,48 @@
    "actions/checkout@v6 → @v7"
   ],
   "ai": {
-   "rev": 781,
+   "rev": 783,
    "day": "2026-12-24",
    "used": {
-    "high": 8,
-    "low": 2
+    "high": 9,
+    "low": 3
    },
    "packs": 0,
-   "hour": "2026-12-24T19",
-   "hour_used": 0,
+   "hour": "2026-12-24T23",
+   "hour_used": 2,
    "blocked": {},
    "holder": ""
   },
-  "site_hash": "16bc43f822f658fdf3d4c06f12661464e040c5ad513f848d77ed0ffdaf813988",
-  "site_time": "2026-12-24T19:23:55.131903+00:00"
+  "site_hash": "b2230e6f14340814d66bd0717657d3a0c15f33037665792a85ab3698ac7ad967",
+  "site_time": "2026-12-24T23:37:51.800207+00:00"
  },
  "jobs": [
+  {
+   "title": "Water Engineering Design and Contract Management Specialist",
+   "info": "via unvacancies · engineering",
+   "link": "https://unvacancies.org/jobs/water-engineering-design-and-contract-management-specialist-t-291031",
+   "deadline": "2027-01-09",
+   "fit": "Low",
+   "note": "Found automatically (5 points)",
+   "found": "2026-12-24",
+   "status": "open",
+   "checked": "2026-12-24",
+   "pack": "",
+   "tries": 0
+  },
+  {
+   "title": "Water Engineering Design and Contract Management Specialist",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1798135243406",
+   "deadline": "",
+   "fit": "High",
+   "note": "Found automatically (11 points)",
+   "found": "2026-12-24",
+   "status": "open",
+   "checked": "2026-12-24",
+   "pack": "",
+   "tries": 0
+  },
   {
    "title": "Rehabilitation Specialist - Afghanistan",
    "info": "via ReliefWeb · housing",
