@@ -4,7 +4,7 @@
 
 > ⚠️ **Your MASTER_CV is 13260 characters – only the first 7,000 are used. Shorten older roles**
 
-**131 open jobs** (🟢 50 · 🟡 71 · ⚪ 10) · AI today: 8 of 130 requests (max 16/hour) · 0 packs · 124 waiting · updated 2026-12-24 · sources working today: 5 of 15 · 🌐 **[Open the web page](https://kerklin.github.io/ALL_NEW_JOB_TRACK/)**
+**133 open jobs** (🟢 51 · 🟡 72 · ⚪ 10) · AI today: 10 of 130 requests (max 16/hour) · 0 packs · 126 waiting · updated 2026-12-24 · sources working today: 9 of 15 · 🌐 **[Open the web page](https://kerklin.github.io/ALL_NEW_JOB_TRACK/)**
 
 Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting  
 **Pack for any job:** Actions → Job search → Run workflow → paste the job's own link. **Login-only job pages:** Add file → Create new file → `inbox/any-name.txt` → paste the link and the full job text → Commit.
@@ -37,6 +37,7 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Project Manager Syria](https://reliefweb.int/job/4242776/project-manager-syria) | via ReliefWeb · infrastructure | 2027-01-13 | 20 days | 🟢 High | ⏳ queued | Found automatically (19 points) |
 | [Engineer - Cotabato (Filipino Nationals Only)](https://reliefweb.int/job/4242755/engineer-cotabato-filipino-nationals-only) | via ReliefWeb · infrastructure | 2027-01-14 | 21 days | 🟢 High | ⏳ queued | Found automatically (31 points) |
 | [WASH and Rehabilitation Coordinator (National & Expat) - Syria/Damascus](https://reliefweb.int/job/4242753/wash-and-rehabilitation-coordinator-national-expat-syriadamascus) | via ReliefWeb · infrastructure | 2027-01-14 | 21 days | 🟢 High | ⏳ queued | Found automatically (14 points) |
+| [Rehabilitation Specialist - Afghanistan](https://reliefweb.int/job/4244188/rehabilitation-specialist-afghanistan) 🆕 | via ReliefWeb · housing | 2027-01-15 | 22 days | 🟢 High | ⏳ queued | Found automatically (10 points) |
 | [Physical Infrastructure Program Specialist](https://reliefweb.int/job/4242264/physical-infrastructure-program-specialist) | via ReliefWeb · shelter | 2027-01-15 | 22 days | 🟢 High | ⏳ queued | Found automatically (20 points) |
 | [WASH Coordinator (Nationals Only)](https://reliefweb.int/job/4243062/wash-coordinator-nationals-only) | via ReliefWeb · infrastructure | 2027-01-16 | 23 days | 🟢 High | ⏳ queued | Found automatically (29 points) |
 | [Applied AI Engineer, Programs](https://reliefweb.int/job/4241253/applied-ai-engineer-programs) | via ReliefWeb · infrastructure | 2027-02-28 | 66 days | 🟢 High | ⏳ queued | Found automatically (10 points) |
@@ -62,6 +63,7 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Architect / Civil Engineer – Building in Existing Buildings (Req 3412)](https://jobboerse.strabag.at/job-detail.php?ReqId=3412&language=AT_EN) | STRABAG · Austria | – | check | 🟢 High | ⏳ queued | Check deadline + work permit |
 | [Shelter and Settlement Coordinator (Shelter, WASH and Infrastructure)](https://unjobs.org/skills/infrastructure-projects) | Danish Refugee Council · Beirut | – | check | 🟢 High | 🔗 needs the job's own link | Check deadline |
 | [Programme Support Officer – Urban Economic Opportunities](https://reliefweb.int/job/4242389/programme-support-officer-urban-economic-opportunities) | via ReliefWeb · shelter | 2026-12-26 | 🔴 2 days | 🟡 Medium | ⏳ queued | Found automatically (8 points) |
+| [Programme Manager - MEAL - Readvertisement](https://reliefweb.int/job/4243610/programme-manager-meal-readvertisement) 🆕 | via ReliefWeb · housing | 2026-12-31 | 🔴 7 days | 🟡 Medium | ⏳ queued | Found automatically (8 points) |
 | [Site Engineer (Civil), Blantyre](https://unjobs.org/vacancies/1796702459999) | via UNjobs · infrastructure projects | 2026-12-31 | 🔴 7 days | 🟡 Medium | ⏳ queued | Found automatically (7 points) |
 | [Project Manager, UNHCR - Livelihood (Alexandria)](https://reliefweb.int/job/4243741/project-manager-unhcr-livelihood-alexandria) 🆕 | via ReliefWeb · shelter | 2027-01-04 | 11 days | 🟡 Medium | ⏳ queued | Found automatically (7 points) |
 | [Senior Programme Assistant Engineer (Shelter and Infrastructure)](https://unvacancies.org/jobs/senior-programme-assistant-engineer-shelter-and-infrastructure-OM-24647) 🆕 | via unvacancies · engineering | 2027-01-04 | 11 days | 🟡 Medium | ⏳ queued | Found automatically (9 points) |
@@ -418,19 +420,19 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 
 | Source | Last worked |
 |---|---|
-| ReliefWeb · construction | 2026-12-22 |
+| ReliefWeb · construction | 2026-12-24 |
 | ReliefWeb · infrastructure | 2026-12-23 |
 | ReliefWeb · shelter | 2026-12-23 |
 | ReliefWeb · architect | 2026-12-24 |
-| ReliefWeb · housing | 2026-12-22 |
+| ReliefWeb · housing | 2026-12-24 |
 | ReliefWeb · engineer | 2026-12-23 |
 | ReliefWeb · Bosnia and Herzegovina | 2026-12-23 |
 | unvacancies · engineering | 2026-12-24 |
-| unvacancies · UNOPS | 2026-12-23 |
+| unvacancies · UNOPS | 2026-12-24 |
 | unvacancies · UN-Habitat | 2026-12-24 |
 | UNjobs · Bosnia and Herzegovina | 2026-12-23 |
 | UNjobs · construction | 2026-12-24 |
-| UNjobs · infrastructure projects | 2026-12-23 |
+| UNjobs · infrastructure projects | 2026-12-24 |
 | UNOPS careers | 2026-12-24 |
 | UNICEF · construction | 2026-11-10 |
 

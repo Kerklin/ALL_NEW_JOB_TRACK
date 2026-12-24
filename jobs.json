@@ -2,8 +2,8 @@
  "meta": {
   "sources": {
    "ReliefWeb · construction": {
-    "last_ok": "2026-12-22",
-    "muted": "2026-12-23T3"
+    "last_ok": "2026-12-24",
+    "muted": ""
    },
    "ReliefWeb · infrastructure": {
     "last_ok": "2026-12-23",
@@ -18,8 +18,8 @@
     "muted": ""
    },
    "ReliefWeb · housing": {
-    "last_ok": "2026-12-22",
-    "muted": "2026-12-23T3"
+    "last_ok": "2026-12-24",
+    "muted": ""
    },
    "ReliefWeb · engineer": {
     "last_ok": "2026-12-23",
@@ -34,7 +34,7 @@
     "muted": ""
    },
    "unvacancies · UNOPS": {
-    "last_ok": "2026-12-23",
+    "last_ok": "2026-12-24",
     "muted": ""
    },
    "unvacancies · UN-Habitat": {
@@ -50,7 +50,7 @@
     "muted": ""
    },
    "UNjobs · infrastructure projects": {
-    "last_ok": "2026-12-23",
+    "last_ok": "2026-12-24",
     "muted": ""
    },
    "UNOPS careers": {
@@ -70,22 +70,48 @@
    "actions/checkout@v6 → @v7"
   ],
   "ai": {
-   "rev": 779,
+   "rev": 781,
    "day": "2026-12-24",
    "used": {
-    "high": 6,
+    "high": 8,
     "low": 2
    },
    "packs": 0,
-   "hour": "2026-12-24T12",
-   "hour_used": 2,
+   "hour": "2026-12-24T19",
+   "hour_used": 0,
    "blocked": {},
    "holder": ""
   },
-  "site_hash": "96b4782ba6efb9322b039451e4b49288c80e158075c2c964fed400402b16feaf",
-  "site_time": "2026-12-24T12:58:53.894155+00:00"
+  "site_hash": "16bc43f822f658fdf3d4c06f12661464e040c5ad513f848d77ed0ffdaf813988",
+  "site_time": "2026-12-24T19:23:55.131903+00:00"
  },
  "jobs": [
+  {
+   "title": "Rehabilitation Specialist - Afghanistan",
+   "info": "via ReliefWeb · housing",
+   "link": "https://reliefweb.int/job/4244188/rehabilitation-specialist-afghanistan",
+   "deadline": "2027-01-15",
+   "fit": "High",
+   "note": "Found automatically (10 points)",
+   "found": "2026-12-24",
+   "status": "open",
+   "checked": "2026-12-24",
+   "pack": "",
+   "tries": 0
+  },
+  {
+   "title": "Programme Manager - MEAL - Readvertisement",
+   "info": "via ReliefWeb · housing",
+   "link": "https://reliefweb.int/job/4243610/programme-manager-meal-readvertisement",
+   "deadline": "2026-12-31",
+   "fit": "Medium",
+   "note": "Found automatically (8 points)",
+   "found": "2026-12-24",
+   "status": "open",
+   "checked": "2026-12-24",
+   "pack": "",
+   "tries": 0
+  },
   {
    "title": "Shelter & Settlements and Infrastructure Advisor",
    "info": "via UNjobs · construction",
