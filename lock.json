@@ -1,19 +1,22 @@
 {
  "v": 1,
- "rev": 801,
+ "rev": 802,
  "day": "2026-12-26",
  "used": {
-  "high": 7,
-  "low": 1
+  "high": 8,
+  "low": 2
  },
  "packs": 0,
- "hour": "2026-12-26T14",
+ "hour": "2026-12-26T15",
  "hour_used": 2,
  "blocked": {},
  "last_call": 1798294193.1869802,
- "holder": "",
- "expires": 0,
- "reserved": {},
+ "holder": "51965649952",
+ "expires": 1798298580.1437807,
+ "reserved": {
+  "high": 1,
+  "low": 1
+ },
  "fail_streak": 1,
  "paused_until": 1798290847.177282,
  "done": {
