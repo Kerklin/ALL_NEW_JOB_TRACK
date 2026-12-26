@@ -2,8 +2,8 @@
  "meta": {
   "sources": {
    "ReliefWeb · construction": {
-    "last_ok": "2026-12-25",
-    "muted": "2026-12-26T0"
+    "last_ok": "2026-12-26",
+    "muted": ""
    },
    "ReliefWeb · infrastructure": {
     "last_ok": "2026-12-26",
@@ -18,8 +18,8 @@
     "muted": ""
    },
    "ReliefWeb · housing": {
-    "last_ok": "2026-12-25",
-    "muted": "2026-12-26T0"
+    "last_ok": "2026-12-26",
+    "muted": ""
    },
    "ReliefWeb · engineer": {
     "last_ok": "2026-12-26",
@@ -50,8 +50,8 @@
     "muted": ""
    },
    "UNjobs · infrastructure projects": {
-    "last_ok": "2026-12-25",
-    "muted": "2026-12-26T0"
+    "last_ok": "2026-12-26",
+    "muted": ""
    },
    "UNOPS careers": {
     "last_ok": "2026-12-26",
@@ -70,22 +70,35 @@
    "actions/checkout@v6 → @v7"
   ],
   "ai": {
-   "rev": 803,
+   "rev": 805,
    "day": "2026-12-26",
    "used": {
-    "high": 8,
+    "high": 10,
     "low": 2
    },
    "packs": 0,
-   "hour": "2026-12-26T15",
-   "hour_used": 2,
+   "hour": "2026-12-26T19",
+   "hour_used": 0,
    "blocked": {},
    "holder": ""
   },
-  "site_hash": "871a53d7bccd5ad7c6a040076d259307d4cdaacdf6d332bfd57c01d8a1a4f175",
-  "site_time": "2026-12-26T15:06:55.996823+00:00"
+  "site_hash": "763385889b1a85900c18010fc2620d12e0daa092a4664bdc654145ada395d760",
+  "site_time": "2026-12-26T19:23:17.538303+00:00"
  },
  "jobs": [
+  {
+   "title": "Project Manager, Interconnection Projects & Grid Infrastructure Delivery (Senior or Staff), Home Based",
+   "info": "via UNjobs · infrastructure projects",
+   "link": "https://unjobs.org/vacancies/1798280556053",
+   "deadline": "",
+   "fit": "Medium",
+   "note": "Found automatically (8 points)",
+   "found": "2026-12-26",
+   "status": "open",
+   "checked": "2026-12-26",
+   "pack": "",
+   "tries": 0
+  },
   {
    "title": "Water Engineering Design and Contract Management Specialist",
    "info": "via unvacancies · engineering",

@@ -4,7 +4,7 @@
 
 > ⚠️ **Your MASTER_CV is 13260 characters – only the first 7,000 are used. Shorten older roles**
 
-**132 open jobs** (🟢 50 · 🟡 71 · ⚪ 11) · AI today: 10 of 130 requests (max 16/hour) · 0 packs · 126 waiting · updated 2026-12-26 · sources working today: 8 of 15 · 🌐 **[Open the web page](https://kerklin.github.io/ALL_NEW_JOB_TRACK/)**
+**133 open jobs** (🟢 50 · 🟡 72 · ⚪ 11) · AI today: 12 of 130 requests (max 16/hour) · 0 packs · 127 waiting · updated 2026-12-26 · sources working today: 11 of 15 · 🌐 **[Open the web page](https://kerklin.github.io/ALL_NEW_JOB_TRACK/)**
 
 Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting  
 **Pack for any job:** Actions → Job search → Run workflow → paste the job's own link. **Login-only job pages:** Add file → Create new file → `inbox/any-name.txt` → paste the link and the full job text → Commit.
@@ -76,6 +76,7 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Casework Program Manager](https://reliefweb.int/job/4242367/casework-program-manager) | via ReliefWeb · shelter | 2027-01-11 | 16 days | 🟡 Medium | ⏳ queued | Found automatically (9 points) |
 | [Rehabilitation Specialist - Ukraine](https://reliefweb.int/job/4243473/rehabilitation-specialist-ukraine) | via ReliefWeb · housing | 2027-01-17 | 22 days | 🟡 Medium | ⏳ queued | Found automatically (7 points) |
 | [Microsoft 365 Information Architect – SharePoint & Content Governance](https://reliefweb.int/job/4242707/microsoft-365-information-architect-sharepoint-content-governance) | via ReliefWeb · architect | 2027-02-28 | 64 days | 🟡 Medium | ⏳ queued | Found automatically (7 points) |
+| [Project Manager, Interconnection Projects & Grid Infrastructure Delivery (Senior or Staff), Home Based](https://unjobs.org/vacancies/1798280556053) 🆕 | via UNjobs · infrastructure projects | – | check | 🟡 Medium | ⏳ queued | Found automatically (8 points) |
 | [Management Services Associate (Engineering), Nairobi](https://unjobs.org/vacancies/1798088645350) 🆕 | via UNjobs · construction | – | check | 🟡 Medium | ⏳ queued | Found automatically (9 points) |
 | [Technical Advisor II Coordinator - Sindh Housing Recovery and Reconstruction Platform (SHRRP), Karachi, Pakistan](https://unjobs.org/vacancies/1798002080178) 🆕 | via UNjobs · construction | – | check | 🟡 Medium | ⏳ queued | Found automatically (7 points) |
 | [Network Engineer, IAEA Headquarters, Vienna, Austria](https://unjobs.org/vacancies/1798002113604) | via UNjobs · infrastructure projects | – | check | 🟡 Medium | ⏳ queued | Found automatically (6 points) |
@@ -406,11 +407,11 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 
 | Source | Last worked |
 |---|---|
-| ReliefWeb · construction | 2026-12-25 |
+| ReliefWeb · construction | 2026-12-26 |
 | ReliefWeb · infrastructure | 2026-12-26 |
 | ReliefWeb · shelter | 2026-12-26 |
 | ReliefWeb · architect | 2026-12-24 |
-| ReliefWeb · housing | 2026-12-25 |
+| ReliefWeb · housing | 2026-12-26 |
 | ReliefWeb · engineer | 2026-12-26 |
 | ReliefWeb · Bosnia and Herzegovina | 2026-12-26 |
 | unvacancies · engineering | 2026-12-24 |
@@ -418,7 +419,7 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | unvacancies · UN-Habitat | 2026-12-26 |
 | UNjobs · Bosnia and Herzegovina | 2026-12-26 |
 | UNjobs · construction | 2026-12-24 |
-| UNjobs · infrastructure projects | 2026-12-25 |
+| UNjobs · infrastructure projects | 2026-12-26 |
 | UNOPS careers | 2026-12-26 |
 | UNICEF · construction | 2026-11-10 |
 
