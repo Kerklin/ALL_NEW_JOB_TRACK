@@ -1,14 +1,14 @@
 {
  "v": 1,
- "rev": 823,
+ "rev": 824,
  "day": "2026-12-28",
  "used": {
   "high": 4,
   "low": 2
  },
  "packs": 0,
- "hour": "2026-12-28T10",
- "hour_used": 2,
+ "hour": "2026-12-28T17",
+ "hour_used": 0,
  "blocked": {},
  "last_call": 1798455342.214105,
  "holder": "",
@@ -68,6 +68,10 @@
   "deep:reliefweb.int/job/4242063/shelter-and-social-infrastructure-consultant-field-engineering|shelterandsocialinfrastructureconsultantfieldengineering": {
    "pack": "deep-skip",
    "day": "2026-12-19"
+  },
+  "deep:unjobs.org/vacancies/1797328869064|leadcivilengineernukualofa": {
+   "pack": "deep-skip",
+   "day": "2026-12-28"
   }
  },
  "search_day": "2026-12-28",
