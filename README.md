@@ -4,7 +4,7 @@
 
 > ⚠️ **Your MASTER_CV is 13260 characters – only the first 7,000 are used. Shorten older roles**
 
-**127 open jobs** (🟢 49 · 🟡 67 · ⚪ 11) · AI today: 6 of 130 requests (max 16/hour) · 0 packs · 122 waiting · updated 2026-12-28 · sources working today: 3 of 15 · 🌐 **[Open the web page](https://kerklin.github.io/ALL_NEW_JOB_TRACK/)**
+**131 open jobs** (🟢 50 · 🟡 68 · ⚪ 13) · AI today: 8 of 130 requests (max 16/hour) · 0 packs · 126 waiting · updated 2026-12-28 · sources working today: 3 of 15 · 🌐 **[Open the web page](https://kerklin.github.io/ALL_NEW_JOB_TRACK/)**
 
 Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting  
 **Pack for any job:** Actions → Job search → Run workflow → paste the job's own link. **Login-only job pages:** Add file → Create new file → `inbox/any-name.txt` → paste the link and the full job text → Commit.
@@ -25,6 +25,7 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Program Manager - International Hire](https://reliefweb.int/job/4239325/program-manager-international-hire) | via ReliefWeb · infrastructure | 2026-12-31 | 🔴 3 days | 🟢 High | ⏳ queued | Found automatically (15 points) |
 | [Field Monitoring Engineer](https://reliefweb.int/job/4219684/field-monitoring-engineer) | via ReliefWeb · engineer | 2026-12-31 | 🔴 3 days | 🟢 High | ⏳ queued | Found automatically (19 points) |
 | [Shelter & Settlements and Infrastructure Advisor](https://reliefweb.int/job/4243543/shelter-settlements-and-infrastructure-advisor) | via ReliefWeb · construction | 2027-01-01 | 🔴 4 days | 🟢 High | ⏳ queued | Found automatically (26 points) |
+| [Project Manager (Infrastructure), Kyiv](https://unjobs.org/vacancies/1798473666288) 🆕 | via UNjobs · construction | 2027-01-02 | 🔴 5 days | 🟢 High | ⏳ queued | Found automatically (11 points) |
 | [UNHCR Child Protection Project Manager (Cairo)](https://reliefweb.int/job/4243740/unhcr-child-protection-project-manager-cairo) | via ReliefWeb · housing | 2027-01-04 | 🔴 7 days | 🟢 High | ⏳ queued | Found automatically (12 points) |
 | [Housing, Land and Property Technical Working Group Coordinator Syria Damascus](https://reliefweb.int/job/4242763/housing-land-and-property-technical-working-group-coordinator-syria-damascus) | via ReliefWeb · shelter | 2027-01-05 | 8 days | 🟢 High | ⏳ queued | Found automatically (13 points) |
 | [ICLA Project Manager North West Syria](https://reliefweb.int/job/4242829/icla-project-manager-north-west-syria) | via ReliefWeb · shelter | 2027-01-06 | 9 days | 🟢 High | ⏳ queued | Found automatically (16 points) |
@@ -74,6 +75,7 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Casework Program Manager](https://reliefweb.int/job/4242367/casework-program-manager) | via ReliefWeb · shelter | 2027-01-11 | 14 days | 🟡 Medium | ⏳ queued | Found automatically (9 points) |
 | [Rehabilitation Specialist - Ukraine](https://reliefweb.int/job/4243473/rehabilitation-specialist-ukraine) | via ReliefWeb · housing | 2027-01-17 | 20 days | 🟡 Medium | ⏳ queued | Found automatically (7 points) |
 | [Microsoft 365 Information Architect – SharePoint & Content Governance](https://reliefweb.int/job/4242707/microsoft-365-information-architect-sharepoint-content-governance) | via ReliefWeb · architect | 2027-02-28 | 62 days | 🟡 Medium | ⏳ queued | Found automatically (7 points) |
+| [Consultant national WASH chargé de la coordination technique et du suivi de la mise en œuvre du projet "Water for Guinea, Phase 3" a Boffa, CSD, Conakry](https://unjobs.org/vacancies/1798477245376) 🆕 | via UNjobs · construction | – | check | 🟡 Medium | ⏳ queued | Found automatically (6 points) |
 | [Senior/Staff Compliance Engineer, San José, United States](https://unjobs.org/vacancies/1798280560681) 🆕 | via UNjobs · construction | – | check | 🟡 Medium | ⏳ queued | Found automatically (6 points) |
 | [Senior/Staff Project Manager, San Jose, United States](https://unjobs.org/vacancies/1798280561429) 🆕 | via UNjobs · construction | – | check | 🟡 Medium | ⏳ queued | Found automatically (7 points) |
 | [Senior/Staff Project Engineer, San José, United States](https://unjobs.org/vacancies/1798280561185) 🆕 | via UNjobs · construction | – | check | 🟡 Medium | ⏳ queued | Found automatically (6 points) |
@@ -129,6 +131,8 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [WASH & Shelter Coordinator](https://unjobs.org/skills/construction) | Save the Children · Field | – | check | 🟡 Medium | 🔗 needs the job's own link | Verify it's still open |
 | [ICT Specialist – Systems Architect](https://unvacancies.org/jobs/ict-specialist-systems-architect-OPS-5316) | via unvacancies · UNOPS | 2027-01-07 | 10 days | ⚪ Low | ⏳ queued | Found automatically (5 points) |
 | [Water Engineering Design and Contract Management Specialist](https://unvacancies.org/jobs/water-engineering-design-and-contract-management-specialist-t-291031) | via unvacancies · engineering | 2027-01-09 | 12 days | ⚪ Low | ⏳ queued | Found automatically (5 points) |
+| [Local Schools Renovation Consultant (for Surkhandarya region)](https://unvacancies.org/jobs/local-schools-renovation-consultant-for-surkhandarya-region-IC-52805) 🆕 | via unvacancies · engineering | 2027-01-11 | 14 days | ⚪ Low | ⏳ queued | Found automatically (5 points) |
+| [Local Schools Renovation Consultant (for Kashkadarya region)](https://unvacancies.org/jobs/local-schools-renovation-consultant-for-kashkadarya-region-IC-52802) 🆕 | via unvacancies · engineering | 2027-01-11 | 14 days | ⚪ Low | ⏳ queued | Found automatically (5 points) |
 | [Manager Infrastructure Procurement and Logistics Delivery, Port Moresby](https://unjobs.org/vacancies/1797483680447) | via UNjobs · construction | – | check | ⚪ Low | ⏳ queued | Found automatically (5 points) |
 | [Civil Engineer Technical Assistant](https://unjobs.org/vacancies/1797311136247) | via UNjobs · construction | – | check | ⚪ Low | ⏳ queued | Found automatically (5 points) |
 | [Shelter and WASH Officer, Dadaab, Kenya](https://unjobs.org/vacancies/1796144442704) | via UNjobs · infrastructure projects | – | check | ⚪ Low | ⏳ queued | Found automatically (5 points) |
