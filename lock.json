@@ -1,23 +1,20 @@
 {
  "v": 1,
- "rev": 827,
+ "rev": 828,
  "day": "2026-12-29",
  "used": {
-  "high": 3,
-  "low": 1
+  "high": 2,
+  "low": 0
  },
  "packs": 0,
  "hour": "2026-12-29T01",
- "hour_used": 4,
+ "hour_used": 2,
  "blocked": {},
- "last_call": 1798492523.2373247,
- "holder": "deep-52422275144",
- "expires": 1798507316.883135,
- "reserved": {
-  "high": 3,
-  "low": 1
- },
- "fail_streak": 1,
+ "last_call": 1798506368.1608927,
+ "holder": "",
+ "expires": 0,
+ "reserved": {},
+ "fail_streak": 2,
  "paused_until": 1798476942.3911018,
  "done": {
   "deep:unjobs.org/vacancies/1793365860777|civilengineer1positionlibya": {
@@ -77,10 +74,10 @@
    "day": "2026-12-28"
   }
  },
- "search_day": "2026-12-28",
+ "search_day": "2026-12-29",
  "search_today": 0,
  "search_month": "2026-12",
  "search_month_used": 0,
- "deep_day": "2026-12-28",
+ "deep_day": "2026-12-29",
  "deep_today": 0
 }
