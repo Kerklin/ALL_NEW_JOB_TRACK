@@ -4,7 +4,7 @@
 
 > ⚠️ **Your MASTER_CV is 13260 characters – only the first 7,000 are used. Shorten older roles**
 
-**130 open jobs** (🟢 49 · 🟡 67 · ⚪ 14) · AI today: 6 of 130 requests (max 16/hour) · 0 packs · 125 waiting · updated 2026-12-29 · sources working today: 4 of 15 · 🌐 **[Open the web page](https://kerklin.github.io/ALL_NEW_JOB_TRACK/)**
+**131 open jobs** (🟢 50 · 🟡 67 · ⚪ 14) · AI today: 10 of 130 requests (max 16/hour) · 0 packs · 126 waiting · updated 2026-12-29 · sources working today: 8 of 15 · 🌐 **[Open the web page](https://kerklin.github.io/ALL_NEW_JOB_TRACK/)**
 
 Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting  
 **Pack for any job:** Actions → Job search → Run workflow → paste the job's own link. **Login-only job pages:** Add file → Create new file → `inbox/any-name.txt` → paste the link and the full job text → Commit.
@@ -38,6 +38,7 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Physical Infrastructure Program Specialist](https://reliefweb.int/job/4242264/physical-infrastructure-program-specialist) | via ReliefWeb · shelter | 2027-01-15 | 17 days | 🟢 High | ⏳ queued | Found automatically (20 points) |
 | [WASH Coordinator (Nationals Only)](https://reliefweb.int/job/4243062/wash-coordinator-nationals-only) | via ReliefWeb · infrastructure | 2027-01-16 | 18 days | 🟢 High | ⏳ queued | Found automatically (29 points) |
 | [Applied AI Engineer, Programs](https://reliefweb.int/job/4241253/applied-ai-engineer-programs) | via ReliefWeb · infrastructure | 2027-02-28 | 61 days | 🟢 High | ⏳ queued | Found automatically (10 points) |
+| [AFGHANISTAN - Head of WASH Department (F/M) -KABUL](https://reliefweb.int/job/4244653/afghanistan-head-wash-department-fm-kabul) 🆕 | via ReliefWeb · infrastructure | 2027-03-18 | 79 days | 🟢 High | ⏳ queued | Found automatically (15 points) |
 | [WASH and Shelter Programme Development Manager Nigeria Maiduguri](https://reliefweb.int/job/4240924/wash-and-shelter-programme-development-manager-nigeria-maiduguri) | via ReliefWeb · infrastructure | 2027-05-31 | 153 days | 🟢 High | ⏳ queued | Found automatically (22 points) |
 | [Water Sanitation and Hygiene (WASH) Technical Support Consultant](https://reliefweb.int/job/4243794/water-sanitation-and-hygiene-wash-technical-support-consultant) | via ReliefWeb · infrastructure | 2027-12-03 | 339 days | 🟢 High | ⏳ queued | Found automatically (28 points) |
 | [Emergency Program Manager II -JWBG, Gaza](https://unjobs.org/vacancies/1798520491505) 🆕 | via UNjobs · infrastructure projects | – | check | 🟢 High | ⏳ queued | Found automatically (12 points) |
@@ -407,19 +408,19 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | Source | Last worked |
 |---|---|
 | ReliefWeb · construction | 2026-12-29 |
-| ReliefWeb · infrastructure | 2026-12-27 |
+| ReliefWeb · infrastructure | 2026-12-29 |
 | ReliefWeb · shelter | 2026-12-26 |
 | ReliefWeb · architect | 2026-12-28 |
 | ReliefWeb · housing | 2026-12-29 |
-| ReliefWeb · engineer | 2026-12-27 |
+| ReliefWeb · engineer | 2026-12-29 |
 | ReliefWeb · Bosnia and Herzegovina | 2026-12-26 |
 | unvacancies · engineering | 2026-12-28 |
 | unvacancies · UNOPS | 2026-12-29 |
-| unvacancies · UN-Habitat | 2026-12-27 |
+| unvacancies · UN-Habitat | 2026-12-29 |
 | UNjobs · Bosnia and Herzegovina | 2026-12-27 |
 | UNjobs · construction | 2026-12-28 |
 | UNjobs · infrastructure projects | 2026-12-29 |
-| UNOPS careers | 2026-12-27 |
+| UNOPS careers | 2026-12-29 |
 | UNICEF · construction | 2026-11-10 |
 
 </details>

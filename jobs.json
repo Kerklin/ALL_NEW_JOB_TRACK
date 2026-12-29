@@ -6,7 +6,7 @@
     "muted": ""
    },
    "ReliefWeb · infrastructure": {
-    "last_ok": "2026-12-27",
+    "last_ok": "2026-12-29",
     "muted": ""
    },
    "ReliefWeb · shelter": {
@@ -22,7 +22,7 @@
     "muted": ""
    },
    "ReliefWeb · engineer": {
-    "last_ok": "2026-12-27",
+    "last_ok": "2026-12-29",
     "muted": ""
    },
    "ReliefWeb · Bosnia and Herzegovina": {
@@ -38,7 +38,7 @@
     "muted": ""
    },
    "unvacancies · UN-Habitat": {
-    "last_ok": "2026-12-27",
+    "last_ok": "2026-12-29",
     "muted": ""
    },
    "UNjobs · Bosnia and Herzegovina": {
@@ -54,7 +54,7 @@
     "muted": ""
    },
    "UNOPS careers": {
-    "last_ok": "2026-12-27",
+    "last_ok": "2026-12-29",
     "muted": ""
    },
    "UNICEF · construction": {
@@ -70,22 +70,35 @@
    "actions/checkout@v6 → @v7"
   ],
   "ai": {
-   "rev": 832,
+   "rev": 836,
    "day": "2026-12-29",
    "used": {
-    "high": 4,
-    "low": 2
+    "high": 7,
+    "low": 3
    },
    "packs": 0,
-   "hour": "2026-12-29T11",
+   "hour": "2026-12-29T19",
    "hour_used": 2,
    "blocked": {},
    "holder": ""
   },
-  "site_hash": "6ad027a744f3961c474c4e6da3b76a913faeb90114bc46d2f33a6d77f7f5f9f8",
-  "site_time": "2026-12-29T11:40:53.741121+00:00"
+  "site_hash": "cb5f99e0bb505a758eb6255b99ea50ae4a4eac57559f10d84361b61b96ab55aa",
+  "site_time": "2026-12-29T19:07:13.780004+00:00"
  },
  "jobs": [
+  {
+   "title": "AFGHANISTAN - Head of WASH Department (F/M) -KABUL",
+   "info": "via ReliefWeb · infrastructure",
+   "link": "https://reliefweb.int/job/4244653/afghanistan-head-wash-department-fm-kabul",
+   "deadline": "2027-03-18",
+   "fit": "High",
+   "note": "Found automatically (15 points)",
+   "found": "2026-12-29",
+   "status": "open",
+   "checked": "2026-12-29",
+   "pack": "",
+   "tries": 0
+  },
   {
    "title": "Rehabilitation Senior Technical Officer - Venezuela",
    "info": "via ReliefWeb · housing",
