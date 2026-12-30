@@ -10,8 +10,8 @@
     "muted": ""
    },
    "ReliefWeb · shelter": {
-    "last_ok": "2026-12-26",
-    "muted": "2026-12-27T2"
+    "last_ok": "2026-12-30",
+    "muted": ""
    },
    "ReliefWeb · architect": {
     "last_ok": "2026-12-28",
@@ -26,8 +26,8 @@
     "muted": ""
    },
    "ReliefWeb · Bosnia and Herzegovina": {
-    "last_ok": "2026-12-26",
-    "muted": "2026-12-27T2"
+    "last_ok": "2026-12-30",
+    "muted": ""
    },
    "unvacancies · engineering": {
     "last_ok": "2026-12-30",
@@ -42,7 +42,7 @@
     "muted": ""
    },
    "UNjobs · Bosnia and Herzegovina": {
-    "last_ok": "2026-12-27",
+    "last_ok": "2026-12-30",
     "muted": ""
    },
    "UNjobs · construction": {
@@ -59,7 +59,7 @@
    },
    "UNICEF · construction": {
     "last_ok": "2026-11-10",
-    "muted": "2026-12-27T2"
+    "muted": "2026-12-30T2"
    }
   },
   "since": "2026-10-06",
@@ -70,22 +70,74 @@
    "actions/checkout@v6 → @v7"
   ],
   "ai": {
-   "rev": 838,
+   "rev": 842,
    "day": "2026-12-30",
    "used": {
-    "high": 2,
-    "low": 0
+    "high": 5,
+    "low": 1
    },
    "packs": 0,
-   "hour": "2026-12-30T06",
-   "hour_used": 0,
+   "hour": "2026-12-30T14",
+   "hour_used": 2,
    "blocked": {},
    "holder": ""
   },
-  "site_hash": "dd8d4c7bf807948dba2cb30839d87acd7692094f1c29eb84f8d6345c66b5fce2",
-  "site_time": "2026-12-30T06:57:51.768473+00:00"
+  "site_hash": "ef2dda9f097a745e213c7329250b89058a5f1aeafa60dfd889ec4bcc0d248b04",
+  "site_time": "2026-12-30T14:51:16.171652+00:00"
  },
  "jobs": [
+  {
+   "title": "Mechanical Engineer – Solid Waste Management",
+   "info": "via ReliefWeb · shelter",
+   "link": "https://reliefweb.int/job/4244743/mechanical-engineer-solid-waste-management",
+   "deadline": "2027-01-04",
+   "fit": "High",
+   "note": "Found automatically (13 points)",
+   "found": "2026-12-30",
+   "status": "open",
+   "checked": "2026-12-30",
+   "pack": "",
+   "tries": 0
+  },
+  {
+   "title": "Civil Site Engineer (Solid Waste Management Works and Facilities)",
+   "info": "via ReliefWeb · shelter",
+   "link": "https://reliefweb.int/job/4244742/civil-site-engineer-solid-waste-management-works-and-facilities",
+   "deadline": "2027-01-04",
+   "fit": "High",
+   "note": "Found automatically (26 points)",
+   "found": "2026-12-30",
+   "status": "open",
+   "checked": "2026-12-30",
+   "pack": "",
+   "tries": 0
+  },
+  {
+   "title": "Shelter Technical Advisor",
+   "info": "via ReliefWeb · shelter",
+   "link": "https://reliefweb.int/job/4244696/shelter-technical-advisor",
+   "deadline": "2027-01-31",
+   "fit": "High",
+   "note": "Found automatically (10 points)",
+   "found": "2026-12-30",
+   "status": "open",
+   "checked": "2026-12-30",
+   "pack": "",
+   "tries": 0
+  },
+  {
+   "title": "Syria - Food Security & Livelihoods Program Manager (M/F) - Raqqa",
+   "info": "via ReliefWeb · shelter",
+   "link": "https://reliefweb.int/job/4244610/syria-food-security-livelihoods-program-manager-mf-raqqa",
+   "deadline": "2027-02-25",
+   "fit": "High",
+   "note": "Found automatically (13 points)",
+   "found": "2026-12-30",
+   "status": "open",
+   "checked": "2026-12-30",
+   "pack": "",
+   "tries": 0
+  },
   {
    "title": "Social Infrastructure Engineer",
    "info": "via unvacancies · engineering",

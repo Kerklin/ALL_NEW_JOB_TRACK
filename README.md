@@ -4,7 +4,7 @@
 
 > ⚠️ **Your MASTER_CV is 13260 characters – only the first 7,000 are used. Shorten older roles**
 
-**133 open jobs** (🟢 51 · 🟡 68 · ⚪ 14) · AI today: 2 of 130 requests (max 16/hour) · 0 packs · 122 waiting · updated 2026-12-30 · sources working today: 6 of 15 · 🌐 **[Open the web page](https://kerklin.github.io/ALL_NEW_JOB_TRACK/)**
+**137 open jobs** (🟢 55 · 🟡 68 · ⚪ 14) · AI today: 6 of 130 requests (max 16/hour) · 0 packs · 126 waiting · updated 2026-12-30 · sources working today: 9 of 15 · 🌐 **[Open the web page](https://kerklin.github.io/ALL_NEW_JOB_TRACK/)**
 
 Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting  
 **Pack for any job:** Actions → Job search → Run workflow → paste the job's own link. **Login-only job pages:** Add file → Create new file → `inbox/any-name.txt` → paste the link and the full job text → Commit.
@@ -25,6 +25,8 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Shelter & Settlements and Infrastructure Advisor](https://reliefweb.int/job/4243543/shelter-settlements-and-infrastructure-advisor) | via ReliefWeb · construction | 2027-01-01 | 🔴 2 days | 🟢 High | ⏳ queued | Found automatically (26 points) |
 | [Project Manager (Infrastructure), Kyiv](https://unjobs.org/vacancies/1798473666288) 🆕 | via UNjobs · construction | 2027-01-02 | 🔴 3 days | 🟢 High | ⏳ queued | Found automatically (11 points) |
 | [Civil Engineer, Jacmel, Haiti](https://unjobs.org/vacancies/1798581670253) 🆕 | via UNjobs · construction | 2027-01-03 | 🔴 4 days | 🟢 High | ⏳ queued | Found automatically (15 points) |
+| [Mechanical Engineer – Solid Waste Management](https://reliefweb.int/job/4244743/mechanical-engineer-solid-waste-management) 🆕 | via ReliefWeb · shelter | 2027-01-04 | 🔴 5 days | 🟢 High | ⏳ queued | Found automatically (13 points) |
+| [Civil Site Engineer (Solid Waste Management Works and Facilities)](https://reliefweb.int/job/4244742/civil-site-engineer-solid-waste-management-works-and-facilities) 🆕 | via ReliefWeb · shelter | 2027-01-04 | 🔴 5 days | 🟢 High | ⏳ queued | Found automatically (26 points) |
 | [UNHCR Child Protection Project Manager (Cairo)](https://reliefweb.int/job/4243740/unhcr-child-protection-project-manager-cairo) | via ReliefWeb · housing | 2027-01-04 | 🔴 5 days | 🟢 High | ⏳ queued | Found automatically (12 points) |
 | [Housing, Land and Property Technical Working Group Coordinator Syria Damascus](https://reliefweb.int/job/4242763/housing-land-and-property-technical-working-group-coordinator-syria-damascus) | via ReliefWeb · shelter | 2027-01-05 | 🔴 6 days | 🟢 High | ⏳ queued | Found automatically (13 points) |
 | [ICLA Project Manager North West Syria](https://reliefweb.int/job/4242829/icla-project-manager-north-west-syria) | via ReliefWeb · shelter | 2027-01-06 | 🔴 7 days | 🟢 High | ⏳ queued | Found automatically (16 points) |
@@ -38,6 +40,8 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Rehabilitation Specialist - Afghanistan](https://reliefweb.int/job/4244188/rehabilitation-specialist-afghanistan) | via ReliefWeb · housing | 2027-01-15 | 16 days | 🟢 High | ⏳ queued | Found automatically (10 points) |
 | [Physical Infrastructure Program Specialist](https://reliefweb.int/job/4242264/physical-infrastructure-program-specialist) | via ReliefWeb · shelter | 2027-01-15 | 16 days | 🟢 High | ⏳ queued | Found automatically (20 points) |
 | [WASH Coordinator (Nationals Only)](https://reliefweb.int/job/4243062/wash-coordinator-nationals-only) | via ReliefWeb · infrastructure | 2027-01-16 | 17 days | 🟢 High | ⏳ queued | Found automatically (29 points) |
+| [Shelter Technical Advisor](https://reliefweb.int/job/4244696/shelter-technical-advisor) 🆕 | via ReliefWeb · shelter | 2027-01-31 | 32 days | 🟢 High | ⏳ queued | Found automatically (10 points) |
+| [Syria - Food Security & Livelihoods Program Manager (M/F) - Raqqa](https://reliefweb.int/job/4244610/syria-food-security-livelihoods-program-manager-mf-raqqa) 🆕 | via ReliefWeb · shelter | 2027-02-25 | 57 days | 🟢 High | ⏳ queued | Found automatically (13 points) |
 | [Applied AI Engineer, Programs](https://reliefweb.int/job/4241253/applied-ai-engineer-programs) | via ReliefWeb · infrastructure | 2027-02-28 | 60 days | 🟢 High | ⏳ queued | Found automatically (10 points) |
 | [AFGHANISTAN - Head of WASH Department (F/M) -KABUL](https://reliefweb.int/job/4244653/afghanistan-head-wash-department-fm-kabul) 🆕 | via ReliefWeb · infrastructure | 2027-03-18 | 78 days | 🟢 High | ⏳ queued | Found automatically (15 points) |
 | [WASH and Shelter Programme Development Manager Nigeria Maiduguri](https://reliefweb.int/job/4240924/wash-and-shelter-programme-development-manager-nigeria-maiduguri) | via ReliefWeb · infrastructure | 2027-05-31 | 152 days | 🟢 High | ⏳ queued | Found automatically (22 points) |
@@ -406,15 +410,15 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 |---|---|
 | ReliefWeb · construction | 2026-12-29 |
 | ReliefWeb · infrastructure | 2026-12-30 |
-| ReliefWeb · shelter | 2026-12-26 |
+| ReliefWeb · shelter | 2026-12-30 |
 | ReliefWeb · architect | 2026-12-28 |
 | ReliefWeb · housing | 2026-12-29 |
 | ReliefWeb · engineer | 2026-12-30 |
-| ReliefWeb · Bosnia and Herzegovina | 2026-12-26 |
+| ReliefWeb · Bosnia and Herzegovina | 2026-12-30 |
 | unvacancies · engineering | 2026-12-30 |
 | unvacancies · UNOPS | 2026-12-29 |
 | unvacancies · UN-Habitat | 2026-12-30 |
-| UNjobs · Bosnia and Herzegovina | 2026-12-27 |
+| UNjobs · Bosnia and Herzegovina | 2026-12-30 |
 | UNjobs · construction | 2026-12-30 |
 | UNjobs · infrastructure projects | 2026-12-29 |
 | UNOPS careers | 2026-12-30 |
