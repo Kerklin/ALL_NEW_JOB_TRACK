@@ -14,8 +14,8 @@
     "muted": ""
    },
    "ReliefWeb · architect": {
-    "last_ok": "2026-12-28",
-    "muted": "2026-12-30T3"
+    "last_ok": "2026-12-31",
+    "muted": ""
    },
    "ReliefWeb · housing": {
     "last_ok": "2026-12-31",
@@ -30,7 +30,7 @@
     "muted": ""
    },
    "unvacancies · engineering": {
-    "last_ok": "2026-12-30",
+    "last_ok": "2026-12-31",
     "muted": ""
    },
    "unvacancies · UNOPS": {
@@ -46,7 +46,7 @@
     "muted": ""
    },
    "UNjobs · construction": {
-    "last_ok": "2026-12-30",
+    "last_ok": "2026-12-31",
     "muted": ""
    },
    "UNjobs · infrastructure projects": {
@@ -70,22 +70,74 @@
    "actions/checkout@v6 → @v7"
   ],
   "ai": {
-   "rev": 852,
+   "rev": 854,
    "day": "2026-12-31",
    "used": {
-    "high": 6,
+    "high": 8,
     "low": 2
    },
    "packs": 0,
-   "hour": "2026-12-31T16",
-   "hour_used": 2,
+   "hour": "2026-12-31T21",
+   "hour_used": 0,
    "blocked": {},
    "holder": ""
   },
-  "site_hash": "50647455304e882ed9e4838acc3e1d715572937c39d989db2a9e7fd48839b22a",
-  "site_time": "2026-12-31T16:22:52.246321+00:00"
+  "site_hash": "1ded0188da3b94cfb6b6a1567876daadd965c105f83e3d890f908404e294fc46",
+  "site_time": "2026-12-31T21:58:40.448241+00:00"
  },
  "jobs": [
+  {
+   "title": "Shelter Operations Consultant, Aleppo, Syria",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1798718440325",
+   "deadline": "",
+   "fit": "Medium",
+   "note": "Found automatically (7 points)",
+   "found": "2026-12-31",
+   "status": "open",
+   "checked": "2026-12-31",
+   "pack": "",
+   "tries": 0
+  },
+  {
+   "title": "Senior Renewable Energy Engineer, Amman",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1798696850632",
+   "deadline": "",
+   "fit": "Medium",
+   "note": "Found automatically (6 points)",
+   "found": "2026-12-31",
+   "status": "open",
+   "checked": "2026-12-31",
+   "pack": "",
+   "tries": 0
+  },
+  {
+   "title": "Senior Wash Infrastructure Engineer, Juba",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1798693321942",
+   "deadline": "",
+   "fit": "Medium",
+   "note": "Found automatically (8 points)",
+   "found": "2026-12-31",
+   "status": "open",
+   "checked": "2026-12-31",
+   "pack": "",
+   "tries": 0
+  },
+  {
+   "title": "Construction Management Specialist (Technical Advisory), Ankara",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1798632060888",
+   "deadline": "2027-01-06",
+   "fit": "Medium",
+   "note": "Found automatically (6 points)",
+   "found": "2026-12-31",
+   "status": "open",
+   "checked": "2026-12-31",
+   "pack": "",
+   "tries": 0
+  },
   {
    "title": "Education Construction Consultant, Port Vila, Vanuatu",
    "info": "via UNjobs · infrastructure projects",

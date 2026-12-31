@@ -4,7 +4,7 @@
 
 > ⚠️ **Your MASTER_CV is 13260 characters – only the first 7,000 are used. Shorten older roles**
 
-**143 open jobs** (🟢 58 · 🟡 71 · ⚪ 14) · AI today: 8 of 130 requests (max 16/hour) · 0 packs · 126 waiting · updated 2026-12-31 · sources working today: 11 of 15 · 🌐 **[Open the web page](https://kerklin.github.io/ALL_NEW_JOB_TRACK/)**
+**147 open jobs** (🟢 58 · 🟡 75 · ⚪ 14) · AI today: 10 of 130 requests (max 16/hour) · 0 packs · 130 waiting · updated 2026-12-31 · sources working today: 14 of 15 · 🌐 **[Open the web page](https://kerklin.github.io/ALL_NEW_JOB_TRACK/)**
 
 Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting  
 **Pack for any job:** Actions → Job search → Run workflow → paste the job's own link. **Login-only job pages:** Add file → Create new file → `inbox/any-name.txt` → paste the link and the full job text → Commit.
@@ -74,6 +74,7 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Project Manager, UNHCR - Livelihood (Alexandria)](https://reliefweb.int/job/4243741/project-manager-unhcr-livelihood-alexandria) | via ReliefWeb · shelter | 2027-01-04 | 🔴 4 days | 🟡 Medium | ⏳ queued | Found automatically (7 points) |
 | [Senior Programme Assistant Engineer (Shelter and Infrastructure)](https://unvacancies.org/jobs/senior-programme-assistant-engineer-shelter-and-infrastructure-OM-24647) | via unvacancies · engineering | 2027-01-04 | 🔴 4 days | 🟡 Medium | ⏳ queued | Found automatically (9 points) |
 | [Conservation Law Enforcement Advisor](https://reliefweb.int/job/4243269/conservation-law-enforcement-advisor) | via ReliefWeb · infrastructure | 2027-01-05 | 🔴 5 days | 🟡 Medium | ⏳ queued | Found automatically (9 points) |
+| [Construction Management Specialist (Technical Advisory), Ankara](https://unjobs.org/vacancies/1798632060888) 🆕 | via UNjobs · construction | 2027-01-06 | 🔴 6 days | 🟡 Medium | ⏳ queued | Found automatically (6 points) |
 | [Project Manager (Implementation), Mitrovica, Kosovo](https://unjobs.org/vacancies/1797847265238) | via UNjobs · infrastructure projects | 2027-01-07 | 🔴 7 days | 🟡 Medium | ⏳ queued | Found automatically (7 points) |
 | [National and International Call for Tender – Supply of WASH Water Supply Equipment and Materials (8 Lots) – N'Djamena, Chad – Ref. SI/SUD/SHF4172/NICT](https://reliefweb.int/job/4243238/national-and-international-call-tender-supply-wash-water-supply-equipment-and-materials-8-lots-ndjamena-chad-ref-sisudshf4172nict) | via ReliefWeb · shelter | 2027-01-08 | 8 days | 🟡 Medium | ⏳ queued | Found automatically (6 points) |
 | [Senior Project Manager (Implementation), Mogadishu](https://unjobs.org/vacancies/1797948072323) | via UNjobs · infrastructure projects | 2027-01-10 | 10 days | 🟡 Medium | ⏳ queued | Found automatically (7 points) |
@@ -84,6 +85,9 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Social Infrastructure Engineer](https://unvacancies.org/jobs/social-infrastructure-engineer-IC-52824) 🆕 | via unvacancies · engineering | 2027-01-12 | 12 days | 🟡 Medium | ⏳ queued | Found automatically (6 points) |
 | [Rehabilitation Specialist - Ukraine](https://reliefweb.int/job/4243473/rehabilitation-specialist-ukraine) | via ReliefWeb · housing | 2027-01-17 | 17 days | 🟡 Medium | ⏳ queued | Found automatically (7 points) |
 | [Microsoft 365 Information Architect – SharePoint & Content Governance](https://reliefweb.int/job/4242707/microsoft-365-information-architect-sharepoint-content-governance) | via ReliefWeb · architect | 2027-02-28 | 59 days | 🟡 Medium | ⏳ queued | Found automatically (7 points) |
+| [Shelter Operations Consultant, Aleppo, Syria](https://unjobs.org/vacancies/1798718440325) 🆕 | via UNjobs · construction | – | check | 🟡 Medium | ⏳ queued | Found automatically (7 points) |
+| [Senior Renewable Energy Engineer, Amman](https://unjobs.org/vacancies/1798696850632) 🆕 | via UNjobs · construction | – | check | 🟡 Medium | ⏳ queued | Found automatically (6 points) |
+| [Senior Wash Infrastructure Engineer, Juba](https://unjobs.org/vacancies/1798693321942) 🆕 | via UNjobs · construction | – | check | 🟡 Medium | ⏳ queued | Found automatically (8 points) |
 | [Education Construction Consultant, Port Vila, Vanuatu](https://unjobs.org/vacancies/1798693430652) 🆕 | via UNjobs · infrastructure projects | – | check | 🟡 Medium | ⏳ queued | Found automatically (8 points) |
 | [Project Engineering Specialist, Pakistan](https://unjobs.org/vacancies/1798646441903) 🆕 | via UNjobs · infrastructure projects | – | check | 🟡 Medium | ⏳ queued | Found automatically (6 points) |
 | [International School WASH Consultant (office based with travel for 12 months)](https://unjobs.org/vacancies/1798650052021) 🆕 | via UNjobs · construction | – | check | 🟡 Medium | ⏳ queued | Found automatically (8 points) |
@@ -416,15 +420,15 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | ReliefWeb · construction | 2026-12-31 |
 | ReliefWeb · infrastructure | 2026-12-31 |
 | ReliefWeb · shelter | 2026-12-31 |
-| ReliefWeb · architect | 2026-12-28 |
+| ReliefWeb · architect | 2026-12-31 |
 | ReliefWeb · housing | 2026-12-31 |
 | ReliefWeb · engineer | 2026-12-31 |
 | ReliefWeb · Bosnia and Herzegovina | 2026-12-31 |
-| unvacancies · engineering | 2026-12-30 |
+| unvacancies · engineering | 2026-12-31 |
 | unvacancies · UNOPS | 2026-12-31 |
 | unvacancies · UN-Habitat | 2026-12-31 |
 | UNjobs · Bosnia and Herzegovina | 2026-12-31 |
-| UNjobs · construction | 2026-12-30 |
+| UNjobs · construction | 2026-12-31 |
 | UNjobs · infrastructure projects | 2026-12-31 |
 | UNOPS careers | 2026-12-31 |
 | UNICEF · construction | 2026-11-10 |
