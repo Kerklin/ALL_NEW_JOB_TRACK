@@ -4,7 +4,7 @@
 
 > ⚠️ **Your MASTER_CV is 13260 characters – only the first 7,000 are used. Shorten older roles**
 
-**141 open jobs** (🟢 58 · 🟡 69 · ⚪ 14) · AI today: 4 of 130 requests (max 16/hour) · 0 packs · 124 waiting · updated 2026-12-31 · sources working today: 7 of 15 · 🌐 **[Open the web page](https://kerklin.github.io/ALL_NEW_JOB_TRACK/)**
+**143 open jobs** (🟢 58 · 🟡 71 · ⚪ 14) · AI today: 8 of 130 requests (max 16/hour) · 0 packs · 126 waiting · updated 2026-12-31 · sources working today: 11 of 15 · 🌐 **[Open the web page](https://kerklin.github.io/ALL_NEW_JOB_TRACK/)**
 
 Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting  
 **Pack for any job:** Actions → Job search → Run workflow → paste the job's own link. **Login-only job pages:** Add file → Create new file → `inbox/any-name.txt` → paste the link and the full job text → Commit.
@@ -84,6 +84,8 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Social Infrastructure Engineer](https://unvacancies.org/jobs/social-infrastructure-engineer-IC-52824) 🆕 | via unvacancies · engineering | 2027-01-12 | 12 days | 🟡 Medium | ⏳ queued | Found automatically (6 points) |
 | [Rehabilitation Specialist - Ukraine](https://reliefweb.int/job/4243473/rehabilitation-specialist-ukraine) | via ReliefWeb · housing | 2027-01-17 | 17 days | 🟡 Medium | ⏳ queued | Found automatically (7 points) |
 | [Microsoft 365 Information Architect – SharePoint & Content Governance](https://reliefweb.int/job/4242707/microsoft-365-information-architect-sharepoint-content-governance) | via ReliefWeb · architect | 2027-02-28 | 59 days | 🟡 Medium | ⏳ queued | Found automatically (7 points) |
+| [Education Construction Consultant, Port Vila, Vanuatu](https://unjobs.org/vacancies/1798693430652) 🆕 | via UNjobs · infrastructure projects | – | check | 🟡 Medium | ⏳ queued | Found automatically (8 points) |
+| [Project Engineering Specialist, Pakistan](https://unjobs.org/vacancies/1798646441903) 🆕 | via UNjobs · infrastructure projects | – | check | 🟡 Medium | ⏳ queued | Found automatically (6 points) |
 | [International School WASH Consultant (office based with travel for 12 months)](https://unjobs.org/vacancies/1798650052021) 🆕 | via UNjobs · construction | – | check | 🟡 Medium | ⏳ queued | Found automatically (8 points) |
 | [Engineer, Kyiv](https://unjobs.org/vacancies/1798646497294) 🆕 | via UNjobs · construction | – | check | 🟡 Medium | ⏳ queued | Found automatically (6 points) |
 | [Consultant national WASH chargé de la coordination technique et du suivi de la mise en œuvre du projet "Water for Guinea, Phase 3" a Boffa, CSD, Conakry](https://unjobs.org/vacancies/1798477245376) | via UNjobs · construction | – | check | 🟡 Medium | ⏳ queued | Found automatically (6 points) |
@@ -411,19 +413,19 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 
 | Source | Last worked |
 |---|---|
-| ReliefWeb · construction | 2026-12-29 |
+| ReliefWeb · construction | 2026-12-31 |
 | ReliefWeb · infrastructure | 2026-12-31 |
 | ReliefWeb · shelter | 2026-12-31 |
 | ReliefWeb · architect | 2026-12-28 |
-| ReliefWeb · housing | 2026-12-29 |
+| ReliefWeb · housing | 2026-12-31 |
 | ReliefWeb · engineer | 2026-12-31 |
 | ReliefWeb · Bosnia and Herzegovina | 2026-12-31 |
 | unvacancies · engineering | 2026-12-30 |
-| unvacancies · UNOPS | 2026-12-29 |
+| unvacancies · UNOPS | 2026-12-31 |
 | unvacancies · UN-Habitat | 2026-12-31 |
 | UNjobs · Bosnia and Herzegovina | 2026-12-31 |
 | UNjobs · construction | 2026-12-30 |
-| UNjobs · infrastructure projects | 2026-12-29 |
+| UNjobs · infrastructure projects | 2026-12-31 |
 | UNOPS careers | 2026-12-31 |
 | UNICEF · construction | 2026-11-10 |
 

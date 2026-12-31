@@ -2,7 +2,7 @@
  "meta": {
   "sources": {
    "ReliefWeb · construction": {
-    "last_ok": "2026-12-29",
+    "last_ok": "2026-12-31",
     "muted": ""
    },
    "ReliefWeb · infrastructure": {
@@ -18,7 +18,7 @@
     "muted": "2026-12-30T3"
    },
    "ReliefWeb · housing": {
-    "last_ok": "2026-12-29",
+    "last_ok": "2026-12-31",
     "muted": ""
    },
    "ReliefWeb · engineer": {
@@ -34,7 +34,7 @@
     "muted": ""
    },
    "unvacancies · UNOPS": {
-    "last_ok": "2026-12-29",
+    "last_ok": "2026-12-31",
     "muted": ""
    },
    "unvacancies · UN-Habitat": {
@@ -50,7 +50,7 @@
     "muted": ""
    },
    "UNjobs · infrastructure projects": {
-    "last_ok": "2026-12-29",
+    "last_ok": "2026-12-31",
     "muted": ""
    },
    "UNOPS careers": {
@@ -70,22 +70,48 @@
    "actions/checkout@v6 → @v7"
   ],
   "ai": {
-   "rev": 848,
+   "rev": 852,
    "day": "2026-12-31",
    "used": {
-    "high": 3,
-    "low": 1
+    "high": 6,
+    "low": 2
    },
    "packs": 0,
-   "hour": "2026-12-31T08",
-   "hour_used": 0,
+   "hour": "2026-12-31T16",
+   "hour_used": 2,
    "blocked": {},
    "holder": ""
   },
-  "site_hash": "70be81d737ebffce094c0f49d1f5a7418dd08f4e41dd33e1d4cda9f90c3559eb",
-  "site_time": "2026-12-31T08:12:34.569484+00:00"
+  "site_hash": "50647455304e882ed9e4838acc3e1d715572937c39d989db2a9e7fd48839b22a",
+  "site_time": "2026-12-31T16:22:52.246321+00:00"
  },
  "jobs": [
+  {
+   "title": "Education Construction Consultant, Port Vila, Vanuatu",
+   "info": "via UNjobs · infrastructure projects",
+   "link": "https://unjobs.org/vacancies/1798693430652",
+   "deadline": "",
+   "fit": "Medium",
+   "note": "Found automatically (8 points)",
+   "found": "2026-12-31",
+   "status": "open",
+   "checked": "2026-12-31",
+   "pack": "",
+   "tries": 0
+  },
+  {
+   "title": "Project Engineering Specialist, Pakistan",
+   "info": "via UNjobs · infrastructure projects",
+   "link": "https://unjobs.org/vacancies/1798646441903",
+   "deadline": "",
+   "fit": "Medium",
+   "note": "Found automatically (6 points)",
+   "found": "2026-12-31",
+   "status": "open",
+   "checked": "2026-12-31",
+   "pack": "",
+   "tries": 0
+  },
   {
    "title": "Project Manager / Team Leader",
    "info": "via ReliefWeb · infrastructure",
