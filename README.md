@@ -4,7 +4,7 @@
 
 > ⚠️ **Your MASTER_CV is 13260 characters – only the first 7,000 are used. Shorten older roles**
 
-**133 open jobs** (🟢 45 · 🟡 74 · ⚪ 14) · AI today: 2 of 130 requests (max 16/hour) · 0 packs · 127 waiting · updated 2027-01-01 · sources working today: 4 of 15 · 🌐 **[Open the web page](https://kerklin.github.io/ALL_NEW_JOB_TRACK/)**
+**136 open jobs** (🟢 46 · 🟡 76 · ⚪ 14) · AI today: 6 of 130 requests (max 16/hour) · 0 packs · 130 waiting · updated 2027-01-01 · sources working today: 7 of 15 · 🌐 **[Open the web page](https://kerklin.github.io/ALL_NEW_JOB_TRACK/)**
 
 Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting  
 **Pack for any job:** Actions → Job search → Run workflow → paste the job's own link. **Login-only job pages:** Add file → Create new file → `inbox/any-name.txt` → paste the link and the full job text → Commit.
@@ -37,6 +37,7 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Senior Wash Infrastructure Engineer](https://reliefweb.int/job/4244831/senior-wash-infrastructure-engineer) 🆕 | via ReliefWeb · infrastructure | 2027-03-31 | 89 days | 🟢 High | ⏳ queued | Found automatically (30 points) |
 | [WASH and Shelter Programme Development Manager Nigeria Maiduguri](https://reliefweb.int/job/4240924/wash-and-shelter-programme-development-manager-nigeria-maiduguri) | via ReliefWeb · infrastructure | 2027-05-31 | 150 days | 🟢 High | ⏳ queued | Found automatically (22 points) |
 | [Water Sanitation and Hygiene (WASH) Technical Support Consultant](https://reliefweb.int/job/4243794/water-sanitation-and-hygiene-wash-technical-support-consultant) | via ReliefWeb · infrastructure | 2027-12-03 | 336 days | 🟢 High | ⏳ queued | Found automatically (28 points) |
+| [Technical Project Manager - Rankine, Brisbane, CA, United States](https://unjobs.org/vacancies/1798779649887) 🆕 | via UNjobs · construction | – | check | 🟢 High | ⏳ queued | Found automatically (10 points) |
 | [WASH, social media and Digital Media Associate, Djibouti](https://unjobs.org/vacancies/1798624889383) 🆕 | via UNjobs · construction | – | check | 🟢 High | ⏳ queued | Found automatically (11 points) |
 | [Emergency Program Manager II -JWBG, Gaza](https://unjobs.org/vacancies/1798520491505) | via UNjobs · infrastructure projects | – | check | 🟢 High | ⏳ queued | Found automatically (12 points) |
 | [Infrastructure Project Manager, Australia](https://unjobs.org/vacancies/1798434190589) | via UNjobs · construction | – | check | 🟢 High | ⏳ queued | Found automatically (13 points) |
@@ -71,6 +72,8 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Rehabilitation Specialist - Ukraine](https://reliefweb.int/job/4243473/rehabilitation-specialist-ukraine) | via ReliefWeb · housing | 2027-01-17 | 16 days | 🟡 Medium | ⏳ queued | Found automatically (7 points) |
 | [Director, Programme Management](https://unvacancies.org/jobs/director-programme-management-t-288039) 🆕 | via unvacancies · UN-Habitat | 2027-01-31 | 30 days | 🟡 Medium | ⏳ queued | Found automatically (6 points) |
 | [Microsoft 365 Information Architect – SharePoint & Content Governance](https://reliefweb.int/job/4242707/microsoft-365-information-architect-sharepoint-content-governance) | via ReliefWeb · architect | 2027-02-28 | 58 days | 🟡 Medium | ⏳ queued | Found automatically (7 points) |
+| [Lead Project Engineer – Oxy-Combustion, Brisbane, CA, United States](https://unjobs.org/vacancies/1798779650440) 🆕 | via UNjobs · construction | – | check | 🟡 Medium | ⏳ queued | Found automatically (7 points) |
+| [Lead Project Engineer – Microgrid, Brisbane, CA, United States](https://unjobs.org/vacancies/1798779650204) 🆕 | via UNjobs · construction | – | check | 🟡 Medium | ⏳ queued | Found automatically (8 points) |
 | [Shelter Operations Consultant, Aleppo, Syria](https://unjobs.org/vacancies/1798718440325) 🆕 | via UNjobs · construction | – | check | 🟡 Medium | ⏳ queued | Found automatically (7 points) |
 | [Senior Renewable Energy Engineer, Amman](https://unjobs.org/vacancies/1798696850632) 🆕 | via UNjobs · construction | – | check | 🟡 Medium | ⏳ queued | Found automatically (6 points) |
 | [Senior Wash Infrastructure Engineer, Juba](https://unjobs.org/vacancies/1798693321942) 🆕 | via UNjobs · construction | – | check | 🟡 Medium | ⏳ queued | Found automatically (8 points) |
@@ -145,7 +148,7 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Resident Engineer (BiH Tunnels)](https://ba.linkedin.com/jobs/view/resident-engineer-bih-tunnels-at-hill-international-inc-3971174262) | Hill International · Bosnia and Herzegovina | – | check | ⚪ Low | ⏳ queued | Needs 10 yrs transport + tunnels. Confirm still open. CV to career-tr@hillintl.com |
 | [Director, Europe Sustainable Infrastructure, Energy](https://www.impactpool.org/jobs/c/jobs-at-ebrd) | EBRD · Warsaw / Kyiv / Belgrade / London | – | check | ⚪ Low | 🔗 needs the job's own link | Very senior banking role |
 
-<details><summary>Closed or removed (220)</summary>
+<details><summary>Closed or removed (239)</summary>
 
 | Job | Employer · place | Deadline | Left | Fit | Application pack | Note |
 |---|---|---|---|---|---|---|
@@ -369,6 +372,25 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Commercial Project Manager (m/f/d), Sarajevo, Bosnia and Herzegovina](https://unjobs.org/vacancies/1778607480538) | via UNjobs · Bosnia and Herzegovina | – | removed | 🟢 High | – | Posting removed (checked 2026-12-23) |
 | [Infrastructure Construction & Design Manager](https://www.drjobpro.com/bosnia-and-herzegovina/jobs/infrastructure-construction-design-manager-sarajevo-huawei-serbiahungary-rep-office-MU4J2B2F82PHSNG) | Huawei · Sarajevo | 2026-12-14 | -18 days | 🟢 High | – | Needs stručni ispit (you have it) + civil engineering degree (yours is architecture) |
 | [Construction Project Manager – 12-month fixed term](https://jobs.lidl.ie/jobs/construction-project-manager-12-month-fixed-term-dublin-24-755402) | Lidl Ireland · Dublin | – | removed | 🟡 Medium | – | EU work permit needed |
+| [Senior Programme Manager – National Housing Support Programme](https://careers.unops.org/careersmarketplace/JobDetail/Senior-Programme-Manager/4692) | UNOPS for UN-Habitat · Damascus · IICA-3 | 2026-10-30 | -63 days | 🟢 High | – | Apply first. Arabic desirable only. Hardship E, non-family |
+| [Programme Management Specialist – UN-Habitat Syria](https://unvacancies.org/jobs/organization/unops) | UNOPS · Homs · IICA-2 | 2026-10-30 | -63 days | 🟢 High | – | Deadline from listing – confirm |
+| [Programme and Knowledge Management Advisor](https://unvacancies.org/jobs/organization/unops) | UNOPS for UN-Habitat · Damascus · IICA-2 | 2026-10-30 | -63 days | 🟡 Medium | – | Deadline from listing – confirm |
+| [Contract Management Specialist](https://careers.unops.org/) | UNOPS · Home-based | 2026-10-14 | -79 days | 🟡 Medium | – | Check it isn't local-hire only |
+| [ETC Construction Coordinator (5 positions)](https://app.tayohr.io/jobs/detail/vac-74481-etc-construction-coordinator-73167) | CTG · DR Congo | 2026-10-10 | -83 days | 🟢 High | – | Check French + nationality rules |
+| [International Urban Design Lead Expert](https://unvacancies.org/jobs/organization/un-habitat) | UN-Habitat · Remote / Baku · consultancy | 2026-10-14 | -79 days | 🟡 Medium | – | Deadline from listing – confirm |
+| [Gaza Coordinator](https://unvacancies.org/jobs/organization/unops) | UNOPS · Gaza · P-4 | 2026-10-18 | -75 days | 🟡 Medium | – | High-risk post. Deadline from listing |
+| [Associate Sector Specialist – Railway Infrastructure](https://unjobs.org/skills/infrastructure-projects) | EIB · Luxembourg | 2026-10-21 | -72 days | ⚪ Low | – | EIB usually hires EU nationals |
+| [Senior Programme Officer, Human Settlements (P-5)](https://careers.un.org/jobSearchDescription/284607) | UN-Habitat · Nairobi | 2026-11-07 | -55 days | 🟡 Medium | – | Stretch: urban planning/finance focus |
+| [Junior Housing and Urban Development Analyst](https://unhabitat.org/join-us) | UN-Habitat · Montreal · IICA-1 | 2026-10-15 | -78 days | ⚪ Low | – | Junior – you're overqualified |
+| [Housing Policy Analysis and Reporting Specialist](https://unvacancies.org/jobs/organization/un-habitat) | UN-Habitat · Montreal · consultancy | 2026-10-21 | -72 days | ⚪ Low | – | Policy research. Deadline from listing |
+| [Housing Accessibility Policy and Design Specialist](https://unvacancies.org/jobs/organization/un-habitat) | UN-Habitat · Montreal · consultancy | 2026-10-21 | -72 days | 🟡 Medium | – | Design/architecture angle. Deadline from listing |
+| [Housing Accessibility Standards Specialist](https://unvacancies.org/jobs/organization/un-habitat) | UN-Habitat · Montreal · consultancy | 2026-10-21 | -72 days | 🟡 Medium | – | Deadline from listing |
+| [Construction Engineer – UNICEF Côte d'Ivoire (UN Volunteer)](https://www.impactpool.org/jobs/1239099) | UNV · Korhogo | 2026-10-13 | -80 days | ⚪ Low | – | Junior UNV, French. Listings disagree on national vs international |
+| [Project Officer (Displacement Management)](https://www.iom.int/Zc8) | IOM · Antananarivo · P | 2026-10-08 | -85 days | ⚪ Low | – | Displacement/CCCM focus. French likely |
+| [National Lead Consultant – Field Implementation, Coordination and QA, EU4People Social Protection](https://unjobs.org/duty_stations/bosnia-and-herzegovina) | UNICEF · BiH, remote with travel | 2026-10-14 | -79 days | 🟡 Medium | – | National consultancy in BiH – eligible. Links to your CSW work |
+| [National Consultants for Field Implementation, EU4People Social Protection](https://unjobs.org/duty_stations/bosnia-and-herzegovina) | UNICEF · Sarajevo | 2026-10-14 | -79 days | ⚪ Low | – | Social protection, not construction |
+| [Technical Supervisor (Engineering/Architecture)](https://unvacancies.org/jobs/function/engineering) | UN-Habitat · Niterói, Brazil | 2026-10-08 | -85 days | ⚪ Low | – | Portuguese likely required |
+| [Procurement Advisor](https://unvacancies.org/jobs/organization/un-habitat) | UN-Habitat · Rio de Janeiro | 2026-10-10 | -83 days | ⚪ Low | – | Portuguese likely required |
 
 </details>
 
@@ -393,15 +415,15 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | ReliefWeb · construction | 2026-12-31 |
 | ReliefWeb · infrastructure | 2027-01-01 |
 | ReliefWeb · shelter | 2026-12-31 |
-| ReliefWeb · architect | 2026-12-31 |
+| ReliefWeb · architect | 2027-01-01 |
 | ReliefWeb · housing | 2026-12-31 |
 | ReliefWeb · engineer | 2027-01-01 |
 | ReliefWeb · Bosnia and Herzegovina | 2026-12-31 |
-| unvacancies · engineering | 2026-12-31 |
+| unvacancies · engineering | 2027-01-01 |
 | unvacancies · UNOPS | 2026-12-31 |
 | unvacancies · UN-Habitat | 2027-01-01 |
 | UNjobs · Bosnia and Herzegovina | 2026-12-31 |
-| UNjobs · construction | 2026-12-31 |
+| UNjobs · construction | 2027-01-01 |
 | UNjobs · infrastructure projects | 2026-12-31 |
 | UNOPS careers | 2027-01-01 |
 | UNICEF · construction | 2026-11-10 |
